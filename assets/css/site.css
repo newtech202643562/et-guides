@@ -350,3 +350,14 @@ details.acc > summary > span svg{width:18px;height:18px}
 /* fix: single-column layout when the page has no TOC */
 .layout.no-toc{grid-template-columns:minmax(0,1fr)}
 @media (max-width:960px){.layout.no-toc{grid-template-columns:minmax(0,1fr)}}
+
+/* hard guard against horizontal overflow on small screens */
+html{overflow-x:hidden}
+.content > *{max-width:100%}
+@media (max-width:700px){
+  table{min-width:0 !important;width:100% !important;display:block !important}
+  .table-wrap{overflow-x:auto !important;max-width:100% !important}
+  pre,pre.prompt-box{max-width:100% !important;overflow-x:auto}
+  .section,.card,.tool,.grid,.toc{max-width:100%}
+  td,th{overflow-wrap:anywhere}
+}
