@@ -574,7 +574,7 @@
   {
    "id": "runway",
    "name": "Runway",
-   "url": "https://runwayml.com",
+   "url": "https://runway.com",
    "cat": "video",
    "price": "freemium",
    "arabic": "no",
@@ -1197,7 +1197,7 @@
   {
    "id": "codeium",
    "name": "Codeium",
-   "url": "https://codeium.com",
+   "url": "https://windsurf.com",
    "cat": "code",
    "price": "freemium",
    "arabic": "partial",
@@ -1667,7 +1667,7 @@
   {
    "id": "diffit",
    "name": "Diffit",
-   "url": "https://diffit.me",
+   "url": "https://app.diffit.me",
    "cat": "education",
    "price": "freemium",
    "arabic": "no",
@@ -2100,7 +2100,7 @@
   {
    "id": "monday",
    "name": "monday AI",
-   "url": "https://monday.com/ai",
+   "url": "https://monday.com",
    "cat": "productivity",
    "price": "freemium",
    "arabic": "partial",
@@ -2509,7 +2509,7 @@
   {
    "id": "intercom",
    "name": "Intercom Fin",
-   "url": "https://www.intercom.com/fin",
+   "url": "https://fin.ai",
    "cat": "business",
    "price": "paid",
    "arabic": "partial",
@@ -2547,7 +2547,7 @@
   {
    "id": "chatbase",
    "name": "Chatbase",
-   "url": "https://www.chatbase.co",
+   "url": "https://www.chatbase.com",
    "cat": "business",
    "price": "freemium",
    "arabic": "partial",
