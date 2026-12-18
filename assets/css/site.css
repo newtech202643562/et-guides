@@ -314,8 +314,20 @@ html[dir="rtl"] .search-box .ico{inset-inline-start:auto;inset-inline-end:.8rem}
 }
 
 /* ===== Print ===== */
+/* print-only running header / footer (repeats on every printed page) */
+.print-head,.print-foot{display:none}
 @media print{
-  @page{margin:14mm}
+  @page{size:A4;margin:20mm 12mm 18mm}
+  .print-head{display:flex;position:fixed;top:-13mm;inset-inline:0;align-items:center;gap:6pt;font-size:8.5pt;color:#333;border-bottom:.6pt solid #bbb;padding-bottom:2pt}
+  .print-head img{width:14pt;height:14pt;border-radius:50%}
+  .print-head b{font-weight:700;color:#0d6e5a}
+  .print-head .ph-title{margin-inline-start:auto;color:#555}
+  .print-foot{display:flex;position:fixed;bottom:-12mm;inset-inline:0;justify-content:space-between;font-size:8pt;color:#555;border-top:.6pt solid #bbb;padding-top:2pt}
+  .toc{display:block !important;position:static !important;max-height:none !important;border:.6pt solid #bbb;border-radius:6pt;padding:7pt 9pt;margin:0 0 10pt;break-inside:avoid;box-shadow:none !important}
+  .toc h2{margin-bottom:4pt}
+  .toc ol{columns:2;column-gap:14pt}
+  .toc a{padding:0;border:0;color:#000;font-size:9pt}
+  .toc .toc-sub{display:none !important}
   html,body{background:#fff !important;color:#000 !important;font-size:11.5pt}
   .site-head,.toc,.theme-btn,.skip,.controls,.more,.no-print,.site-foot .foot-links{display:none !important}
   .hero{background:#fff !important;border:0;padding:0}

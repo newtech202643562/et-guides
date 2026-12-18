@@ -80,7 +80,7 @@ def head(title, desc, depth, canonical, extra_css=""):
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="{up}assets/img/logo-et.png" type="image/png">
 <link rel="apple-touch-icon" href="{up}assets/img/logo-et.png">
-<link rel="stylesheet" href="{up}assets/css/site.css?v=20261218c">
+<link rel="stylesheet" href="{up}assets/css/site.css?v=20261218d">
 {extra_css}</head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
@@ -148,7 +148,7 @@ def footer(depth):
     </div>
   </div>
 </footer>
-<script src="{up}assets/js/site.js?v=20261218c" defer></script>
+<script src="{up}assets/js/site.js?v=20261218d" defer></script>
 </body>
 </html>
 """
@@ -169,6 +169,11 @@ def page(title, desc, depth, canonical, hero, toc_items, content, current, extra
         toc = ('<aside class="toc" aria-label="فهرس الصفحة"><h2>في الصفحة</h2><nav><ol>%s</ol></nav></aside>'
                % "".join(lis))
     body = head(title, desc, depth, canonical, extra_css).replace("{NAVLINKS}", nav_links(depth, current))
+    short = title.split("—")[0].strip()
+    body += ('<div class="print-head"><img src="%sassets/img/logo-et.png" alt="" width="14" height="14">'
+             '<b>أدلة التكنولوجيون المصريون</b><span class="ph-title">%s</span></div>'
+             '<div class="print-foot"><span>egyptiantechnologists.com</span>'
+             '<span>%s · Egyptian Technologists Guides</span></div>') % (up, esc(short), esc(short))
     body += hero
     body += '<main id="main" class="wrap layout%s">%s<div class="content">%s</div></main>' % ("" if toc else " no-toc", toc, content)
     body += footer(depth)
