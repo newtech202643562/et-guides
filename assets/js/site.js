@@ -81,7 +81,18 @@
     var sortSel = document.getElementById("tsort");
     var countEl = document.getElementById("tcount");
     var emptyEl = document.getElementById("tempty");
-    var state = { q: "", type: "", cat: "", price: "", ar: "", api: "" };
+    var state = { q: "", type: "", cat: "", price: "", ar: "", api: "", page: 1 };
+    var PER = 20;
+    var booting = true;
+    var pagerEl = document.getElementById("tpager");
+    if (!pagerEl) {
+      pagerEl = document.createElement("div");
+      pagerEl.className = "pager";
+      pagerEl.id = "tpager";
+      var twrap = toolsRoot.querySelector(".table-wrap");
+      if (twrap && twrap.parentNode) twrap.parentNode.insertBefore(pagerEl, twrap.nextSibling);
+      else toolsRoot.appendChild(pagerEl);
+    }
 
     var catEl = document.getElementById("tcat");
     if (catEl) {
@@ -103,8 +114,76 @@
       });
     }
 
+    function pressGroup(id, val) {
+      var box = document.getElementById(id);
+      if (!box) return;
+      Array.prototype.forEach.call(box.querySelectorAll("button.chip"), function (x) {
+        x.setAttribute("aria-pressed", (x.dataset.value || "") === (val || "") ? "true" : "false");
+      });
+    }
+    function tableVisible() {
+      var pane = document.getElementById("tab-table");
+      return !pane || !pane.hidden;
+    }
+    function writeHash() {
+      if (booting || !tableVisible()) return;
+      var p = new URLSearchParams();
+      if (state.q) p.set("q", state.q);
+      if (state.type) p.set("type", state.type);
+      if (state.cat) p.set("cat", state.cat);
+      if (state.price) p.set("price", state.price);
+      if (state.ar) p.set("ar", "1");
+      if (state.api) p.set("api", "1");
+      if (sortSel && sortSel.value !== "def") p.set("sort", sortSel.value);
+      if (state.page > 1) p.set("t", state.page);
+      var qs = p.toString();
+      history.replaceState(null, "", "#table" + (qs ? "&" + qs : ""));
+    }
+    function readHash() {
+      var h = location.hash || "";
+      if (h.indexOf("#table") !== 0) return;
+      var body = h.slice(6).replace(/^&/, "");
+      state = { q: "", type: "", cat: "", price: "", ar: "", api: "", page: 1 };
+      if (q) q.value = "";
+      pressGroup("ttype", ""); pressGroup("tcat", ""); pressGroup("tprice", ""); pressGroup("tflags", "");
+      if (sortSel) sortSel.value = "def";
+      if (!body) return;
+      var P = new URLSearchParams(body);
+      if (P.get("q")) { state.q = norm(P.get("q")); if (q) q.value = P.get("q"); }
+      if (P.get("type")) { state.type = P.get("type"); pressGroup("ttype", state.type); }
+      if (P.get("cat")) { state.cat = P.get("cat"); pressGroup("tcat", state.cat); }
+      if (P.get("price")) { state.price = P.get("price"); pressGroup("tprice", state.price); }
+      if (P.get("ar") === "1") { state.ar = "1"; pressGroup("tflags", "ar"); }
+      if (P.get("api") === "1") { state.api = "1"; pressGroup("tflags", "api"); }
+      if (P.get("sort") && sortSel) sortSel.value = P.get("sort");
+      if (P.get("t")) state.page = Math.max(1, parseInt(P.get("t"), 10) || 1);
+    }
+    function renderPager(pages) {
+      if (!pagerEl) return;
+      pagerEl.innerHTML = "";
+      if (pages <= 1) return;
+      function mk(label, pg, cur) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.textContent = label;
+        if (cur) b.className = "on";
+        b.onclick = function () {
+          state.page = pg;
+          render();
+          var top = toolsRoot.getBoundingClientRect().top + window.pageYOffset - 90;
+          window.scrollTo({ top: top < 0 ? 0 : top, behavior: "auto" });
+        };
+        pagerEl.appendChild(b);
+      }
+      mk("السابق", Math.max(1, state.page - 1), false);
+      for (var i = 1; i <= pages; i++) {
+        if (pages > 9 && Math.abs(i - state.page) > 2 && i !== 1 && i !== pages) continue;
+        mk(String(i), i, i === state.page);
+      }
+      mk("التالي", Math.min(pages, state.page + 1), false);
+    }
     function render() {
-      var shown = 0;
+      var vis = [];
       rows.forEach(function (r) {
         var ok = true;
         if (state.q && r.dataset.search.indexOf(state.q) === -1) ok = false;
@@ -113,13 +192,26 @@
         if (ok && state.price && r.dataset.price !== state.price) ok = false;
         if (ok && state.ar && r.dataset.ar !== "1") ok = false;
         if (ok && state.api && r.dataset.api !== "1") ok = false;
-        r.hidden = !ok;
-        if (ok) shown++;
+        if (ok) vis.push(r);
       });
-      if (countEl) countEl.textContent = shown + " من " + rows.length + " أداة";
-      if (emptyEl) emptyEl.hidden = shown !== 0;
+      var pages = Math.max(1, Math.ceil(vis.length / PER));
+      if (state.page > pages) state.page = pages;
+      if (state.page < 1) state.page = 1;
+      var start = (state.page - 1) * PER, end = start + PER;
+      rows.forEach(function (r) { r.hidden = vis.indexOf(r) === -1; });
+      vis.forEach(function (r, i) { r.hidden = !(i >= start && i < end); });
+      if (countEl) {
+        if (!vis.length) countEl.textContent = "0 أداة";
+        else countEl.textContent = "عرض " + (start + 1) + "–" + Math.min(end, vis.length) + " من " + vis.length + " أداة" +
+          (vis.length !== rows.length ? " (مفلتر من " + rows.length + ")" : "") +
+          (pages > 1 ? " — صفحة " + state.page + " من " + pages : "");
+      }
+      if (emptyEl) emptyEl.hidden = vis.length !== 0;
+      renderPager(pages);
+      writeHash();
     }
-    function applySort() {
+    function resetPage() { state.page = 1; render(); }
+    function applySortOrder() {
       if (!sortSel) return;
       var v = sortSel.value;
       var host = document.getElementById("tbody");
@@ -130,23 +222,45 @@
       else arr.sort(function (a, b) { return (+a.dataset.order) - (+b.dataset.order); });
       arr.forEach(function (r) { host.appendChild(r); });
     }
-    if (q) q.addEventListener("input", function () { state.q = norm(q.value); render(); });
-    chipGroup(document.getElementById("ttype"), function (v) { state.type = v; render(); });
-    chipGroup(document.getElementById("tcat"), function (v) { state.cat = v; render(); });
-    chipGroup(document.getElementById("tprice"), function (v) { state.price = v; render(); });
-    chipGroup(document.getElementById("tflags"), function (v) { state.ar = ""; state.api = ""; if (v === "ar") state.ar = "1"; if (v === "api") state.api = "1"; render(); });
-    if (sortSel) sortSel.addEventListener("change", applySort);
+    if (q) q.addEventListener("input", function () { state.q = norm(q.value); resetPage(); });
+    chipGroup(document.getElementById("ttype"), function (v) { state.type = v; resetPage(); });
+    chipGroup(document.getElementById("tcat"), function (v) { state.cat = v; resetPage(); });
+    chipGroup(document.getElementById("tprice"), function (v) { state.price = v; resetPage(); });
+    chipGroup(document.getElementById("tflags"), function (v) { state.ar = ""; state.api = ""; if (v === "ar") state.ar = "1"; if (v === "api") state.api = "1"; resetPage(); });
+    if (sortSel) sortSel.addEventListener("change", function () { applySortOrder(); resetPage(); });
     var reset = document.getElementById("treset");
     if (reset) reset.addEventListener("click", function () {
-      state = { q: "", type: "", cat: "", price: "", ar: "", api: "" };
+      state = { q: "", type: "", cat: "", price: "", ar: "", api: "", page: 1 };
       if (q) q.value = "";
       Array.prototype.forEach.call(document.querySelectorAll("#ttype .chip,#tcat .chip,#tprice .chip,#tflags .chip"), function (x) {
         x.setAttribute("aria-pressed", x.dataset.value === "" ? "true" : "false");
       });
-      if (sortSel) { sortSel.value = "def"; applySort(); }
+      if (sortSel) sortSel.value = "def";
+      applySortOrder();
       render();
     });
+    readHash();
+    if (sortSel && sortSel.value !== "def") applySortOrder();
+    booting = false;
     render();
+    Array.prototype.forEach.call(document.querySelectorAll(".stabs button[data-tab]"), function (b) {
+      b.addEventListener("click", function () {
+        setTimeout(function () {
+          if (b.dataset.tab === "table") {
+            readHash();
+            if (sortSel && sortSel.value !== "def") applySortOrder();
+            render();
+          }
+        }, 0);
+      });
+    });
+    window.addEventListener("hashchange", function () {
+      if ((location.hash || "").indexOf("#table") === 0) {
+        readHash();
+        if (sortSel && sortSel.value !== "def") applySortOrder();
+        render();
+      }
+    });
   }
 
   /* ---------- 2FA catalog ---------- */
