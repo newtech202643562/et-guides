@@ -343,3 +343,10 @@ pre.prompt-box code{background:none;color:var(--ink);padding:0;font-family:'Taja
 select.chip{font-family:inherit;background:var(--card);color:var(--ink-2);border:1px solid var(--line-2);cursor:pointer}
 details.acc > summary > span{flex:0 0 auto;display:inline-flex;color:var(--brand)}
 details.acc > summary > span svg{width:18px;height:18px}
+
+/* fix: inline icons inside headings must not stretch */
+.section h3 > svg,.section h4 > svg,.section h2 > svg{width:18px;height:18px;flex:0 0 auto;color:var(--brand)}
+.content svg{flex:0 0 auto}
+/* fix: single-column layout when the page has no TOC */
+.layout.no-toc{grid-template-columns:minmax(0,1fr)}
+@media (max-width:960px){.layout.no-toc{grid-template-columns:minmax(0,1fr)}}

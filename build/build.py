@@ -170,7 +170,7 @@ def page(title, desc, depth, canonical, hero, toc_items, content, current, extra
                % "".join(lis))
     body = head(title, desc, depth, canonical, extra_css).replace("{NAVLINKS}", nav_links(depth, current))
     body += hero
-    body += '<main id="main" class="wrap layout">%s<div class="content">%s</div></main>' % (toc, content)
+    body += '<main id="main" class="wrap layout%s">%s<div class="content">%s</div></main>' % ("" if toc else " no-toc", toc, content)
     body += footer(depth)
     return body
 
