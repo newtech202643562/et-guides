@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دليل المصادقة الثنائية 2FA بالعربي — أدلة التكنولوجيون المصريون</title>
+<meta name="description" content="دليل عربي كامل للمصادقة الثنائية: الفرق بين SMS وTOTP والمفتاح الفيزيائي وpasskeys، أفضل تطبيقات المصادقة، خطوات التفعيل والاسترداد لكل خدمة، وكتالوج 2577 خدمة.">
+<meta name="theme-color" content="#0d6e5a">
+<meta name="author" content="Egyptian Technologists | التكنولوجيون المصريون">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://newtech202643562.github.io/et-guides/twofa/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أدلة التكنولوجيون المصريون">
+<meta property="og:title" content="دليل المصادقة الثنائية 2FA بالعربي — أدلة التكنولوجيون المصريون">
+<meta property="og:description" content="دليل عربي كامل للمصادقة الثنائية: الفرق بين SMS وTOTP والمفتاح الفيزيائي وpasskeys، أفضل تطبيقات المصادقة، خطوات التفعيل والاسترداد لكل خدمة، وكتالوج 2577 خدمة.">
+<meta property="og:url" content="https://newtech202643562.github.io/et-guides/twofa/">
+<meta property="og:image" content="https://newtech202643562.github.io/et-guides/assets/img/logo-et.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/logo-et.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/logo-et.png">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html">
+      <img src="../assets/img/logo-et.png" alt="شعار التكنولوجيون المصريون" width="36" height="36">
+      <span class="brand-txt"><b>أدلة التكنولوجيون المصريون</b><i>Egyptian Technologists Guides</i></span>
+    </a>
+    <nav class="head-nav" aria-label="أدلة الموقع">
+      <a href="../index.html">الرئيسية</a><a href="../cyber/">الأمن السيبراني</a><a href="../twofa/" aria-current="page">المصادقة الثنائية</a><a href="../ai/">الذكاء الاصطناعي</a><a href="../tools/">كل الأدوات</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.4-6.4l-.7.7M7.3 18.7l-.7.7m12.8 0l-.7-.7M7.3 5.3l-.7-.7M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13.5A8.5 8.5 0 1110.5 3a7 7 0 0010.4 10.5z"/></svg>
+    </button>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <p class="eyebrow"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16.555 3.843l3.602 3.602a2.877 2.877 0 0 1 0 4.069l-2.643 2.643a2.877 2.877 0 0 1 -4.069 0l-.301 -.301l-6.558 6.558a2 2 0 0 1 -1.239 .578l-.175 .008h-1.172a1 1 0 0 1 -.993 -.883l-.007 -.117v-1.172a2 2 0 0 1 .467 -1.284l.119 -.13l.414 -.414h2v-2h2v-2l2.144 -2.144l-.301 -.301a2.877 2.877 0 0 1 0 -4.069l2.643 -2.643a2.877 2.877 0 0 1 4.069 0z" />
+  <path d="M15 9h.01" />
+</svg>الدليل الثاني</p>
+      <h1>دليل المصادقة الثنائية</h1>
+      <p class="lede">إيه الفرق بين SMS والتطبيق والمفتاح والـpasskey، وأنهي تطبيق تختار، وإزاي تفعّل 2FA على كل خدمة مهمة من غير ما تتقفل بره حسابك.</p>
+      <ul class="hero-meta"><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16.555 3.843l3.602 3.602a2.877 2.877 0 0 1 0 4.069l-2.643 2.643a2.877 2.877 0 0 1 -4.069 0l-.301 -.301l-6.558 6.558a2 2 0 0 1 -1.239 .578l-.175 .008h-1.172a1 1 0 0 1 -.993 -.883l-.007 -.117v-1.172a2 2 0 0 1 .467 -1.284l.119 -.13l.414 -.414h2v-2h2v-2l2.144 -2.144l-.301 -.301a2.877 2.877 0 0 1 0 -4.069l2.643 -2.643a2.877 2.877 0 0 1 4.069 0z" />
+  <path d="M15 9h.01" />
+</svg>10 تطبيق</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M3.6 9h16.8" />
+  <path d="M3.6 15h16.8" />
+  <path d="M11.5 3a17 17 0 0 0 0 18" />
+  <path d="M12.5 3a17 17 0 0 1 0 18" />
+</svg>2577 خدمة</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" />
+</svg>قائمة تحقق</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" />
+</svg>خطوات استرداد</li></ul>
+    </div>
+    <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+<rect x="82" y="18" width="96" height="184" rx="18" stroke="var(--brand)" stroke-width="2.5" fill="var(--brand)" fill-opacity=".05"/>
+<rect x="112" y="30" width="36" height="6" rx="3" fill="var(--brand)" opacity=".35"/>
+<rect x="100" y="58" width="60" height="46" rx="10" stroke="var(--brand)" stroke-width="2.5"/>
+<circle cx="120" cy="81" r="9" stroke="var(--brand)" stroke-width="2.5"/><path d="M129 81h17M141 81v7M135 81v5" stroke="var(--brand)" stroke-width="2.5" stroke-linecap="round"/>
+<g fill="var(--brand)"><circle cx="110" cy="126" r="4"/><circle cx="130" cy="126" r="4"/><circle cx="150" cy="126" r="4"/><circle cx="110" cy="146" r="4"/><circle cx="130" cy="146" r="4"/><circle cx="150" cy="146" r="4"/><circle cx="110" cy="166" r="4"/><circle cx="130" cy="166" r="4"/><circle cx="150" cy="166" r="4"/></g>
+<path d="M56 96a74 74 0 0114-38M204 96a74 74 0 00-14-38" stroke="var(--brand)" stroke-width="2" stroke-dasharray="5 6" opacity=".5"/>
+<circle cx="44" cy="112" r="9" stroke="var(--brand)" stroke-width="2"/><circle cx="216" cy="112" r="9" stroke="var(--brand)" stroke-width="2"/>
+</svg></div>
+  </div>
+</section>
+<main id="main" class="wrap layout"><aside class="toc" aria-label="فهرس الصفحة"><h2>في الصفحة</h2><nav><ol><li><a href="#compare">المقارنة</a></li><li><a href="#apps">تطبيقات المصادقة</a></li><li><a href="#services">خطوات التفعيل لكل خدمة</a></li><li><a href="#before">قبل ما تفعّل</a></li><li><a href="#warn">تحذيرات</a></li><li><a href="#check">قائمة التحقق</a></li><li><a href="#catalog">كتالوج كل الخدمات (2577)</a></li></ol></nav></aside><div class="content"><section class="section" id="compare"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M4 20h14" />
+</svg></span>المقارنة</h2><p>خمس طرق شائعة، مرتبة من الأضعف للأقوى. المبدأ واحد: حاجة تعرفها (كلمة المرور) + حاجة معاك (تليفون أو مفتاح).</p><div class="table-wrap"><table class=""><thead><tr><th>الطريقة</th><th>بتشتغل إزاي</th><th>القوة</th><th>الميزة</th><th>العيب</th><th>تستخدمها إمتى</th></tr></thead><tbody><tr><td class="name-cell" data-label="الطريقة">📱 رسالة نصية (SMS)</td><td data-label="بتشتغل إزاي">كود من ٦ أرقام يوصلك على رقم شريحتك بعد كلمة المرور.</td><td data-label="القوة"><span class="meter"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span><div class="small">ضعيف</div></td><td data-label="الميزة">شغال في كل خدمة تقريباً وبلا تطبيق.</td><td data-label="العيب">معرّض لسرقة الشريحة (SIM swap) واعتراض الرسائل، وما يوصلكش لو الشبكة ضعيفة أو خارج التغطية.</td><td data-label="تستخدمها إمتى">استخدمه فقط لو الخدمة لا تدعم أي طريقة أقوى.</td></tr><tr><td class="name-cell" data-label="الطريقة">🔢 تطبيق رموز (TOTP)</td><td data-label="بتشتغل إزاي">تطبيق على تليفونك يولّد كود جديد كل ٣٠ ثانية، والكود يتحسب من مفتاح سري عندك أنت مش عند الشركة.</td><td data-label="القوة"><span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div class="small">قوي</div></td><td data-label="الميزة">يعمل بدون إنترنت وبدون رسائل، ومجاني، ولا يقدر حد يعترضه من الشبكة.</td><td data-label="العيب">لو ضاع التليفون ومفيش نسخة احتياطية، الدخول بيصعب جداً.</td><td data-label="تستخدمها إمتى">الخيار الافتراضي لأغلب حساباتك: الإيميل والسوشيال والشغل.</td></tr><tr><td class="name-cell" data-label="الطريقة">🔔 إشعار موافقة (Push)</td><td data-label="بتشتغل إزاي">توصلك رسالة داخل التطبيق فيها «موافق؟» فتضغط بدل ما تكتب كود.</td><td data-label="القوة"><span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div class="small">قوي</div></td><td data-label="الميزة">أسرع وأسهل من الكود، ويوريك مكان ووقت محاولة الدخول.</td><td data-label="العيب">معرّض لهجوم إرهاق الموافقة (MFA fatigue): يبعتوا طلبات كتير لحد ما تضغط موافق بالغلط.</td><td data-label="تستخدمها إمتى">حسابات العمل وحساب مايكروسوفت.</td></tr><tr><td class="name-cell" data-label="الطريقة">🔑 مفتاح فيزيائي (FIDO2 / U2F)</td><td data-label="بتشتغل إزاي">مفتاح USB أو NFC بتضغطه بعد كلمة المرور، وهو بيتحقق من عنوان الموقع نفسه.</td><td data-label="القوة"><span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><div class="small">الأقوى</div></td><td data-label="الميزة">مقاوم للتصيد تماماً: المفتاح ما بيشتغلش على موقع مزيّف، ولا فيه كود يتقرأ أو يتبعت.</td><td data-label="العيب">بتشتري مفتاح (أو اتنين)، ولازم تشيله معاك.</td><td data-label="تستخدمها إمتى">الإيميل الأساسي، البنك، وحساب العمل الحسّاس.</td></tr><tr><td class="name-cell" data-label="الطريقة">🧬 Passkeys (بصمة / وش)</td><td data-label="بتشتغل إزاي">بدل كلمة المرور، بتدخل ببصمة إصبعك أو وشك على جهازك، والمفتاح متخزن مشفّر عندك.</td><td data-label="القوة"><span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><div class="small">قوي جداً</div></td><td data-label="الميزة">أسرع من الباسورد ومقاوم للتصيد، وما فيش كلمة مرور تتسرّب.</td><td data-label="العيب">مرتبط بمنصة الجهاز (Apple/Google/Windows)، ونقل الحساب بين المنصات لسه محدود.</td><td data-label="تستخدمها إمتى">أي خدمة بتدعمها، خصوصاً لو بتدخل من جهازك الشخصي.</td></tr></tbody></table></div><div class="note"><h4>الخلاصة في سطر</h4><p>لو هتفعّل حاجة واحدة النهاردة: تطبيق رموز (TOTP) على الإيميل الأساسي، ورموز احتياط مطبوعة. لو الحساب مهم جدًا (بنك، بريد العمل، GitHub): مفتاح أمان أو passkey.</p></div></section><section class="section" id="apps"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14z" />
+  <path d="M11 4h2" />
+  <path d="M12 17v.01" />
+</svg></span>تطبيقات المصادقة</h2><p>كلهم بيولّدوا نفس نوع الأكواد (TOTP)، والفرق في النسخ الاحتياطي والتشفير والمنصات والسعر.</p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/google-auth.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://support.google.com/accounts/answer/1066447" target="_blank" rel="noopener noreferrer">Google Authenticator</a></h3><p class="t-desc"></p><p class="t-desc" style="margin-top:.35rem"><strong>المنصات:</strong> أندرويد، آيفون<br><strong>نسخة احتياطية:</strong> نعم — تصدير QR أو مزامنة داخل حساب جوجل<br><strong>التشفير:</strong> البيانات على الجهاز، والمزامنة مشفّرة بحساب جوجل</p><p class="t-desc" style="margin-top:.35rem"><strong>امتى تختاره:</strong> أبسط اختيار مجاني لو معاك حساب جوجل ومش محتاج مزامنة بين منصتين.</p><div class="t-foot"><span class="tag neutral">مجاني</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/microsoft-auth.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.microsoft.com/en-us/security/mobile-authenticator-app" target="_blank" rel="noopener noreferrer">Microsoft Authenticator</a></h3><p class="t-desc"></p><p class="t-desc" style="margin-top:.35rem"><strong>المنصات:</strong> أندرويد، آيفون<br><strong>نسخة احتياطية:</strong> نعم — نسخة سحابية بحساب مايكروسوفت شخصي<br><strong>التشفير:</strong> نسخة مشفّرة داخل حسابك</p><p class="t-desc" style="margin-top:.35rem"><strong>امتى تختاره:</strong> لو بتستخدم مايكروسوفت أو حساب شغل، لأن الإشعار بضغطة أسرع من الكود.</p><div class="t-foot"><span class="tag neutral">مجاني</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/authy.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://authy.com" target="_blank" rel="noopener noreferrer">Authy</a></h3><p class="t-desc"></p><p class="t-desc" style="margin-top:.35rem"><strong>المنصات:</strong> أندرويد، آيفون (تطبيقات سطح المكتب اتوقفت)<br><strong>نسخة احتياطية:</strong> نعم — نسخ احتياطي مربوط برقم تليفون<br><strong>التشفير:</strong> نسخة مشفّرة بكلمة سر بتحددها</p><p class="t-desc" style="margin-top:.35rem"><strong>امتى تختاره:</strong> لو محتاج نفس الرموز على أكتر من جهاز، لكن انتبه إن النسخ مربوط برقمك.</p><div class="t-foot"><span class="tag neutral">مجاني</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/aegis.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://getaegis.app" target="_blank" rel="noopener noreferrer">Aegis Authenticator</a></h3><p class="t-desc"></p><p class="t-desc" style="margin-top:.35rem"><strong>المنصات:</strong> أندرويد فقط<br><strong>نسخة احتياطية:</strong> نعم — تصدير مشفّر لملف<br><strong>التشفير:</strong> تشفير كامل للقاعدة (AES)</p><p class="t-desc" style="margin-top:.35rem"><strong>امتى تختاره:</strong> أفضل اختيار لأندرويد لو عايز تحكم كامل ونسخة محلية بدون سحابة.</p><div class="t-foot"><span class="tag neutral">مجاني ومفتوح المصدر</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/2fas.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://2fas.com" target="_blank" rel="noopener noreferrer">2FAS</a></h3><p class="t-desc"></p><p class="t-desc" style="margin-top:.35rem"><strong>المنصات:</strong> أندرويد، آيفون، إضافة متصفح<br><strong>نسخة احتياطية:</strong> نعم — نسخة مشفّرة (iCloud أو Google Drive أو ملف)<br><strong>التشفير:</strong> تشفير من الطرف للطرف للنسخة</p><p class="t-desc" style="margin-top:.35rem"><strong>امتى تختاره:</strong> لو عندك آيفون وأندرويد مع بعض وعايز مزامنة مشفّرة.</p><div class="t-foot"><span class="tag neutral">مجاني</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/ente-auth.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://ente.io/auth/" target="_blank" rel="noopener noreferrer">Ente Auth</a></h3><p class="t-desc"></p><p class="t-desc" style="margin-top:.35rem"><strong>المنصات:</strong> أندرويد، آيفون، سطح المكتب، الويب<br><strong>نسخة احتياطية:</strong> نعم — نسخة سحابية مشفّرة من الطرف للطرف<br><strong>التشفير:</strong> E2EE: المفتاح عندك مش عند الشركة</p><p class="t-desc" style="margin-top:.35rem"><strong>امتى تختاره:</strong> لو عايز نسخة سحابية بدون ما الشركة تقدر تقرا رموزك.</p><div class="t-foot"><span class="tag neutral">مجاني ومفتوح المصدر (خطة مدفوعة للاحتراف)</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/bitwarden.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://bitwarden.com/products/authenticator/" target="_blank" rel="noopener noreferrer">Bitwarden Authenticator</a></h3><p class="t-desc"></p><p class="t-desc" style="margin-top:.35rem"><strong>المنصات:</strong> أندرويد، آيفون، إضافات المتصفح، سطح المكتب<br><strong>نسخة احتياطية:</strong> نعم — داخل خزنة Bitwarden<br><strong>التشفير:</strong> خزنة مشفّرة من الطرف للطرف</p><p class="t-desc" style="margin-top:.35rem"><strong>امتى تختاره:</strong> لو مدير كلماتك بالفعل Bitwarden وعايز كل حاجة في مكان واحد.</p><div class="t-foot"><span class="tag neutral">مجاني (مدفوع للفرق)</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/onepassword.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://1password.com" target="_blank" rel="noopener noreferrer">1Password</a></h3><p class="t-desc"></p><p class="t-desc" style="margin-top:.35rem"><strong>المنصات:</strong> كل المنصات<br><strong>نسخة احتياطية:</strong> نعم — خزنة متزامنة + Emergency Kit<br><strong>التشفير:</strong> خزنة مشفّرة بمفتاحين (كلمة السر + مفتاح الحساب)</p><p class="t-desc" style="margin-top:.35rem"><strong>امتى تختاره:</strong> لو عايز تنظيم احترافي للفريق والعائلة مع رموز 2FA جوه الخزنة.</p><div class="t-foot"><span class="tag neutral">مدفوع (تجربة مجانية)</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/yubikey.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.yubico.com" target="_blank" rel="noopener noreferrer">YubiKey</a></h3><p class="t-desc"></p><p class="t-desc" style="margin-top:.35rem"><strong>المنصات:</strong> USB-A/USB-C/NFC<br><strong>نسخة احتياطية:</strong> بتشتري مفتاح تاني كنسخة<br><strong>التشفير:</strong> المفتاح نفسه مش بيطلع أي سر</p><p class="t-desc" style="margin-top:.35rem"><strong>امتى تختاره:</strong> أقصى حماية لحساب الإيميل والبنك، خصوصاً لو أنت مستهدف.</p><div class="t-foot"><span class="tag neutral">مدفوع (جهاز)</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/titan.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://store.google.com/product/titan_security_key" target="_blank" rel="noopener noreferrer">Google Titan Security Key</a></h3><p class="t-desc"></p><p class="t-desc" style="margin-top:.35rem"><strong>المنصات:</strong> USB/NFC/Bluetooth<br><strong>نسخة احتياطية:</strong> لازم مفتاح احتياطي<br><strong>التشفير:</strong> مفتاح فيزيائي بمعيار FIDO2</p><p class="t-desc" style="margin-top:.35rem"><strong>امتى تختاره:</strong> لو داخل نظام جوجل وعايز مفتاح فيزيائي بسعر أقل من YubiKey.</p><div class="t-foot"><span class="tag neutral">مدفوع (جهاز)</span></div></div></article></div></section><section class="section" id="services"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" />
+</svg></span>خطوات التفعيل لكل خدمة</h2><p>اضغط على اسم الخدمة تشوف الخطوات والاسترداد. الخطوات مكتوبة على الواجهات الحالية، ولو في اختلاف بسيط في الأسماء ابحث عن كلمة «أمان» أو «Security».</p><details class="acc" open><summary>🔵<span>حساب Google (Gmail)</span></summary><div class="acc-body"><h4>خطوات التفعيل</h4><ol><li>افتح myaccount.google.com/security واختار «المصادقة بخطوتين».</li><li>اضغط «ابدأ» وادخل كلمة المرور.</li><li>اختار «تطبيق مصادقة» وامسح كود QR بتطبيق زي Google Authenticator أو Aegis.</li><li>اكتب الرمز اللي ظهر في التطبيق للتأكيد.</li><li>أضف رقم تليفون احتياطي، واضغط «تشغيل».</li><li>نزّل رموز الاحتياط (10 رموز) واحفظهم بره التليفون.</li></ol><h4>لو فقدت التليفون / الاسترداد</h4><ul><li>لو معاك رموز احتياط: ادخل بها من صفحة تسجيل الدخول.</li><li>لو مفيش: من صفحة الدخول اختار «جرب طريقة أخرى» ثم «استرداد الحساب» واتبع التحقق (ممكن ياخد أيام).</li><li>جهاز موثوق مسجّل دخوله قبل كده يقدر يوافق على الدخول من «إعدادات الأمان».</li></ul><p><a href="https://support.google.com/accounts/answer/185839" target="_blank" rel="noopener noreferrer">دليل الخدمة الرسمي ←</a></p></div></details><details class="acc"><summary>🟦<span>حساب Microsoft (Outlook)</span></summary><div class="acc-body"><h4>خطوات التفعيل</h4><ol><li>افتح account.microsoft.com/security واختار «خيارات أمان متقدمة».</li><li>شغّل «التحقق بخطوتين» واختار تطبيق Microsoft Authenticator.</li><li>امسح كود QR، أو استخدم الإيميل/الرقم البديل.</li><li>أكّد الرمز، واحفظ رمز الاسترداد اللي بيظهر.</li><li>راجع «طرق تسجيل الدخول» وامسح أي طريقة قديمة مش بتستخدمها.</li></ol><h4>لو فقدت التليفون / الاسترداد</h4><ul><li>استخدم رمز الاسترداد المحفوظ.</li><li>لو مفيش: صفحة استرداد الحساب من account.live.com/acsr واملأ الفورم — الرد ممكن ياخد ٢٤-٤٨ ساعة.</li><li>لو التطبيق على تليفون قديم: اختار «طريقة أخرى» واستخدم الإيميل البديل.</li></ul><p><a href="https://account.microsoft.com/security" target="_blank" rel="noopener noreferrer">دليل الخدمة الرسمي ←</a></p></div></details><details class="acc"><summary>🍎<span>Apple ID</span></summary><div class="acc-body"><h4>خطوات التفعيل</h4><ol><li>من الآيفون: الإعدادات ← اسمك ← تسجيل الدخول والأمان ← «التحقق بخطوتين».</li><li>اضغط «تشغيل» وادخل رقم تليفون تقدر تستقبل عليه كود.</li><li>أكّد الكود اللي وصلك، وبكده الرقم بقى جهاز موثوق.</li><li>فعّل «مفتاح استرداد الحساب» من نفس الصفحة واحفظه ورقياً.</li><li>سجّل دخول من جهاز Apple تاني عشان يبقى نسخة احتياطية.</li></ol><h4>لو فقدت التليفون / الاسترداد</h4><ul><li>لو معاك مفتاح استرداد: استخدمه من iforgot.apple.com.</li><li>لو مفيش: iforgot.apple.com واتبع خطوات الاسترداد، وممكن يطلب انتظار لحد ٢٤ ساعة.</li><li>جهاز موثوق أو رقم تليفون تاني مسجّل بيستقبل كود الدخول.</li></ul><p><a href="https://support.apple.com/en-us/102660" target="_blank" rel="noopener noreferrer">دليل الخدمة الرسمي ←</a></p></div></details><details class="acc"><summary>📘<span>Facebook</span></summary><div class="acc-body"><h4>خطوات التفعيل</h4><ol><li>الإعدادات والخصوصية ← الإعدادات ← «الأمان وتسجيل الدخول».</li><li>اختار «المصادقة الثنائية» واضغط تعديل.</li><li>اختار «تطبيق مصادقة» (أقوى من الرسائل) وامسح الكود.</li><li>اكتب الرمز، وأضف رقم احتياطي.</li><li>احفظ رموز الاسترداد.</li></ol><h4>لو فقدت التليفون / الاسترداد</h4><ul><li>استخدم رمز استرداد من صفحة تسجيل الدخول.</li><li>لو مفيش: من صفحة الدخول اختار «جرب طريقة أخرى» ← «اتصل بنا» واتبع التحقق بالهوية.</li><li>لما تفعّل لأول مرة، فيسبوك بيدي ١٠ رموز — نزّلهم فوراً.</li></ul><p><a href="https://www.facebook.com/help/148233965247823" target="_blank" rel="noopener noreferrer">دليل الخدمة الرسمي ←</a></p></div></details><details class="acc"><summary>💬<span>WhatsApp</span></summary><div class="acc-body"><h4>خطوات التفعيل</h4><ol><li>افتح الإعدادات ← الحساب ← «التحقق بخطوتين».</li><li>اضغط تشغيل واكتب PIN من ٦ أرقام.</li><li>أضف إيميل احتياطي (مهم جداً لو نسيت الـPIN).</li><li>أكّد الإيميل من الرسالة اللي توصلك.</li><li>لو رقّيت لـpasskey على أندرويد، فعّلها كمان من نفس الصفحة.</li></ol><h4>لو فقدت التليفون / الاسترداد</h4><ul><li>لو نسيت الـPIN: استخدم الإيميل الاحتياطي، أو استنى ٧ أيام بعد ما تحاول.</li><li>لو غيّرت الرقم: لازم تفعّل الـ2FA من جديد على الرقم الجديد.</li><li>احتفظ بالإيميل محدّث، لأنه هو طريق الاسترداد الوحيد.</li></ul><p><a href="https://faq.whatsapp.com/" target="_blank" rel="noopener noreferrer">دليل الخدمة الرسمي ←</a></p></div></details><details class="acc"><summary>📸<span>Instagram</span></summary><div class="acc-body"><h4>خطوات التفعيل</h4><ol><li>الإعدادات ← «مركز الحسابات» (Meta) ← كلمة المرور والأمان.</li><li>اختار «المصادقة الثنائية» واختار حسابك.</li><li>اختار «تطبيق مصادقة» وامسح الكود.</li><li>أكّد الرمز، وأضف طرق احتياطية (رقم/إيميل).</li><li>نزّل رموز الاحتياط من نفس الصفحة.</li></ol><h4>لو فقدت التليفون / الاسترداد</h4><ul><li>رموز الاحتياط أو تطبيق المصادقة على جهاز تاني.</li><li>لو مفيش: من صفحة الدخول «جرب طريقة أخرى» واتبع التحقق بالفيديو/الهوية لو متاح.</li><li>لو الحساب مربوط بمركز حسابات Meta، أي حساب تاني في المركز يقدر يساعد.</li></ul><p><a href="https://help.instagram.com/566810106808145" target="_blank" rel="noopener noreferrer">دليل الخدمة الرسمي ←</a></p></div></details><details class="acc"><summary>✈️<span>Telegram</span></summary><div class="acc-body"><h4>خطوات التفعيل</h4><ol><li>الإعدادات ← الخصوصية والأمان ← «التحقق بخطوتين».</li><li>اضغط «إعداد كلمة مرور إضافية» واكتب كلمة قوية.</li><li>أضف إيميل استرداد وأكّده من الكود.</li><li>سجّل خروج من الأجهزة القديمة من «الأجهزة».</li><li>مش محتاج تطبيق مصادقة: Telegram بيستخدم كلمة مرور إضافية + كود.</li></ol><h4>لو فقدت التليفون / الاسترداد</h4><ul><li>كلمة المرور الإضافية نفسها هي الطريقة الأساسية.</li><li>لو نسيتها: إيميل الاسترداد بيوصلك كود لإعادة التعيين.</li><li>لو الإيميل مش متاح: بتقدر تمسح الحساب من رقمك بعد انتظار ٧ أيام.</li></ul><p><a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer">دليل الخدمة الرسمي ←</a></p></div></details><details class="acc"><summary>🐙<span>GitHub</span></summary><div class="acc-body"><h4>خطوات التفعيل</h4><ol><li>Settings ← «Password and authentication» ← «Enable two-factor authentication».</li><li>اختار «Authenticator app» وامسح الكود، أو «Security key» لمفتاح فيزيائي.</li><li>اكتب الرمز للتأكيد.</li><li>نزّل «Recovery codes» واحفظهم بره الجهاز.</li><li>لو عندك SSH، فعّل الـ2FA على الـSSH keys كمان.</li></ol><h4>لو فقدت التليفون / الاسترداد</h4><ul><li>رموز الاسترداد (كل رمز بيشتغل مرة واحدة).</li><li>لو ضاع كل حاجة: استرداد الحساب عبر GitHub Support مع إثبات الملكية.</li><li>مفتاح SSH مسجّل بيخليك تكمل شغل من التيرمنال لحد ما تسترد.</li></ul><p><a href="https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication" target="_blank" rel="noopener noreferrer">دليل الخدمة الرسمي ←</a></p></div></details><details class="acc"><summary>✖️<span>X (تويتر)</span></summary><div class="acc-body"><h4>خطوات التفعيل</h4><ol><li>Settings and privacy ← «Security and account access» ← «Security».</li><li>اختار «Two-factor authentication» ← «Authentication app».</li><li>امسح الكود واكتب الرمز.</li><li>احفظ كود الاسترداد اللي بيظهر.</li><li>لو عندك حساب X Premium، اختار «Security key» لمفتاح فيزيائي.</li></ol><h4>لو فقدت التليفون / الاسترداد</h4><ul><li>كود الاسترداد المحفوظ.</li><li>لو مفيش: من صفحة الدخول اختار «Need help?» واتبع الاسترداد بالإيميل/الرقم.</li><li>حساب على نفس رقم التليفون بيستقبل كود بديل لو مضاف.</li></ul><p><a href="https://help.x.com/en/managing-your-account/two-factor-authentication" target="_blank" rel="noopener noreferrer">دليل الخدمة الرسمي ←</a></p></div></details><details class="acc"><summary>🏦<span>البنوك المصرية (خطوات عامة)</span></summary><div class="acc-body"><p class="muted">الروابط: البنك الأهلي المصري، بنك مصر، وCIB — كل بنك بيحط الخطوات داخل تطبيقه.</p><h4>خطوات التفعيل</h4><ol><li>افتح تطبيق البنك وادخل على «الأمان» أو «الإعدادات».</li><li>اختار «التحقق بخطوتين» أو «الرمز الأمني».</li><li>اختار تطبيق المصادقة لو متاح، وإلا اختار رمز نصي على رقمك المسجّل.</li><li>أكّد بـOTP بيوصلك على الرقم.</li><li>سجّل رموز الاسترداد لو التطبيق بيوفرها، وحدّث رقمك في الفرع لو قديم.</li></ol><h4>لو فقدت التليفون / الاسترداد</h4><ul><li>البنوك ما بتعتمدش على رموز احتياط — الاسترداد بيتم بالفرع أو الخط الساخن مع إثبات هوية.</li><li>حدّث رقم الموبايل المسجّل في البنك قبل ما تفعّل، لأن الرقم القديم هو أكبر سبب للقفل.</li><li>خليك فاكر إن موظف البنك ما بيطلبش منك الـOTP أبداً.</li></ul><p><a href="https://www.nbe.com.eg" target="_blank" rel="noopener noreferrer">دليل الخدمة الرسمي ←</a></p></div></details><details class="acc"><summary>🧩<span>WordPress</span></summary><div class="acc-body"><h4>خطوات التفعيل</h4><ol><li>من لوحة التحكم: Plugins ← Add New وابحث عن «Two Factor».</li><li>ثبّت إضافة Two Factor وفعّلها.</li><li>من «Users ← Your Profile» اختار «Two Factor Options».</li><li>فعّل «Time Based One-Time Password» وامسح الكود بتطبيق المصادقة.</li><li>احفظ «Backup Codes» من نفس الصفحة، وفعّل 2FA لكل حساب مدير.</li></ol><h4>لو فقدت التليفون / الاسترداد</h4><ul><li>استخدم Backup Codes من صفحة الملف الشخصي.</li><li>لو مقفول تماماً: ادخل على قاعدة البيانات وعطّل الإضافة من جدول users meta، أو استخدم «Emergency Codes» لو مفعّلة.</li><li>على ووردبريس.كوم: الأمان ← المصادقة الثنائية من إعدادات الحساب.</li></ul><p><a href="https://wordpress.org/plugins/two-factor/" target="_blank" rel="noopener noreferrer">دليل الخدمة الرسمي ←</a></p></div></details></section><section class="section" id="before"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M12 8v4" />
+  <path d="M12 16h.01" />
+</svg></span>قبل ما تفعّل</h2><p>خمس خطوات قبل ما تفعّل، عشان ما تتقفلش بره حسابك.</p><div class="grid cols-2"><article class="card "><span class="gc-ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" />
+</svg></span><h3>احفظ رموز الاحتياط في مكان بره التليفون</h3><p class="small">كل خدمة بتديك ٨-١٠ رموز مرة واحدة. اطبعهم أو حطهم في مدير كلمات. لو ضاع التليفون دول طريقك الوحيد للدخول.</p></article><article class="card "><span class="gc-ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" />
+</svg></span><h3>حدّث إيميل الاسترداد</h3><p class="small">الإيميل الاحتياطي لازم يكون إيميل تقدر تدخله من غير التليفون الضايع — يعني مش نفس الحساب اللي بتأمّنه.</p></article><article class="card "><span class="gc-ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" />
+</svg></span><h3>فعّل على جهاز تاني أو تطبيق تاني</h3><p class="small">سجّل نفس مفتاح TOTP في تطبيق على تابلت أو سطح مكتب. النسخة الثانية تنقذك لو التليفون ضاع.</p></article><article class="card "><span class="gc-ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" />
+</svg></span><h3>خزّن المفاتيح السرية (Seed) مش بس الكود</h3><p class="small">لما تمسح QR، احفظ النص السري اللي جنبه في مدير كلمات. منه تقدر ترجّع الرموز في أي تطبيق.</p></article><article class="card "><span class="gc-ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" />
+</svg></span><h3>ابدأ بالإيميل الأساسي</h3><p class="small">الإيميل هو مفتاح استرداد كل الحسابات التانية. أمّنه بمفتاح فيزيائي أو TOTP قبل أي حاجة.</p></article></div><div class="warn"><h4>لو فقدت التليفون</h4><p>الترتيب الصح: ١) رمز احتياطي من اللي حفظتهم. ٢) تطبيق المصادقة على جهاز تاني لو مسجّل نفس المفتاح. ٣) مفتاح فيزيائي احتياطي. ٤) صفحة الاسترداد الرسمية. ٥) الدعم مع إثبات هوية — وده اللي بياخد أيام.</p></div></section><section class="section" id="warn"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 9v4" />
+  <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z" />
+  <path d="M12 16h.01" />
+</svg></span>تحذيرات</h2><p>تحذيرات لازم تعرفها قبل ما تعتمد على 2FA كحل كامل.</p><div class="warn"><h4>SIM swap: سرقة الرقم نفسه</h4><p>المحتال بيقنع شبكة المحمول تنقل رقمك لشريحة عنده، وبكده يستقبل كل رسائلك وأكوادك. الحماية: ما تعتمدش على SMS كطريقة وحيدة، وفعّل قفل الشريحة/PIN عند المشغّل، ولو الشبكة قطعت من غير سبب تابع فوراً.</p></div><div class="warn"><h4>رموز بتوصلك على واتساب</h4><p>أي كود تحقق بيوصلك على واتساب معناه إن حد بيحاول يدخل حسابك وعنده رقمك. ما تبعتش الكود لأي حد، ولا تحوّل واتساب لجهاز تاني بطلب من شخص.</p></div><div class="warn"><h4>مواقع بتطلب منك كود OTP</h4><p>لو موقع أو «موظف دعم» طلب منك كود من تطبيق المصادقة، ده احتيال بنسبة ١٠٠٪. الكود ده تبعته لموقع واحد بس: الموقع اللي أنت فاتحه بنفسك.</p></div><div class="warn"><h4>تطبيقات مصادقة مزيّفة</h4><p>نزّل التطبيقات من Google Play أو App Store من الرابط الرسمي بس، واتأكد من اسم المطوّر. التطبيق المزيّف بيبعت رموزك لحد تاني.</p></div><div class="warn"><h4>موافقة على إشعار مش متوقعها</h4><p>لو وصلك إشعار «هل بتحاول تدخل؟» وأنت مش بتدخل، اضغط رفض وغيّر كلمة المرور فوراً. متضغطش موافق «عشان يبطل يزعجني».</p></div></section><section class="section" id="check"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" />
+</svg></span>قائمة التحقق</h2><p>علّم على اللي خلصته. التقدم بيتحفظ في متصفحك لوحده (localStorage) — مفيش سيرفر ولا حساب.</p><div id="checkApp"><div class="progress"><span id="checkBar"></span></div><div class="count" id="checkCount"></div><div class="card" style="padding:0"><div class="check"><input type="checkbox" id="chk0"><label for="chk0">فعّلت 2FA على الإيميل الأساسي بطريقة غير الرسائل النصية</label></div><div class="check"><input type="checkbox" id="chk1"><label for="chk1">نزّلت رموز الاحتياط وحفظتهم بره التليفون</label></div><div class="check"><input type="checkbox" id="chk2"><label for="chk2">إيميل الاسترداد محدّث وبقدر أدخله من غير تليفوني</label></div><div class="check"><input type="checkbox" id="chk3"><label for="chk3">فعّلت نفس المفتاح على تطبيق تاني (تابلت/سطح مكتب)</label></div><div class="check"><input type="checkbox" id="chk4"><label for="chk4">حفظت المفاتيح السرية (Seed) في مدير كلمات</label></div><div class="check"><input type="checkbox" id="chk5"><label for="chk5">فعّلت 2FA على: واتساب، إنستجرام، فيسبوك، تيليجرام</label></div><div class="check"><input type="checkbox" id="chk6"><label for="chk6">فعّلت 2FA على GitHub وحساب العمل</label></div><div class="check"><input type="checkbox" id="chk7"><label for="chk7">سجّلت مفتاح فيزيائي أو passkey على الأقل لحساب واحد مهم</label></div><div class="check"><input type="checkbox" id="chk8"><label for="chk8">شلت الأجهزة والجلسات القديمة من إعدادات الأمان</label></div><div class="check"><input type="checkbox" id="chk9"><label for="chk9">عندي رقم تليفون احتياطي محدّث عند البنك والشبكة</label></div></div><button class="chip" id="checkReset" type="button" style="margin-top:1rem">إعادة ضبط القائمة</button></div></section><section class="section" id="catalog"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M15 15m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M18.5 18.5l2.5 2.5" />
+  <path d="M4 6h16" />
+  <path d="M4 12h4" />
+  <path d="M4 18h4" />
+</svg></span>كتالوج كل الخدمات (2577)</h2><p>كتالوج مأخوذ من مشروع <a href="https://github.com/2factorauth/twofactorauth" target="_blank" rel="noopener noreferrer">2factorauth</a> (رخصة MIT)، محفوظ داخل الموقع ويشتغل بدون إنترنت. اللينك في كل خدمة هو دليل التوثيق الرسمي.</p><div id="catalogApp" data-src="../data/catalog.json" data-assets="../assets/"><div class="controls"><div class="search-box"><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+  <path d="M21 21l-6 -6" />
+</svg></span><input id="cq" type="search" placeholder="ابحث باسم الخدمة أو الدومين…" aria-label="بحث في الكتالوج" autocomplete="off"></div></div><div class="controls" id="catFilters" role="group" aria-label="تصفية بنوع التحقق"><button class="chip" type="button" data-value="" aria-pressed="true">كل الأنواع</button><button class="chip" type="button" data-value="totp" aria-pressed="false">تطبيق رموز</button><button class="chip" type="button" data-value="sms" aria-pressed="false">رسالة نصية</button><button class="chip" type="button" data-value="u2f" aria-pressed="false">مفتاح أمان</button><button class="chip" type="button" data-value="hardware" aria-pressed="false">جهاز فيزيائي</button><button class="chip" type="button" data-value="call" aria-pressed="false">مكالمة</button><button class="chip" type="button" data-value="email" aria-pressed="false">إيميل</button></div><div class="count" id="catCount">بيتم تحميل الكتالوج…</div><div class="cat-list" id="catList"></div><div class="center" style="margin-top:1rem"><button class="chip" id="catMore" type="button" hidden>عرض المزيد</button></div></div><div class="note"><h4>ملاحظة عن اللوجوهات</h4><p>لوجو كل خدمة محفوظ محليًا داخل الموقع (وقت البناء)، فمفيش أي طلب لوجو وقت التصفح. الخدمات اللي ملهاش لوجو متاح بيظهر لها بديل بحرف ملوّن.</p></div></section></div></main><footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="../assets/img/logo-et.png" alt="" width="44" height="44">
+        <div>
+          <strong>أدلة التكنولوجيون المصريون</strong>
+          <p>أدلة عملية بالعربي في الأمن السيبراني والمصادقة الثنائية والذكاء الاصطناعي وأدواته. مبنية على مصادر مفتوحة، وتتحدّث باستمرار.</p>
+        </div>
+      </div>
+      <div>
+        <h4>الأدلة</h4>
+        <ul>
+          <li><a href="../cyber/">دليل الأمن السيبراني</a></li>
+          <li><a href="../twofa/">دليل المصادقة الثنائية</a></li>
+          <li><a href="../ai/">دليل الذكاء الاصطناعي</a></li>
+          <li><a href="../tools/">جدول الأدوات الموحّد</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>الجهة</h4>
+        <ul>
+          <li><a href="https://egyptiantechnologists.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></li>
+          <li><a href="https://egyptiantechnologists.com/courses" target="_blank" rel="noopener noreferrer">الكورسات</a></li>
+          <li><a href="https://egyptiantechnologists.com/contact" target="_blank" rel="noopener noreferrer">تواصل معنا</a></li>
+          <li><a href="https://newtech202643562.github.io/dar3-osint/" target="_blank" rel="noopener noreferrer">درع — أدوات حماية رقمية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 أدلة التكنولوجيون المصريون — التكنولوجيون المصريون. المحتوى تعليمي ولا يُغني عن استشارة مختص.</span>
+      <span>آخر تحديث: ١٨ ديسمبر ٢٠٢٦</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

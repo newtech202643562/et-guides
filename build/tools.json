@@ -1,0 +1,2914 @@
+{
+ "meta": {
+  "title": "دليل أدوات AI عربي",
+  "tagline": "أدوات الذكاء الاصطناعي المشروحة بالعربي، بلينكات متحققة كلها.",
+  "verified_at": "2026-12-18",
+  "last_update": "2026-12-18",
+  "count": 153,
+  "contact_email": "ushbap@mail.instinct.com",
+  "repo": "https://github.com/newtech202643562/ai-tools-ar"
+ },
+ "categories": [
+  {
+   "id": "writing",
+   "name": "كتابة ومحتوى",
+   "icon": "✍️",
+   "desc": "مساعدات الكتابة والتحرير والمحتوى التسويقي."
+  },
+  {
+   "id": "images",
+   "name": "صور وتصميم",
+   "icon": "🎨",
+   "desc": "توليد الصور والتصميم والهوية البصرية."
+  },
+  {
+   "id": "video",
+   "name": "فيديو ومونتاج",
+   "icon": "🎬",
+   "desc": "توليد الفيديو والأفاتار والمونتاج."
+  },
+  {
+   "id": "audio",
+   "name": "صوت وموسيقى",
+   "icon": "🎧",
+   "desc": "تحويل النص لصوت وتوليد الموسيقى ومعالجة الصوت."
+  },
+  {
+   "id": "code",
+   "name": "برمجة",
+   "icon": "💻",
+   "desc": "مساعدات الكود والوكلاء ومحررات AI."
+  },
+  {
+   "id": "research",
+   "name": "بحث أكاديمي",
+   "icon": "📚",
+   "desc": "البحث العلمي ومراجعة الأدبيات وإدارة المراجع."
+  },
+  {
+   "id": "education",
+   "name": "تعليم وشرح",
+   "icon": "🎓",
+   "desc": "الشرح والمدرسين الخصوصيين وأدوات المعلمين."
+  },
+  {
+   "id": "translation",
+   "name": "ترجمة وتفريغ",
+   "icon": "🌐",
+   "desc": "الترجمة وتحويل الصوت إلى نص."
+  },
+  {
+   "id": "productivity",
+   "name": "إنتاجية",
+   "icon": "⚙️",
+   "desc": "تنظيم العمل والملاحظات والاجتماعات والأتمتة."
+  },
+  {
+   "id": "security",
+   "name": "أمن سيبراني",
+   "icon": "🛡️",
+   "desc": "فحص التهديدات وتحليل الملفات وأمن الكود."
+  },
+  {
+   "id": "business",
+   "name": "أعمال وتسويق",
+   "icon": "📈",
+   "desc": "CRM وخدمة العملاء والتسويق وSEO."
+  },
+  {
+   "id": "arabic",
+   "name": "أدوات عربية",
+   "icon": "🕌",
+   "desc": "أدوات مبنية للعربية أو تدعمها بعمق."
+  }
+ ],
+ "tools": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "url": "https://chatgpt.com",
+   "cat": "writing",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "مساعد محادثة من OpenAI يكتب ويحرر ويلخص ويحلل بالعربية.",
+   "fit": "كتابة إيميلات ومقالات وتلخيص نصوص",
+   "long": "نموذج محادثة عام من OpenAI، يفهم العربية الفصحى والعامية المصرية بدرجة جيدة، ويقبل رفع ملفات وصور وتحليلها. النسخة المجانية محدودة بالاستخدام اليومي.",
+   "alts": [
+    "claude",
+    "gemini",
+    "copilot"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "url": "https://claude.ai",
+   "cat": "writing",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "مساعد كتابة وتحليل من Anthropic، قوي في النصوص الطويلة والتفكير المنطقي.",
+   "fit": "تحرير نصوص طويلة وتلخيص مستندات",
+   "long": "يتميز بأسلوب كتابة طبيعي وقدرة على معالجة مستندات ضخمة داخل المحادثة، ومناسب لمن يكتب بالعربية ويريد نصاً مرتباً بلا حشو.",
+   "alts": [
+    "chatgpt",
+    "gemini"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "gemini",
+   "name": "Google Gemini",
+   "url": "https://gemini.google.com",
+   "cat": "writing",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "مساعد Google المدمج مع البحث وخدمات Workspace، يدعم العربية كتابة وصوتاً.",
+   "fit": "بحث وكتابة مرتبطة بخدمات جوجل",
+   "long": "يعطيك إجابات مرتبطة بنتائج بحث حديثة، ويعمل داخل Gmail وDocs، ويفهم الصور والملفات. النسخة المجانية كافية للاستخدام الشخصي.",
+   "alts": [
+    "chatgpt",
+    "claude"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "copilot",
+   "name": "Microsoft Copilot",
+   "url": "https://copilot.microsoft.com",
+   "cat": "writing",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "مساعد مايكروسوفت بالبحث الحي ودمج مع Office وويندوز.",
+   "fit": "كتابة وعروض تقديمية داخل أوفيس",
+   "long": "يوفر بحثاً حديثاً مع مصادر، وتوليد صور، ودمجاً مع Word وPowerPoint وExcel، ويعمل بالعربية في أغلب الواجهات.",
+   "alts": [
+    "chatgpt",
+    "gemini"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "perplexity",
+   "name": "Perplexity",
+   "url": "https://www.perplexity.ai",
+   "cat": "writing",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "محرك بحث بالذكاء الاصطناعي يجاوب بمصادر ولينكات.",
+   "fit": "بحث سريع مع مصادر موثقة",
+   "long": "كل إجابة مصحوبة بلينكات المصادر، وهو مفيد للتحقق السريع. دعمه للعربية جيد في الفهم، لكن جودة المصادر العربية نفسها أقل من الإنجليزية.",
+   "alts": [
+    "chatgpt",
+    "gemini"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "jasper",
+   "name": "Jasper",
+   "url": "https://www.jasper.ai",
+   "cat": "writing",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "منصة كتابة تسويقية للفرق مع قوالب ونبرة صوت للعلامة.",
+   "fit": "محتوى تسويقي بكميات كبيرة",
+   "long": "موجه لفرق التسويق: قوالب للحملات والإعلانات، وضبط نبرة العلامة، وسير عمل للمراجعة. لا توجد نسخة مجانية دائمة.",
+   "alts": [
+    "copyai",
+    "writesonic"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "copyai",
+   "name": "Copy.ai",
+   "url": "https://www.copy.ai",
+   "cat": "writing",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "كتابة إعلانات وإيميلات وسير عمل أتمتة للمحتوى.",
+   "fit": "نصوص إعلانية وسوشيال ميديا",
+   "long": "يجمع بين توليد النصوص وأتمتة خطوات التسويق (GTM)، ويعمل بالعربية في المحتوى القصير أكثر من الطويل.",
+   "alts": [
+    "jasper",
+    "writesonic"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "rytr",
+   "name": "Rytr",
+   "url": "https://rytr.me",
+   "cat": "writing",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "كاتب AI بسيط ورخيص بقوالب جاهزة لعدة أنواع محتوى.",
+   "fit": "منشورات قصيرة بميزانية صغيرة",
+   "long": "أداة خفيفة وسعرها منخفض، مناسبة للمنشورات القصيرة والأوصاف. دعمها للعربية محدود ويحتاج مراجعة بشرية.",
+   "alts": [
+    "copyai",
+    "jasper"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "writesonic",
+   "name": "Writesonic",
+   "url": "https://writesonic.com",
+   "cat": "writing",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "كتابة مقالات SEO وأدوات تسويق وروبوت دردشة.",
+   "fit": "مقالات مدونة وتحسين محركات البحث",
+   "long": "تساعد في بناء مقالات طويلة مبنية على تحليل نتائج البحث، مع أدوات إضافية للدردشة والمحتوى التسويقي.",
+   "alts": [
+    "jasper",
+    "copyai"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "notion-ai",
+   "name": "Notion AI",
+   "url": "https://www.notion.com/product/ai",
+   "cat": "writing",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مساعد داخل Notion يكتب ويلخص ويجاوب من صفحات فريقك.",
+   "fit": "تلخيص ملاحظات ومستندات الفريق",
+   "long": "يعمل على محتوى مساحة عملك نفسها: يلخص، يستخرج مهاماً، ويجاوب على أسئلة من صفحاتك. العربي مفهوم لكن الإخراج أفضل بالإنجليزية.",
+   "alts": [
+    "chatgpt",
+    "notebooklm"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "quillbot",
+   "name": "QuillBot",
+   "url": "https://quillbot.com",
+   "cat": "writing",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": false,
+   "desc": "إعادة صياغة وتدقيق وتلخيص للنصوص، مفيد للطلاب.",
+   "fit": "إعادة صياغة بحث أو مقال",
+   "long": "أدواته: إعادة صياغة، تدقيق، تلخيص، واقتباس. الأقوى في الإنجليزية، والعربية محدودة لكنها مفيدة في الصياغة السريعة.",
+   "alts": [
+    "grammarly"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "grammarly",
+   "name": "Grammarly",
+   "url": "https://www.grammarly.com",
+   "cat": "writing",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تصحيح نحوي وأسلوبي في المتصفح والبرامج.",
+   "fit": "تدقيق إنجليزي احترافي",
+   "long": "يتحقق من القواعد والأسلوب في كل ما تكتبه على المتصفح والبرامج المكتبية. يقدم بعض الدعم للعربية لكن قيمته الحقيقية في الإنجليزية.",
+   "alts": [
+    "quillbot"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "sudowrite",
+   "name": "Sudowrite",
+   "url": "https://www.sudowrite.com",
+   "cat": "writing",
+   "price": "paid",
+   "arabic": "no",
+   "api": true,
+   "desc": "مساعد كتابة إبداعية للروايات والقصة.",
+   "fit": "كتابة رواية أو سيناريو",
+   "long": "مصمم للكتابة الإبداعية: وصف مشاهد، تطوير شخصيات، وإعادة صياغة بأسلوب. يعمل بالإنجليزية أساساً وبدون نسخة مجانية.",
+   "alts": [
+    "chatgpt"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "midjourney",
+   "name": "Midjourney",
+   "url": "https://www.midjourney.com",
+   "cat": "images",
+   "price": "paid",
+   "arabic": "partial",
+   "api": false,
+   "desc": "مولّد صور فنية عالية الجودة بأسلوب سينمائي.",
+   "fit": "صور فنية وموك أب بمستوى عالٍ",
+   "long": "من أقوى مولّدات الصور في الجمال البصري والاتساق الفني. يعمل الآن من الموقع مباشرة، ويحتاج اشتراكاً مدفوعاً بلا نسخة مجانية.",
+   "alts": [
+    "firefly",
+    "leonardo"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "firefly",
+   "name": "Adobe Firefly",
+   "url": "https://firefly.adobe.com",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مولّد صور من Adobe آمن تجارياً ومدمج مع فوتوشوب.",
+   "fit": "صور تجارية وإزالة عناصر",
+   "long": "مدرب على محتوى مرخّص، وهذا يجعله أنسب للاستخدام التجاري. متكامل مع فوتوشوب وإليستريتور، وفيه حصص مجانية شهرية.",
+   "alts": [
+    "midjourney",
+    "canva"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "leonardo",
+   "name": "Leonardo AI",
+   "url": "https://leonardo.ai",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "توليد صور مع تحكم دقيق ونماذج مخصصة وأصول للألعاب.",
+   "fit": "أصول ألعاب وصور منتجات",
+   "long": "يعطي حصصاً مجانية يومية، ونماذج قابلة للتدريب، وأدوات تحكم في التكوين. واجهته إنجليزية بالكامل.",
+   "alts": [
+    "midjourney",
+    "playground"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "ideogram",
+   "name": "Ideogram",
+   "url": "https://ideogram.ai",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مولّد صور قوي في كتابة النص داخل الصورة.",
+   "fit": "بوسترات فيها نص",
+   "long": "يتميز بكتابة نص واضح داخل الصورة، وهو مفيد للبوسترات والشعارات. النص العربي داخل الصورة لا يزال ضعيفاً.",
+   "alts": [
+    "midjourney",
+    "firefly"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "canva",
+   "name": "Canva",
+   "url": "https://www.canva.com",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "تصميم منشورات وعروض ومحتوى سوشيال بالعربية مع أدوات AI.",
+   "fit": "تصميم سوشيال ميديا بدون خبرة",
+   "long": "واجهة عربية كاملة وقوالب تدعم RTL، مع Magic Studio لتوليد النصوص والصور وتفريغ الصوت. أفضل نقطة بداية لغير المصممين.",
+   "alts": [
+    "figma",
+    "adobe-express"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "figma",
+   "name": "Figma",
+   "url": "https://www.figma.com",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تصميم واجهات وتعاون لحظي مع إضافات AI.",
+   "fit": "تصميم واجهات تطبيق أو موقع",
+   "long": "المعيار الفعلي لتصميم الواجهات، مع إضافات AI للتوليد والتنظيم. لا يدعم RTL بشكل أصلي كامل ويحتاج إضافات.",
+   "alts": [
+    "canva"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "adobe-express",
+   "name": "Adobe Express",
+   "url": "https://www.adobe.com/express/",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تصميم سريع بقوالب وإزالة خلفية وكتابة AI.",
+   "fit": "بوسترات وستوريز سريعة",
+   "long": "بديل مبسط لكانفا من Adobe: قوالب، إزالة خلفية، وتوليد نصوص وصور. النسخة المجانية محدودة بالأصول المدفوعة.",
+   "alts": [
+    "canva",
+    "firefly"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "playground",
+   "name": "Playground AI",
+   "url": "https://playground.com",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "لوحة توليد صور بتحكم في الأنماط والتكوين.",
+   "fit": "تجربة أنماط صور متعددة",
+   "long": "يسمح بتوليد دفعات صور وتعديلها داخل لوحة واحدة، مع حصص مجانية. مناسب للتجربة السريعة قبل الاشتراك في أداة مدفوعة.",
+   "alts": [
+    "leonardo",
+    "midjourney"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "krea",
+   "name": "Krea AI",
+   "url": "https://www.krea.ai",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "توليد وتحسين صور وفيديو في الوقت الحقيقي.",
+   "fit": "تحسين صور سريع ورسم تفاعلي",
+   "long": "يجمع التوليد الفوري مع التحسين (upscale) وتلوين الرسم الحي. حصصه المجانية كافية للتجربة.",
+   "alts": [
+    "leonardo"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "removebg",
+   "name": "remove.bg",
+   "url": "https://www.remove.bg",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "إزالة خلفية الصور بضغطة وبدقة عالية.",
+   "fit": "صور منتجات بخلفية شفافة",
+   "long": "أسرع أداة لعزل الموضوع عن الخلفية، وتعمل بلا لغة أصلاً لأنها صور. النسخة المجانية بدقة منخفضة.",
+   "alts": [
+    "photoroom"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "photoroom",
+   "name": "Photoroom",
+   "url": "https://www.photoroom.com",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "إزالة خلفية وتصوير منتجات ومشاهد جاهزة للمتاجر.",
+   "fit": "صور منتجات للمتاجر",
+   "long": "يضيف خلفيات ومشاهد جاهزة لصور المنتجات والموبايل، وهو مفيد لأصحاب المتاجر. فيه خطة مجانية محدودة.",
+   "alts": [
+    "removebg"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "freepik-ai",
+   "name": "Freepik AI",
+   "url": "https://www.freepik.com/ai",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مجموعة أدوات AI مع مكتبة أصول ضخمة.",
+   "fit": "صور ورسومات مع أصول جاهزة",
+   "long": "يجمع أدوات توليد الصور والفيديو مع مكتبة أيقونات وفيكتور ضخمة. الموقع يدعم العربية جزئياً في الواجهة.",
+   "alts": [
+    "canva",
+    "leonardo"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "recraft",
+   "name": "Recraft",
+   "url": "https://www.recraft.ai",
+   "cat": "images",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "توليد رسومات متجهة وأيقونات وهوية بصرية.",
+   "fit": "شعارات وأيقونات متجهة",
+   "long": "متخصص في إخراج SVG ورسومات متجهة قابلة للتعديل، مع إمكانية تثبيت أسلوب بصري موحد للعلامة.",
+   "alts": [
+    "ideogram",
+    "canva"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "runway",
+   "name": "Runway",
+   "url": "https://runwayml.com",
+   "cat": "video",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "استوديو فيديو AI: توليد من نص وصورة وتحرير وإزالة خلفية.",
+   "fit": "مشاهد فيديو من نص",
+   "long": "من أقدم وأشهر أدوات فيديو AI، فيه Gen-3/Gen-4 لتوليد المشاهد وأدوات تحرير احترافية. حصص مجانية محدودة والواجهة إنجليزية.",
+   "alts": [
+    "pika",
+    "luma"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "pika",
+   "name": "Pika",
+   "url": "https://pika.art",
+   "cat": "video",
+   "price": "freemium",
+   "arabic": "no",
+   "api": false,
+   "desc": "توليد فيديو قصير من نص أو صورة بتأثيرات ممتعة.",
+   "fit": "مقاطع سوشيال قصيرة",
+   "long": "سريع وبسيط، مع تأثيرات جاهزة (انفجار، تحويل، احتضان). مناسب لمقاطع تيك توك وريلز القصيرة.",
+   "alts": [
+    "runway",
+    "kling"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "luma",
+   "name": "Luma Dream Machine",
+   "url": "https://lumalabs.ai/dream-machine",
+   "cat": "video",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "فيديو سينمائي من نص أو صورة بجودة عالية.",
+   "fit": "مشاهد سينمائية قصيرة",
+   "long": "جودة حركة سلسة وفهم جيد للوصف، مع حصص مجانية شهرية. مناسب للقطات السينمائية القصيرة.",
+   "alts": [
+    "runway",
+    "pika"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "kling",
+   "name": "Kling AI",
+   "url": "https://klingai.com",
+   "cat": "video",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "مولّد فيديو قوي في الحركة الواقعية والتفاصيل.",
+   "fit": "لقطات حركة واقعية",
+   "long": "يقدم جودة حركة واقعية ومدة أطول من كثير من المنافسين، مع حصص يومية مجانية. الواجهة متاحة بالإنجليزية والصينية.",
+   "alts": [
+    "runway",
+    "luma"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "sora",
+   "name": "Sora",
+   "url": "https://sora.com",
+   "cat": "video",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مولّد فيديو من OpenAI بمشاهد معقدة من وصف نصي.",
+   "fit": "مشاهد خيالية معقدة",
+   "long": "يفهم الأوصاف الطويلة وينتج مشاهد متماسكة مع حوار أحياناً. متاح ضمن اشتراك ChatGPT المدفوع حسب الدولة.",
+   "alts": [
+    "runway",
+    "kling"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "heygen",
+   "name": "HeyGen",
+   "url": "https://www.heygen.com",
+   "cat": "video",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "أفاتار متحدث ودبلجة فيديو مع دعم العربية.",
+   "fit": "فيديو تدريبي بأفاتار",
+   "long": "يولّد فيديو بشخص افتراضي ينطق نصك، ويدبلج فيديو بلغات أخرى مع مزامنة الشفاه. الأصوات العربية متوفرة بجودة متفاوتة.",
+   "alts": [
+    "synthesia",
+    "did"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "synthesia",
+   "name": "Synthesia",
+   "url": "https://www.synthesia.io",
+   "cat": "video",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "فيديوهات تدريبية بأفاتار وترجمة بلغات كثيرة.",
+   "fit": "تدريب داخلي للشركات",
+   "long": "منصة مؤسسية للفيديو التدريبي: أفاتار، قوالب، وتعاون. فيه أصوات عربية، والنسخة التجريبية محدودة.",
+   "alts": [
+    "heygen",
+    "colossyan"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "did",
+   "name": "D-ID",
+   "url": "https://www.d-id.com",
+   "cat": "video",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تحريك صورة أو أفاتار يتكلم من نص.",
+   "fit": "أفاتار لمحتوى تسويقي",
+   "long": "يحوّل صورة ثابتة إلى شخص يتحدث، ويدعم أصواتاً عربية. مناسب للرسائل القصيرة والتسويق.",
+   "alts": [
+    "heygen",
+    "synthesia"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "descript",
+   "name": "Descript",
+   "url": "https://www.descript.com",
+   "cat": "video",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تحرير فيديو وبودكاست عن طريق تعديل النص المكتوب.",
+   "fit": "مونتاج بودكاست بسرعة",
+   "long": "تفرّغ الصوت ثم تحرر الفيديو بحذف الكلمات، مع إزالة كلمات الحشو. التفريغ العربي متاح لكن دقته أقل من الإنجليزية.",
+   "alts": [
+    "capcut",
+    "veed"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "capcut",
+   "name": "CapCut",
+   "url": "https://www.capcut.com",
+   "cat": "video",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": false,
+   "desc": "مونتاج سوشيال سهل بأدوات AI وترجمة تلقائية.",
+   "fit": "ريلز وتيك توك بالعربي",
+   "long": "محرر شائع ومجاني بأدوات: إزالة خلفية، ترجمة تلقائية، وتفريغ. يدعم العربية في الواجهة والترجمة التلقائية.",
+   "alts": [
+    "veed",
+    "descript"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "veed",
+   "name": "VEED",
+   "url": "https://www.veed.io",
+   "cat": "video",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "محرر فيديو أونلاين بترجمة تلقائية وتسجيل شاشة.",
+   "fit": "ترجمة فيديو وإضافة تعليق",
+   "long": "محرر كامل في المتصفح: قص، ترجمة، تعليق صوتي، وتسجيل شاشة. الترجمة العربية متاحة وتحتاج مراجعة.",
+   "alts": [
+    "capcut",
+    "descript"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "invideo",
+   "name": "InVideo AI",
+   "url": "https://invideo.io",
+   "cat": "video",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "فيديو كامل من برومبت واحد مع تعليق صوتي ومشاهد.",
+   "fit": "فيديو تسويقي سريع",
+   "long": "تكتب فكرة فيبني سيناريو ومشاهد وتعليقاً صوتياً. النسخة المجانية تضيف علامة مائية وتحدّ من الجودة.",
+   "alts": [
+    "runway",
+    "veed"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "opus-clip",
+   "name": "OpusClip",
+   "url": "https://www.opus.pro",
+   "cat": "video",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تقطيع فيديو طويل إلى مقاطع قصيرة جاهزة للنشر.",
+   "fit": "مقاطع من ويبينار أو بودكاست",
+   "long": "يختار اللحظات القوية ويضيف ترجمة وتنسيقاً عمودياً. جودة اختيار المقاطع بالعربية أقل من الإنجليزية.",
+   "alts": [
+    "capcut",
+    "descript"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "colossyan",
+   "name": "Colossyan",
+   "url": "https://www.colossyan.com",
+   "cat": "video",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "فيديو تدريبي بأفاتار وسيناريو وتفاعل.",
+   "fit": "تدريب موارد بشرية",
+   "long": "منصة تدريب بأفاتار وأسئلة تفاعلية وتتبع مشاهدين. تدعم أصواتاً عربية وتحتاج اشتراكاً.",
+   "alts": [
+    "synthesia",
+    "heygen"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "elevenlabs",
+   "name": "ElevenLabs",
+   "url": "https://elevenlabs.io",
+   "cat": "audio",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "تحويل نص لصوت واقعي بالعربية مع استنساخ صوت.",
+   "fit": "تعليق صوتي عربي احترافي",
+   "long": "من أفضل الأصوات الاصطناعية العربية: نطق طبيعي، تحكم في النبرة، واستنساخ صوت من عينة. الخطة المجانية بحصة أحرف شهرية.",
+   "alts": [
+    "murf",
+    "resemble"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "suno",
+   "name": "Suno",
+   "url": "https://suno.com",
+   "cat": "audio",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "توليد أغاني كاملة بكلمات وغناء من وصف نصي.",
+   "fit": "موسيقى وأغاني لمحتوى",
+   "long": "تكتب وصفاً فيخرج نشيد كامل بكلمات وغناء وموسيقى. يفهم أوصافاً عربية لكن الغناء العربي جودة متوسطة.",
+   "alts": [
+    "udio",
+    "aiva"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "udio",
+   "name": "Udio",
+   "url": "https://www.udio.com",
+   "cat": "audio",
+   "price": "freemium",
+   "arabic": "no",
+   "api": false,
+   "desc": "توليد موسيقى وأغاني بجودة عالية من نص.",
+   "fit": "موسيقى خلفية أصلية",
+   "long": "جودة صوت عالية وقدرة على تمديد المقاطع وتعديلها. الواجهة إنجليزية والغناء بالعربية محدود.",
+   "alts": [
+    "suno",
+    "aiva"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "murf",
+   "name": "Murf AI",
+   "url": "https://murf.ai",
+   "cat": "audio",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "تعليق صوتي بأصوات عربية احترافية لمشاريع الفيديو.",
+   "fit": "تعليق إعلانات وتدريب",
+   "long": "يوفر أصواتاً عربية متعددة (خليجي ومصري وفصحى) مع تحكم في السرعة والنبرة، ومحرر مزامنة مع الفيديو.",
+   "alts": [
+    "elevenlabs",
+    "resemble"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "resemble",
+   "name": "Resemble AI",
+   "url": "https://www.resemble.ai",
+   "cat": "audio",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "توليد أصوات واقعية واستنساخ صوت عبر الواجهة أو الـAPI.",
+   "fit": "تعليق صوتي وتطبيقات صوتية",
+   "long": "منصة صوت للتطبيقات والإعلانات: استنساخ صوت من عينة قصيرة، تحكم في النبرة والمشاعر، وAPI للمطورين. دعم العربية جزئي.",
+   "alts": [
+    "elevenlabs",
+    "murf"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "speechify",
+   "name": "Speechify",
+   "url": "https://speechify.com",
+   "cat": "audio",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "قراءة نصوص ومستندات بصوت طبيعي بالعربية.",
+   "fit": "سماع مقالات ومستندات",
+   "long": "يقرأ PDF ومواقع ومستندات بصوت طبيعي، ويدعم العربية في القراءة. مفيد لمن يفضل السماع على القراءة.",
+   "alts": [
+    "elevenlabs"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "adobe-podcast",
+   "name": "Adobe Podcast",
+   "url": "https://podcast.adobe.com",
+   "cat": "audio",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": false,
+   "desc": "تحسين جودة الصوت وإزالة الضوضاء والصدى.",
+   "fit": "تنقية تسجيل صوتي",
+   "long": "أداة مجانية من Adobe تنظف التسجيل الرديء وتحوله لصوت استوديو. تعمل على الصوت نفسه بغض النظر عن اللغة.",
+   "alts": [
+    "lalal"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "aiva",
+   "name": "AIVA",
+   "url": "https://www.aiva.ai",
+   "cat": "audio",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "تأليف موسيقى تصويرية أصلية حسب المزاج والنمط.",
+   "fit": "موسيقى تصويرية للمشاريع",
+   "long": "تؤلف موسيقى بأسلوب سينمائي أو إلكتروني حسب المزاج والمدة، والملكية واضحة حسب الخطة.",
+   "alts": [
+    "suno",
+    "soundraw"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "soundraw",
+   "name": "Soundraw",
+   "url": "https://soundraw.io",
+   "cat": "audio",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "توليد موسيقى خلفية قابلة للتخصيص بلا حقوق.",
+   "fit": "موسيقى خلفية لفيديو",
+   "long": "تولّد مقطعاً وتعدل الطول والآلات والمزاج، مع ترخيص يسمح باستخدامه في الفيديو.",
+   "alts": [
+    "aiva",
+    "udio"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "lalal",
+   "name": "LALAL.AI",
+   "url": "https://www.lalal.ai",
+   "cat": "audio",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "فصل الغناء عن الموسيقى وعزل الآلات.",
+   "fit": "عمل كاريوكي أو ريمكس",
+   "long": "يعزل الصوت عن الموسيقى أو الدرامز، ويعمل مع أي لغة. مناسب للريمكس والكاريوكي وتنقية تسجيلات.",
+   "alts": [
+    "adobe-podcast"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "voicemod",
+   "name": "Voicemod",
+   "url": "https://www.voicemod.net",
+   "cat": "audio",
+   "price": "freemium",
+   "arabic": "no",
+   "api": false,
+   "desc": "تغيير الصوت في الوقت الحقيقي للبث والألعاب.",
+   "fit": "بث مباشر وصوت شخصية",
+   "long": "يغيّر صوتك مباشرة في ديسكورد والألعاب والبث. ترفيهي أكثر منه إنتاجياً، ويدعم ويندوز فقط في الوقت الحقيقي.",
+   "alts": [
+    "elevenlabs"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "github-copilot",
+   "name": "GitHub Copilot",
+   "url": "https://github.com/features/copilot",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مساعد كود داخل المحرر بإكمال وشرح واختبارات.",
+   "fit": "كتابة كود أسرع في VS Code",
+   "long": "يكمل الكود أثناء الكتابة، ويشرح ويصلح ويولّد اختبارات. الخطة المجانية محدودة بعدد الطلبات شهرياً، ويفهم تعليقات عربية في الكود.",
+   "alts": [
+    "cursor",
+    "codeium"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "cursor",
+   "name": "Cursor",
+   "url": "https://cursor.com",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": false,
+   "desc": "محرر كود مبني على VS Code بوكلاء AI وتعديل مشاريع كاملة.",
+   "fit": "تعديل مشروع كامل بأوامر نصية",
+   "long": "محرر كامل مع وكيل يفهم المشروع ويعدل عدة ملفات بأمر واحد. الأقوى حالياً للمشاريع المتوسطة والكبيرة.",
+   "alts": [
+    "copilot",
+    "windsurf"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "windsurf",
+   "name": "Windsurf",
+   "url": "https://windsurf.com",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": false,
+   "desc": "محرر AI بوكيل يشتغل على الملفات والسياق تلقائياً.",
+   "fit": "بناء ميزة من الصفر",
+   "long": "وكيله (Cascade) يقرأ السياق وينفذ خطوات متعددة بلا توجيه مستمر. مناسب للمهام الطويلة.",
+   "alts": [
+    "cursor",
+    "claude-code"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "claude-code",
+   "name": "Claude Code",
+   "url": "https://www.claude.com/product/claude-code",
+   "cat": "code",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "وكيل برمجة في التيرمنال يقرأ المشروع وينفذ مهام.",
+   "fit": "مهام برمجية طويلة في التيرمنال",
+   "long": "يعمل من سطر الأوامر: يقرأ الملفات، يشغّل الاختبارات، ويعمل على المهمة حتى تنتهي. يحتاج اشتراكاً مدفوعاً.",
+   "alts": [
+    "cursor",
+    "copilot"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "v0",
+   "name": "v0 by Vercel",
+   "url": "https://v0.dev",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "توليد واجهات React وTailwind من وصف أو صورة.",
+   "fit": "واجهات سريعة من موك أب",
+   "long": "يخرج كود React جاهز للنشر على Vercel، ويفهم الصور والموك أب. دعمه للعربية في واجهة المولّد محدود.",
+   "alts": [
+    "lovable",
+    "bolt"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "bolt",
+   "name": "Bolt.new",
+   "url": "https://bolt.new",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": false,
+   "desc": "بناء تطبيق ويب كامل في المتصفح من برومبت.",
+   "fit": "نموذج أولي كامل بسرعة",
+   "long": "يشتغل داخل المتصفح: يبني المشروع، يثبت الحزم، ويعرض النتيجة فوراً. مناسب للنماذج الأولية.",
+   "alts": [
+    "lovable",
+    "v0"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "lovable",
+   "name": "Lovable",
+   "url": "https://lovable.dev",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": false,
+   "desc": "بناء تطبيقات full-stack بالمحادثة مع قاعدة بيانات.",
+   "fit": "تطبيق ويب كامل بلا كود",
+   "long": "يولد واجهة وربطاً بقاعدة بيانات ومصادقة عبر Supabase، مع نشر بضغطة. يحتاج مراجعة كود قبل الإنتاج.",
+   "alts": [
+    "bolt",
+    "v0"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "replit",
+   "name": "Replit",
+   "url": "https://replit.com",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "بيئة تطوير سحابية مع وكيل يبني وينشر التطبيقات.",
+   "fit": "تعلم وبناء ونشر من المتصفح",
+   "long": "بيئة كاملة على السحابة تعمل من أي جهاز، ووكيلها ينشئ ويصلح الكود وينشر. مفيد للتعلم والتجارب.",
+   "alts": [
+    "bolt",
+    "lovable"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "codeium",
+   "name": "Codeium",
+   "url": "https://codeium.com",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "إكمال كود مجاني ودردشة داخل المحرر.",
+   "fit": "بديل مجاني لكوبايلوت",
+   "long": "إكمال كود مجاني للاستخدام الشخصي مع دعم محررات كثيرة. جودته أقل من Copilot في المشاريع الكبيرة.",
+   "alts": [
+    "copilot",
+    "tabnine"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "tabnine",
+   "name": "Tabnine",
+   "url": "https://www.tabnine.com",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "إكمال كود يركز على الخصوصية ويمكن تشغيله محلياً.",
+   "fit": "كود في بيئة مؤسسية خاصة",
+   "long": "يقدم نماذج محلية أو خاصة بالشركة بلا إرسال الكود للسحابة، وهذا مهم للبنوك والجهات الحساسة.",
+   "alts": [
+    "copilot",
+    "codeium"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "qodo",
+   "name": "Qodo",
+   "url": "https://www.qodo.ai",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "توليد ومراجعة الاختبارات وجودة الكود.",
+   "fit": "كتابة تستات تلقائية",
+   "long": "متخصص في الاختبارات: يولّد حالات اختبار ويراجع الـ PR بحثاً عن مشاكل. يكمل أدوات الكود الأخرى.",
+   "alts": [
+    "copilot",
+    "aws-q"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "aws-q",
+   "name": "Amazon Q Developer",
+   "url": "https://aws.amazon.com/q/developer/",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مساعد برمجة وسحاب من AWS مع تحسين بنية وتكاليف.",
+   "fit": "كود على AWS",
+   "long": "مدمج مع خدمات AWS، يساعد في البنية والترحيل ومراجعة الأمان. الأفضل لمن يعمل داخل AWS.",
+   "alts": [
+    "copilot",
+    "codeium"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "sourcegraph-cody",
+   "name": "Sourcegraph Cody",
+   "url": "https://sourcegraph.com/cody",
+   "cat": "code",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مساعد يفهم قاعدة كود كبيرة ويجيب بمصادر من الكود.",
+   "fit": "أسئلة عن مشروع ضخم",
+   "long": "يبحث داخل مستودعاتك ويجيب مع إشارة للملف والسطر. مناسب لفرق لديها مستودعات كثيرة.",
+   "alts": [
+    "copilot",
+    "cursor"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "consensus",
+   "name": "Consensus",
+   "url": "https://consensus.app",
+   "cat": "research",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "محرك بحث يجاوب من أوراق علمية محكمة بمصادر.",
+   "fit": "سؤال بحثي بإجابة موثقة",
+   "long": "يجمع نتائج من أوراق محكمة ويصيغ إجابة مع نسبة توافق الدراسات. ممتاز لسؤال \"هل ثبت أن...\"",
+   "alts": [
+    "elicit",
+    "scispace"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "elicit",
+   "name": "Elicit",
+   "url": "https://elicit.com",
+   "cat": "research",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "استخراج بيانات من أوراق علمية وعمل مراجعة أدبيات.",
+   "fit": "مراجعة أدبيات منظمة",
+   "long": "يبني جدولاً من الأوراق: العينة، المنهج، النتيجة. يوفر ساعات في المراجعة المنهجية.",
+   "alts": [
+    "consensus",
+    "scispace"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "semantic-scholar",
+   "name": "Semantic Scholar",
+   "url": "https://www.semanticscholar.org",
+   "cat": "research",
+   "price": "free",
+   "arabic": "partial",
+   "api": true,
+   "desc": "محرك بحث أكاديمي مجاني بأدوات AI وتلخيصات.",
+   "fit": "بحث عن أوراق واستشهادات",
+   "long": "مجاني بالكامل من Allen Institute، مع ملخصات مولدة وخرائط استشهادات وAPI مفتوح.",
+   "alts": [
+    "connected-papers",
+    "scite"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "scite",
+   "name": "Scite",
+   "url": "https://scite.ai",
+   "cat": "research",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "يوضح كيف استُشهد بالورقة: مؤيد أم معارض.",
+   "fit": "تقييم موثوقية مرجع",
+   "long": "يعرض جمل الاستشهاد ويصنفها مؤيدة أو معارضة أو ذاكرة فقط. مفيد لكشف الدراسات المتناقضة.",
+   "alts": [
+    "consensus",
+    "semantic-scholar"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "connected-papers",
+   "name": "Connected Papers",
+   "url": "https://www.connectedpapers.com",
+   "cat": "research",
+   "price": "freemium",
+   "arabic": "no",
+   "api": false,
+   "desc": "خريطة بصرية للأوراق المرتبطة ببعضها.",
+   "fit": "استكشاف مجال بحثي",
+   "long": "تضع ورقة في مركز شبكة وتظهر الأوراق الأقرب موضوعياً. ممتاز لفهم مجال جديد بسرعة.",
+   "alts": [
+    "litmaps",
+    "research-rabbit"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "research-rabbit",
+   "name": "ResearchRabbit",
+   "url": "https://www.researchrabbitapp.com",
+   "cat": "research",
+   "price": "free",
+   "arabic": "no",
+   "api": false,
+   "desc": "اكتشاف أوراق وتوصيات بناءً على مكتبتك.",
+   "fit": "بناء مكتبة مراجع",
+   "long": "يتصل بمكتبة Zotero أو Mendeley ويقترح أوراقاً مشابهة مع تنبيهات. مجاني للباحثين.",
+   "alts": [
+    "connected-papers",
+    "litmaps"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "scispace",
+   "name": "SciSpace",
+   "url": "https://scispace.com",
+   "cat": "research",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "قراءة أوراق وشرحها والتفاعل مع PDF.",
+   "fit": "فهم ورقة علمية صعبة",
+   "long": "يشرح فقرات الورقة عند تحديدها ويجاوب من داخل الـ PDF. الواجهة تدعم العربية في الشرح.",
+   "alts": [
+    "elicit",
+    "scholarcy"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "scholarcy",
+   "name": "Scholarcy",
+   "url": "https://www.scholarcy.com",
+   "cat": "research",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تلخيص أوراق PDF في بطاقات حقائق.",
+   "fit": "تلخيص سريع لأبحاث",
+   "long": "يستخرج المساهمات والمنهج والنتائج في بطاقة منظمة. مفيد لمسح سريع لعشرات الأوراق.",
+   "alts": [
+    "scispace"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "litmaps",
+   "name": "Litmaps",
+   "url": "https://www.litmaps.com",
+   "cat": "research",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "خرائط استشهادات لتتبع تطور موضوع.",
+   "fit": "تتبع تطور موضوع بحثي",
+   "long": "يعرض شبكة الأوراق عبر الزمن ويرسل تنبيهات بأوراق جديدة تستشهد بعملك.",
+   "alts": [
+    "connected-papers",
+    "research-rabbit"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "zotero",
+   "name": "Zotero",
+   "url": "https://www.zotero.org",
+   "cat": "research",
+   "price": "free",
+   "arabic": "partial",
+   "api": true,
+   "desc": "إدارة مراجع واقتباسات مع إضافات ذكية.",
+   "fit": "تنظيم مراجع وكتابة بحث",
+   "long": "برنامج مفتوح المصدر لجمع المراجع وتنسيق الاقتباسات في Word. مجاني بالكامل مع مزامنة محدودة.",
+   "alts": [
+    "research-rabbit"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "paperdigest",
+   "name": "Paper Digest",
+   "url": "https://www.paperdigest.org",
+   "cat": "research",
+   "price": "freemium",
+   "arabic": "no",
+   "api": false,
+   "desc": "تلخيص أوراق وأخبار بحثية يومية.",
+   "fit": "متابعة أبحاث جديدة",
+   "long": "يرسل ملخصات يومية لأوراق في تخصصك، ويولّد ملخصات قصيرة لأي ورقة.",
+   "alts": [
+    "scholarcy"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "undermind",
+   "name": "Undermind",
+   "url": "https://www.undermind.ai",
+   "cat": "research",
+   "price": "paid",
+   "arabic": "no",
+   "api": false,
+   "desc": "بحث علمي عميق بالذكاء الاصطناعي لأسئلة متخصصة.",
+   "fit": "مراجعة شاملة لموضوع دقيق",
+   "long": "يبحث في ملايين الأوراق ويبني مراجعة دقيقة لسؤال ضيق. مدفوع ويحتاج اشتراكاً أكاديمياً.",
+   "alts": [
+    "elicit",
+    "consensus"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "khanmigo",
+   "name": "Khanmigo",
+   "url": "https://www.khanmigo.ai",
+   "cat": "education",
+   "price": "paid",
+   "arabic": "no",
+   "api": false,
+   "desc": "مدرس AI من Khan Academy يشرح خطوة بخطوة بلا إعطاء الحل.",
+   "fit": "شرح رياضيات وعلوم للأطفال",
+   "long": "يرشد الطالب بدل أن يعطيه الجواب، ومبني على منهج Khan Academy. مدفوع للاستخدام الشخصي ومجاني للمعلمين في أمريكا.",
+   "alts": [
+    "socratic",
+    "photomath"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "notebooklm",
+   "name": "Google NotebookLM",
+   "url": "https://notebooklm.google.com",
+   "cat": "education",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": false,
+   "desc": "مساعد يفهم مستنداتك ويعمل ملخصات وبودكاست صوتي.",
+   "fit": "تحويل محاضرات لملخص وصوت",
+   "long": "ترفع PDF أو فيديو أو رابطاً فيجاوب من داخله فقط بلا هلوسة خارجية، ويولّد ملخصاً صوتياً. دعم العربية في المصادر جيد.",
+   "alts": [
+    "chatgpt",
+    "notion-ai"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "socratic",
+   "name": "Socratic",
+   "url": "https://socratic.org",
+   "cat": "education",
+   "price": "free",
+   "arabic": "partial",
+   "api": false,
+   "desc": "تطبيق جوجل يصوّر السؤال ويشرح الحل بخطوات.",
+   "fit": "حل واجبات بالتصوير",
+   "long": "تصوّر السؤال فيجيب بشرح وفيديو ومراجع. مجاني بالكامل وموجه لطلاب المدارس.",
+   "alts": [
+    "photomath",
+    "khanmigo"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "photomath",
+   "name": "Photomath",
+   "url": "https://photomath.com",
+   "cat": "education",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": false,
+   "desc": "حل مسائل رياضيات بالكاميرا مع خطوات الحل.",
+   "fit": "حل معادلات رياضية",
+   "long": "يقرأ المعادلة من الصورة ويحلها خطوة بخطوة، ويدعم الكتابة اليدوية. العربية متاحة في بعض الشروح.",
+   "alts": [
+    "socratic",
+    "wolfram-alpha"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "wolfram-alpha",
+   "name": "Wolfram Alpha",
+   "url": "https://www.wolframalpha.com",
+   "cat": "education",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "محرك حسابات ومعرفة رياضية وعلمية دقيق.",
+   "fit": "حسابات ومشتقات وإحصاء",
+   "long": "يحسب أي شيء قابل للحساب: تكامل، إحصاء، وحدات، كيمياء. ليس مولّد نصوص بل محرك حساب موثوق.",
+   "alts": [
+    "photomath"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "quizlet",
+   "name": "Quizlet",
+   "url": "https://quizlet.com",
+   "cat": "education",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": false,
+   "desc": "بطاقات مراجعة واختبارات تولدها من ملاحظاتك.",
+   "fit": "مراجعة قبل الامتحان",
+   "long": "من أكبر منصات البطاقات التعليمية، مع توليد أسئلة واختبارات من مادتك. الواجهة تدعم العربية جزئياً.",
+   "alts": [
+    "quizizz",
+    "magicschool"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "quizizz",
+   "name": "Quizizz AI",
+   "url": "https://quizizz.com",
+   "cat": "education",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": false,
+   "desc": "إنشاء اختبارات تفاعلية من مستند أو رابط.",
+   "fit": "اختبارات صف تفاعلية",
+   "long": "يولّد أسئلة من نص أو PDF ويشغلها كلعبة صفية مع نتائج فورية. يدعم العربية في الأسئلة التي تكتبها.",
+   "alts": [
+    "quizlet"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "magicschool",
+   "name": "MagicSchool",
+   "url": "https://www.magicschool.ai",
+   "cat": "education",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": false,
+   "desc": "أدوات للمعلمين: خطط دروس وتقييم ورسائل لأولياء الأمور.",
+   "fit": "تحضير دروس بسرعة",
+   "long": "أكثر من ٨٠ أداة للمعلم: خطة درس، تمييز مستويات، رسائل، وتقييم. فيه نسخة مجانية محدودة.",
+   "alts": [
+    "diffit",
+    "curipod"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "diffit",
+   "name": "Diffit",
+   "url": "https://diffit.me",
+   "cat": "education",
+   "price": "freemium",
+   "arabic": "no",
+   "api": false,
+   "desc": "تكييف نصوص لمستويات قراءة مختلفة.",
+   "fit": "تبسيط نص لمستويات صفية",
+   "long": "يأخذ نصاً ويعيد كتابته بمستويات صعوبة مختلفة مع أسئلة ومفردات. مفيد للفصول المختلطة.",
+   "alts": [
+    "magicschool"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "curipod",
+   "name": "Curipod",
+   "url": "https://curipod.com",
+   "cat": "education",
+   "price": "freemium",
+   "arabic": "no",
+   "api": false,
+   "desc": "دروس تفاعلية وعروض تولدها من موضوع.",
+   "fit": "درس تفاعلي بأسئلة",
+   "long": "يولّد درساً كاملاً بأسئلة واستفتاءات وتفاعل صفّي في دقائق. الواجهة إنجليزية.",
+   "alts": [
+    "magicschool",
+    "quizizz"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "numerade",
+   "name": "Numerade",
+   "url": "https://www.numerade.com",
+   "cat": "education",
+   "price": "freemium",
+   "arabic": "no",
+   "api": false,
+   "desc": "شرح مسائل من كتب دراسية بفيديو خطوة بخطوة.",
+   "fit": "شرح مسائل كتب جامعية",
+   "long": "مكتبة فيديوهات لحل مسائل الكتب الجامعية، مع مساعد AI للخطوات. الأقوى في مواد STEM الأمريكية.",
+   "alts": [
+    "photomath",
+    "socratic"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "gauth",
+   "name": "Gauth",
+   "url": "https://www.gauthmath.com",
+   "cat": "education",
+   "price": "freemium",
+   "arabic": "no",
+   "api": false,
+   "desc": "حل واجبات بالتصوير في مواد متعددة.",
+   "fit": "واجبات سريعة بالكاميرا",
+   "long": "تصوّر السؤال فيجيب بخطوات في الرياضيات والفيزياء والكيمياء. دقته متفاوتة ويحتاج تحقق.",
+   "alts": [
+    "photomath",
+    "socratic"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "deepl",
+   "name": "DeepL",
+   "url": "https://www.deepl.com",
+   "cat": "translation",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "ترجمة عالية الجودة بين العربية واللغات الأوروبية.",
+   "fit": "ترجمة نصوص ومستندات",
+   "long": "من أدق المترجمات في أزواج اللغات الأوروبية، ويترجم ملفات كاملة مع الحفاظ على التنسيق. العربية مدعومة في الاتجاهين.",
+   "alts": [
+    "google-translate",
+    "microsoft-translator"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "google-translate",
+   "name": "Google Translate",
+   "url": "https://translate.google.com",
+   "cat": "translation",
+   "price": "free",
+   "arabic": "yes",
+   "api": true,
+   "desc": "ترجمة فورية لأكثر من ٢٤٠ لغة مع كاميرا وصوت.",
+   "fit": "ترجمة سريعة في أي مكان",
+   "long": "مجاني بالكامل ويعمل على الويب والموبايل بالكاميرا والصوت دون إنترنت للغات المحملة. الجودة في العربية جيدة للفهم السريع.",
+   "alts": [
+    "deepl",
+    "microsoft-translator"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "microsoft-translator",
+   "name": "Microsoft Translator",
+   "url": "https://translator.microsoft.com",
+   "cat": "translation",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "ترجمة نصية وصوتية ومحادثات جماعية.",
+   "fit": "ترجمة محادثة مباشرة",
+   "long": "يدعم ترجمة محادثة بين عدة أشخاص بأجهزة متعددة، مع أصوات. مناسب للاجتماعات والسفر.",
+   "alts": [
+    "google-translate",
+    "deepl"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "whisper",
+   "name": "Whisper (OpenAI)",
+   "url": "https://github.com/openai/whisper",
+   "cat": "translation",
+   "price": "free",
+   "arabic": "yes",
+   "api": true,
+   "desc": "نموذج تفريغ صوتي مفتوح المصدر يدعم العربية بقوة.",
+   "fit": "تفريغ تسجيلات محلياً",
+   "long": "نموذج مفتوح يعمل على جهازك بلا إنترنت، ودقته في العربية من الأفضل بين المجاني. يحتاج تشغيلاً تقنياً.",
+   "alts": [
+    "whisper-api",
+    "assemblyai"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "whisper-api",
+   "name": "OpenAI Whisper API",
+   "url": "https://platform.openai.com/docs/guides/speech-to-text",
+   "cat": "translation",
+   "price": "paid",
+   "arabic": "yes",
+   "api": true,
+   "desc": "تفريغ صوتي سحابي بدقة عالية عبر API.",
+   "fit": "تفريغ برمجي للسجلات",
+   "long": "نفس نموذج Whisper لكن كخدمة جاهزة بلا إعداد، مع دعم الترجمة للنجليزية. الدفع بالاستخدام.",
+   "alts": [
+    "whisper",
+    "assemblyai"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "assemblyai",
+   "name": "AssemblyAI",
+   "url": "https://www.assemblyai.com",
+   "cat": "translation",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تفريغ وتحليل صوت عبر API مع ملخصات.",
+   "fit": "تفريغ مكالمات وتحليلها",
+   "long": "يوفر تفريغاً ووقتاً لكل كلمة وتحليلاً (مشاعر، ملخص، كشف متحدثين). دعمه للعربية جزئي.",
+   "alts": [
+    "whisper-api",
+    "sonix"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "otter",
+   "name": "Otter.ai",
+   "url": "https://otter.ai",
+   "cat": "translation",
+   "price": "freemium",
+   "arabic": "no",
+   "api": true,
+   "desc": "تدوين ملاحظات اجتماعات بالإنجليزية وتلخيصها.",
+   "fit": "ملاحظات اجتماعات إنجليزي",
+   "long": "ينضم لاجتماعات زوم وميت ويكتب ملاحظات حية مع ملخص ومهام. لا يدعم العربية حالياً.",
+   "alts": [
+    "fireflies",
+    "tactiq"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "fireflies",
+   "name": "Fireflies.ai",
+   "url": "https://fireflies.ai",
+   "cat": "translation",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تسجيل وتفريغ اجتماعات مع ملخص ومهام.",
+   "fit": "أرشفة اجتماعات الفريق",
+   "long": "يسجل ويحلل اجتماعات زوم وميت وتيمز، ويبحث داخل النصوص. يدعم العربية في التفريغ بجودة متوسطة.",
+   "alts": [
+    "otter",
+    "tactiq"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "happyscribe",
+   "name": "Happy Scribe",
+   "url": "https://www.happyscribe.com",
+   "cat": "translation",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تفريغ وترجمة بشرية وآلية بدقة عالية.",
+   "fit": "ترجمة محتوى للنشر",
+   "long": "يجمع التفريغ الآلي مع مراجعة بشرية، وهذا يجعله مناسباً للمحتوى المنشور. العربية متاحة في الخدمتين.",
+   "alts": [
+    "trint",
+    "sonix"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "trint",
+   "name": "Trint",
+   "url": "https://trint.com",
+   "cat": "translation",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تفريغ وتحرير نصي للفيديو مع تعاون.",
+   "fit": "تفريغ مقابلات صحفية",
+   "long": "محرر تفريغ للصحفيين: تبحث في النص وتقص المقاطع وتشارك الفريق. يدعم العربية بدرجة جيدة.",
+   "alts": [
+    "happyscribe",
+    "sonix"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "sonix",
+   "name": "Sonix",
+   "url": "https://sonix.ai",
+   "cat": "translation",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تفريغ وترجمة تلقائية بسرعة عالية.",
+   "fit": "تفريغ سريع بكميات",
+   "long": "تفريغ آلي بسرعة مع ترجمة لأكثر من ٤٠ لغة ومحرر نصي. دفع بالساعة.",
+   "alts": [
+    "happyscribe",
+    "assemblyai"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "tactiq",
+   "name": "Tactiq",
+   "url": "https://tactiq.io",
+   "cat": "translation",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": false,
+   "desc": "تفريغ اجتماعات أونلاين مباشرة في المتصفح.",
+   "fit": "تفريغ زوم وميت",
+   "long": "إضافة متصفح تكتب نص الاجتماع مباشرة بلا بوت ينضم. النسخة المجانية بعدد اجتماعات شهري.",
+   "alts": [
+    "fireflies",
+    "otter"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "reverso",
+   "name": "Reverso",
+   "url": "https://www.reverso.net",
+   "cat": "translation",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": false,
+   "desc": "ترجمة سياقية ومرادفات ونطق.",
+   "fit": "ترجمة كلمات في سياق",
+   "long": "يعرض الترجمة داخل جمل حقيقية من نصوص مترجمة، وهذا أفضل من الترجمة الحرفية للكلمات. يدعم العربية.",
+   "alts": [
+    "deepl",
+    "google-translate"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "notion",
+   "name": "Notion",
+   "url": "https://www.notion.com",
+   "cat": "productivity",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "مساحة عمل للملاحظات وقواعد البيانات مع AI.",
+   "fit": "تنظيم مشاريع وملاحظات",
+   "long": "يجمع الملاحظات وقواعد البيانات والمهام في مساحة واحدة، وواجهته تدعم العربية. الذكاء الاصطناعي داخل خطة مدفوعة.",
+   "alts": [
+    "mem",
+    "clickup-ai"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "mem",
+   "name": "Mem",
+   "url": "https://mem.ai",
+   "cat": "productivity",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "ملاحظات تنظم نفسها وتجاوب على أسئلتك.",
+   "fit": "أرشفة ملاحظات ذكية",
+   "long": "لا تحتاج تنظيم مجلدات: يربط الملاحظات ويجيب من محتواك. الواجهة إنجليزية.",
+   "alts": [
+    "notion"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "reclaim",
+   "name": "Reclaim.ai",
+   "url": "https://reclaim.ai",
+   "cat": "productivity",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "جدولة ذكية تحمي وقت التركيز في التقويم.",
+   "fit": "تنظيم وقت التركيز",
+   "long": "يحرك المواعيد المرنة تلقائياً ويحمي وقت التركيز بناءً على أولوياتك في Google Calendar.",
+   "alts": [
+    "motion"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "motion",
+   "name": "Motion",
+   "url": "https://www.usemotion.com",
+   "cat": "productivity",
+   "price": "paid",
+   "arabic": "no",
+   "api": true,
+   "desc": "إدارة مهام وتقويم تلقائي بأولوية ذكية.",
+   "fit": "إدارة فريق ومهام كثيرة",
+   "long": "يجدول المهام تلقائياً داخل التقويم ويعيد الجدولة عند التأخر. مدفوع بالكامل.",
+   "alts": [
+    "reclaim"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "clickup-ai",
+   "name": "ClickUp AI",
+   "url": "https://clickup.com/ai",
+   "cat": "productivity",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مساعد إدارة مشاريع داخل ClickUp.",
+   "fit": "ملخصات وتقارير مشروع",
+   "long": "يكتب ملخصات اجتماعات وتقارير تقدم ويولّد مهاماً من نص. يعمل داخل مساحة ClickUp.",
+   "alts": [
+    "notion",
+    "asana"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "asana",
+   "name": "Asana AI",
+   "url": "https://asana.com/product/ai",
+   "cat": "productivity",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مساعد يلخص المشاريع ويقترح الخطوات والمخاطر.",
+   "fit": "متابعة مشاريع الفريق",
+   "long": "يحلل حالة المشروع ويكشف المخاطر ويقترح خطوات تالية. مدمج في خطط Asana المدفوعة.",
+   "alts": [
+    "clickup-ai",
+    "monday"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "monday",
+   "name": "monday AI",
+   "url": "https://monday.com/ai",
+   "cat": "productivity",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "أتمتة وتحليلات داخل منصة monday.",
+   "fit": "أتمتة سير عمل",
+   "long": "يبني أتمتة بلغة طبيعية ويكتب تحديثات ويحلل لوحات. متاح في الخطط المدفوعة.",
+   "alts": [
+    "asana",
+    "clickup-ai"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "zapier",
+   "name": "Zapier",
+   "url": "https://zapier.com",
+   "cat": "productivity",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "ربط التطبيقات وأتمتة المهام مع أدوات AI.",
+   "fit": "أتمتة بين تطبيقين",
+   "long": "يربط آلاف التطبيقات بأتمتة بسيطة، مع خطوات AI لتحويل النصوص. الخطة المجانية محدودة بعدد المهام.",
+   "alts": [
+    "make"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "make",
+   "name": "Make",
+   "url": "https://www.make.com",
+   "cat": "productivity",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "أتمتة بصرية متقدمة لسير العمل.",
+   "fit": "أتمتة معقدة متعددة الخطوات",
+   "long": "محرر مرئي للأتمتة المعقدة مع فروع وأخطاء وتكاملات كثيرة، وأرخص من Zapier في الأحجام الكبيرة.",
+   "alts": [
+    "zapier"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "granola",
+   "name": "Granola",
+   "url": "https://www.granola.ai",
+   "cat": "productivity",
+   "price": "freemium",
+   "arabic": "no",
+   "api": false,
+   "desc": "ملاحظات اجتماعات ذكية تدمج ملاحظاتك مع الصوت.",
+   "fit": "تدوين اجتماعات على الماك",
+   "long": "يجمع ملاحظاتك المكتوبة مع نص الاجتماع ويعمل ملخصاً موحداً. ماك فقط وحالياً إنجليزي.",
+   "alts": [
+    "fathom",
+    "otter"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "fathom",
+   "name": "Fathom",
+   "url": "https://fathom.video",
+   "cat": "productivity",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مسجل اجتماعات مع ملخص ومتابعة تلقائية.",
+   "fit": "تلخيص اجتماعات بيعية",
+   "long": "يسجل ويولّد ملخصاً ونقاط متابعة، ويكامل أنظمة CRM. النسخة المجانية غير محدودة بوقت.",
+   "alts": [
+    "granola",
+    "fireflies"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "superhuman",
+   "name": "Superhuman",
+   "url": "https://superhuman.com",
+   "cat": "productivity",
+   "price": "paid",
+   "arabic": "no",
+   "api": false,
+   "desc": "بريد إلكتروني سريع مع كتابة AI.",
+   "fit": "إدارة إيميل ثقيل",
+   "long": "يعيد تصميم تجربة البريد: اختصارات، تذكير، وكتابة ذكية. مدفوع شهرياً وجيميل فقط.",
+   "alts": [
+    "sanebox"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "sanebox",
+   "name": "SaneBox",
+   "url": "https://www.sanebox.com",
+   "cat": "productivity",
+   "price": "paid",
+   "arabic": "no",
+   "api": true,
+   "desc": "فرز بريد ذكي وتذكيرات متابعة.",
+   "fit": "تنظيم بريد مزدحم",
+   "long": "يصنف البريد غير المهم تلقائياً في مجلدات ويذكرك بالردود. يعمل مع أي مزود بريد.",
+   "alts": [
+    "superhuman"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "gamma",
+   "name": "Gamma",
+   "url": "https://gamma.app",
+   "cat": "productivity",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "عروض تقديمية ومستندات تولدها من فكرة أو ملف.",
+   "fit": "عرض تقديمي سريع",
+   "long": "يولّد عرضاً كاملاً بتنسيق جميل من نص أو ملف، ويصدّر PDF وPowerPoint. فيه حصص مجانية.",
+   "alts": [
+    "canva",
+    "notion"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "virustotal",
+   "name": "VirusTotal",
+   "url": "https://www.virustotal.com",
+   "cat": "security",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "فحص ملفات وروابط بعشرات محركات الحماية قبل فتحها.",
+   "fit": "فحص ملف مشبوه قبل الفتح",
+   "long": "ترفع ملفاً أو رابطاً فيفحصه أكثر من ٧٠ محرك حماية ويعطي تقريراً بالسلوك. الخطة المجانية تكفي للاستخدام الشخصي.",
+   "alts": [
+    "urlscan",
+    "hybrid-analysis"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "shodan",
+   "name": "Shodan",
+   "url": "https://www.shodan.io",
+   "cat": "security",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "محرك بحث للأجهزة والخدمات المكشوفة على الإنترنت.",
+   "fit": "مراقبة أصول مكشوفة",
+   "long": "يفهرس الأجهزة المتصلة (كاميرات، سيرفرات، أجهزة إنترنت الأشياء) وبورتاتها. أداة أساسية لمعرفة ما هو مكشوف للعالم.",
+   "alts": [
+    "censys",
+    "greynoise"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "censys",
+   "name": "Censys",
+   "url": "https://censys.com",
+   "cat": "security",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "فحص سطح الهجوم وشهادات وخدمات الإنترنت.",
+   "fit": "جرد أصول خارجية",
+   "long": "يبني جرداً لما يظهر للإنترنت من نطاقات وشهادات وخدمات، مع تنبيهات على التغييرات. مناسب لفرق الأمن.",
+   "alts": [
+    "shodan"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "hibp",
+   "name": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com",
+   "cat": "security",
+   "price": "free",
+   "arabic": "yes",
+   "api": true,
+   "desc": "كشف تسريب إيميلك أو رقمك في اختراقات معروفة.",
+   "fit": "التأكد من تسريب حساب",
+   "long": "قاعدة بيانات ضخمة لتسريبات معروفة، تفحص بريدك أو رقم هاتفك مجاناً وتعرض نوع البيانات المسربة. فيه إشعارات عند تسريب جديد.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "snyk",
+   "name": "Snyk",
+   "url": "https://snyk.io",
+   "cat": "security",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "فحص أمني للكود والمكتبات والحاويات.",
+   "fit": "تأمين اعتماديات المشروع",
+   "long": "يفحص المكتبات والكود الخاص بحثاً عن ثغرات معروفة ويقترح إصلاحاً. يتكامل مع GitHub وCI. الخطة المجانية محدودة بالاختبارات الشهرية.",
+   "alts": [
+    "virustotal"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "ms-security-copilot",
+   "name": "Microsoft Security Copilot",
+   "url": "https://www.microsoft.com/en-us/security/business/ai-machine-learning/microsoft-security-copilot",
+   "cat": "security",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "مساعد أمني للمحللين يجمع التنبيهات ويشرحها بسرعة.",
+   "fit": "تحليل تنبيهات SOC",
+   "long": "يجمع بيانات Microsoft Defender وSentinel ويشرح الهجوم بالخطوات ويقترح استجابة. مؤسسي ومدفوع بحسب وحدات الاستخدام.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "urlscan",
+   "name": "urlscan.io",
+   "url": "https://urlscan.io",
+   "cat": "security",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "فحص روابط وتسجيل ما تفعله في المتصفح.",
+   "fit": "تحليل رابط مشبوه",
+   "long": "يفتح الرابط في متصفح معزول ويسجل الطلبات والشبكات والملفات، ويعرض صورة للصفحة. مجاني للاستخدام العام.",
+   "alts": [
+    "virustotal",
+    "phishtank"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "abuseipdb",
+   "name": "AbuseIPDB",
+   "url": "https://www.abuseipdb.com",
+   "cat": "security",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "قاعدة بيانات عناوين IP مسيئة مع API.",
+   "fit": "فحص IP قبل السماح",
+   "long": "يجمع بلاغات عن عناوين IP مسيئة ويصنفها بدرجة ثقة. الخطة المجانية بعدد استعلامات يومي.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "greynoise",
+   "name": "GreyNoise",
+   "url": "https://www.greynoise.io",
+   "cat": "security",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "تمييز المسح العشوائي من الهجوم المستهدف.",
+   "fit": "تقليل ضوضاء التنبيهات",
+   "long": "يصنف عناوين IP التي تمسح الإنترنت بشكل جماعي، فتعرف أن التنبيه مجرد ضوضاء لا هجوم. يوفر API للاستعلام الآلي.",
+   "alts": [
+    "abuseipdb",
+    "shodan"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "hybrid-analysis",
+   "name": "Hybrid Analysis",
+   "url": "https://www.hybrid-analysis.com",
+   "cat": "security",
+   "price": "free",
+   "arabic": "yes",
+   "api": true,
+   "desc": "تحليل ملفات في بيئة معزولة (sandbox).",
+   "fit": "تحليل ملفات مشبوهة",
+   "long": "يشغّل الملف في بيئة معزولة ويقدم تقريراً سلوكياً مفصلاً بلا مقابل. مفيد للتحقق من مرفقات الإيميل المشبوهة.",
+   "alts": [
+    "virustotal"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "phishtank",
+   "name": "PhishTank",
+   "url": "https://phishtank.org",
+   "cat": "security",
+   "price": "free",
+   "arabic": "yes",
+   "api": true,
+   "desc": "قاعدة روابط تصيّد موثقة من المجتمع.",
+   "fit": "التحقق من رابط تصيد",
+   "long": "قاعدة مجانية بروابط تصيد مؤكدة من مستخدمين وشركاء، مع API وبيانات قابلة للتنزيل لبناء فلترة.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "pentestgpt",
+   "name": "PentestGPT",
+   "url": "https://github.com/GreyDGL/PentestGPT",
+   "cat": "security",
+   "price": "free",
+   "arabic": "no",
+   "api": false,
+   "desc": "مساعد اختبار اختراق مفتوح المصدر يعمل بمحادثة.",
+   "fit": "تدريب على اختبار الاختراق",
+   "long": "يوجهك في خطوات اختبار الاختراق ويدير سياق الجلسة. مشروع بحثي مفتوح المصدر يحتاج إعداداً وبيئة اختبار مصرح بها.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "talos",
+   "name": "Cisco Talos",
+   "url": "https://talosintelligence.com",
+   "cat": "security",
+   "price": "free",
+   "arabic": "yes",
+   "api": false,
+   "desc": "تحليل تهديدات وسمعة عناوين ونطاقات.",
+   "fit": "فحص سمعة نطاق أو IP",
+   "long": "استعلام سريع عن سمعة عنوان أو نطاق أو ملف، مع تحليلات من فريق Cisco Talos. مجاني للاستخدام الأساسي.",
+   "alts": [
+    "abuseipdb",
+    "virustotal"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "hubspot",
+   "name": "HubSpot AI",
+   "url": "https://www.hubspot.com/products/artificial-intelligence",
+   "cat": "business",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "أدوات AI داخل CRM للتسويق والمبيعات وخدمة العملاء.",
+   "fit": "إدارة عملاء ومحتوى تسويقي",
+   "long": "يولّد إيميلات ومحتوى ومحاضر اجتماعات داخل HubSpot، ويحلل بيانات العملاء. الخطة المجانية تشمل أدوات أساسية.",
+   "alts": [],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "salesforce",
+   "name": "Salesforce Einstein",
+   "url": "https://www.salesforce.com/artificial-intelligence/",
+   "cat": "business",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "ذكاء اصطناعي داخل CRM للتنبؤ والردود والتوصيات.",
+   "fit": "توقع مبيعات داخل CRM",
+   "long": "يتوقع احتمالية إغلاق الصفقات ويكتب ردوداً ويصنف العملاء المحتملين. يحتاج اشتراك Salesforce وEinstein.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "intercom",
+   "name": "Intercom Fin",
+   "url": "https://www.intercom.com/fin",
+   "cat": "business",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "بوت دعم عملاء يجيب من معرفة شركتك ويحل التذاكر.",
+   "fit": "دعم عملاء تلقائي",
+   "long": "يجيب من مستنداتك وتذاكرك السابقة، ويحوّل للبشري عند الحاجة. الدفع لكل محادثة محلولة.",
+   "alts": [
+    "tidio",
+    "chatbase"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "tidio",
+   "name": "Tidio",
+   "url": "https://www.tidio.com",
+   "cat": "business",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "شات بوت دعم وتسويق مع AI لموقعك ومتجرك.",
+   "fit": "شات دعم لمتجر صغير",
+   "long": "يجمع الدردشة الحية مع بوت AI يجيب من أسئلتك الشائعة، ويعمل مع شوبيفاي وووكومرس. فيه خطة مجانية.",
+   "alts": [
+    "chatbase",
+    "intercom"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "chatbase",
+   "name": "Chatbase",
+   "url": "https://www.chatbase.co",
+   "cat": "business",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "بناء شات بوت من مستنداتك في دقائق.",
+   "fit": "بوت لموقع أو واتساب",
+   "long": "ترفع ملفات أو تضيف رابط موقع فيبني بوتاً يجيب من محتواك فقط، مع API وربط واتساب. مناسب للشركات الصغيرة.",
+   "alts": [
+    "botpress",
+    "tidio"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "botpress",
+   "name": "Botpress",
+   "url": "https://botpress.com",
+   "cat": "business",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "منصة بوتات محادثة متقدمة وقابلة للبرمجة.",
+   "fit": "بوت متعدد القنوات",
+   "long": "منصة مطورين لبناء بوتات بمنطق معقد وربط قنوات متعددة (ويب، واتساب، سلاك). الخطة المجانية بميزانية رسائل.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "adcreative",
+   "name": "AdCreative.ai",
+   "url": "https://www.adcreative.ai",
+   "cat": "business",
+   "price": "paid",
+   "arabic": "no",
+   "api": true,
+   "desc": "توليد إعلانات وبانرات وتقارير أداء.",
+   "fit": "إعلانات بأداء أعلى",
+   "long": "يولّد بانرات ونصوص إعلانية ويقارن أداءها بتوقعات. مدفوع ويحتاج بيانات علامة لنتائج جيدة.",
+   "alts": [
+    "canva",
+    "firefly"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "surfer",
+   "name": "Surfer SEO",
+   "url": "https://surferseo.com",
+   "cat": "business",
+   "price": "paid",
+   "arabic": "no",
+   "api": true,
+   "desc": "تحسين مقالات SEO بناءً على تحليل نتائج البحث.",
+   "fit": "ترتيب مقال في جوجل",
+   "long": "يحلل أول نتائج جوجل ويقترح هيكل المقال والكلمات المطلوبة، ويكتب مسودات. مدفوع ويدعم الإنجليزية أساساً.",
+   "alts": [
+    "semrush"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "semrush",
+   "name": "Semrush",
+   "url": "https://www.semrush.com",
+   "cat": "business",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "أدوات SEO وإعلانات ومحتوى مع مساعد AI.",
+   "fit": "بحث كلمات مفتاحية",
+   "long": "حزمة تسويق كاملة: كلمات مفتاحية، تحليل منافسين، إعلانات، مع أدوات كتابة AI. يدعم قواعد بيانات عربية.",
+   "alts": [
+    "ahrefs",
+    "surfer"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "ahrefs",
+   "name": "Ahrefs",
+   "url": "https://ahrefs.com",
+   "cat": "business",
+   "price": "paid",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تحليل روابط وكلمات مفتاحية وأدوات AI للكتابة.",
+   "fit": "تحليل منافسين وSEO",
+   "long": "أفضل قاعدة بيانات روابط خارجية، مع أدوات بحث كلمات وتحليل محتوى. مدفوع بالاشتراك الشهري.",
+   "alts": [
+    "semrush"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "mailchimp",
+   "name": "Mailchimp",
+   "url": "https://mailchimp.com",
+   "cat": "business",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "تسويق بالإيميل مع كتابة AI وأتمتة حملات.",
+   "fit": "حملات إيميل للعملاء",
+   "long": "يبني حملات إيميل وأتمتة ترحيب وتقسيم جمهور، مع مساعد كتابة. الخطة المجانية محدودة بعدد المرسل إليهم.",
+   "alts": [
+    "brevo"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "brevo",
+   "name": "Brevo",
+   "url": "https://www.brevo.com",
+   "cat": "business",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "إيميل وSMS وواتساب مع أدوات AI في منصة واحدة.",
+   "fit": "حملات متعددة القنوات",
+   "long": "يجمع الإيميل والرسائل النصية والواتساب وتسويق CRM، وأرخص من Mailchimp في الإرسال الكبير.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "klaviyo",
+   "name": "Klaviyo",
+   "url": "https://www.klaviyo.com",
+   "cat": "business",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تسويق أتمتة للمتاجر الإلكترونية.",
+   "fit": "حملات لمتجر شوبيفاي",
+   "long": "مبني على بيانات المتجر: سلات متروكة، توصيات منتجات، وتقسيم عملاء. يتكامل بعمق مع شوبيفاي.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "fanar",
+   "name": "فَنار (Fanar)",
+   "url": "https://fanar.qa",
+   "cat": "arabic",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "منصة نماذج لغوية عربية طورها معهد قطر للحوسبة.",
+   "fit": "محادثة وكتابة عربية بمعرفة محلية",
+   "long": "نماذج لغوية عربية بُنيت على بيانات عربية عالية الجودة في قطر، مع مساعد محادثة وتوليد نصوص. الأقرب لفهم الفصحى والسياق الثقافي العربي.",
+   "alts": [
+    "jais",
+    "mishkat"
+   ],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "jais",
+   "name": "جيس (Jais)",
+   "url": "https://jais.ai",
+   "cat": "arabic",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "نموذج لغوي عربي من Inception في الإمارات.",
+   "fit": "توليد نصوص عربية بأسلوب محلي",
+   "long": "نموذج عربي-إنجليزي مدرّب على بيانات عربية كبيرة، متاح عبر واجهة محادثة وAPI. قوي في الفصحى واللهجات الخليجية.",
+   "alts": [
+    "fanar",
+    "arabic-ai"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "tarteel",
+   "name": "ترتيل (Tarteel)",
+   "url": "https://tarteel.ai",
+   "cat": "arabic",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": false,
+   "desc": "مساعد ذكي لتصحيح تلاوة القرآن ومتابعتها.",
+   "fit": "مراجعة حفظ القرآن",
+   "long": "يستمع لتلاوتك ويصحح الأخطاء ويبحث عن آية من كلماتها. مصمم للعربية والتلاوة تحديداً، وفيه خطة مجانية.",
+   "alts": [
+    "mishkat"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "yamli",
+   "name": "يملي (Yamli)",
+   "url": "https://www.yamli.com",
+   "cat": "arabic",
+   "price": "free",
+   "arabic": "yes",
+   "api": false,
+   "desc": "بحث عربي ذكي وكتابة بالحروف اللاتينية.",
+   "fit": "كتابة عربية من كيبورد إنجليزي",
+   "long": "يحوّل ما تكتبه بأحرف لاتينية إلى عربي سليم (Franco-Arabic) ويبحث في المواقع العربية. مجاني وبسيط.",
+   "alts": [
+    "qalam"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "qalam",
+   "name": "قلم (Qalam)",
+   "url": "https://www.qalam.ai",
+   "cat": "arabic",
+   "price": "paid",
+   "arabic": "yes",
+   "api": true,
+   "desc": "مدقق لغوي عربي آلي ومساعد كتابة.",
+   "fit": "تدقيق نص عربي قبل النشر",
+   "long": "يدقق النحو والإملاء والصياغة في النص العربي واقتراح بدائل. موجه للشركات والمحتوى المنشور.",
+   "alts": [],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "munsit",
+   "name": "منصت (Munsit)",
+   "url": "https://www.munsit.com",
+   "cat": "arabic",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": true,
+   "desc": "أدق منصة تفريغ صوتي عربي مع دعم اللهجات.",
+   "fit": "تفريغ تسجيلات عربية",
+   "long": "يتعامل مع أكثر من ٢٥ لهجة عربية في التفريغ الآلي، مع API. مبني للعربية أساساً لا كإضافة لاحقة.",
+   "alts": [],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "wittify",
+   "name": "Wittify AI",
+   "url": "https://www.wittify.ai",
+   "cat": "arabic",
+   "price": "paid",
+   "arabic": "yes",
+   "api": true,
+   "desc": "وكلاء محادثة وصوت بلهجات عربية لخدمة العملاء.",
+   "fit": "دعم عملاء بلهجة العميل",
+   "long": "يبني وكلاء صوت ونص لخدمة العملاء تفهم اللهجات العربية (خليجي، مصري، شامي) وتتكامل مع واتساب والقنوات.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "camb",
+   "name": "camb.ai",
+   "url": "https://www.camb.ai",
+   "cat": "arabic",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "دبلجة فورية وترجمة صوتية بلغات ولهجات.",
+   "fit": "دبلجة محتوى للعربية",
+   "long": "يدبلج الفيديو والتعليق الحي مع الحفاظ على الصوت الأصلي ونبرته، ويدعم لهجات عربية. مناسب للإعلام والرياضة.",
+   "alts": [
+    "elevenlabs"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "elevenreader",
+   "name": "ElevenReader",
+   "url": "https://elevenreader.io",
+   "cat": "arabic",
+   "price": "free",
+   "arabic": "yes",
+   "api": false,
+   "desc": "تطبيق يقرأ الكتب والمستندات بصوت عربي طبيعي.",
+   "fit": "سماع كتب ومقالات بالعربية",
+   "long": "تطبيق من ElevenLabs يقرأ PDF والكتب والمقالات بصوت واقعي بالعربية ضمن أكثر من ٩٠ لغة. مجاني بحدود شهرية.",
+   "alts": [
+    "speechify",
+    "elevenlabs"
+   ],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "fliki",
+   "name": "Fliki",
+   "url": "https://fliki.ai",
+   "cat": "arabic",
+   "price": "freemium",
+   "arabic": "partial",
+   "api": true,
+   "desc": "تحويل النص إلى فيديو بأصوات عربية جاهزة.",
+   "fit": "فيديو بمحتوى عربي بسرعة",
+   "long": "يولّد فيديو من نص أو مدونة بأصوات عربية موسومة حسب الدولة. مناسب للمحتوى القصير والإعلانات.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "arabic-ai",
+   "name": "Arabic.ai",
+   "url": "https://www.arabic.ai",
+   "cat": "arabic",
+   "price": "paid",
+   "arabic": "yes",
+   "api": true,
+   "desc": "نماذج عربية خاصة للجهات الكبيرة والحكومات.",
+   "fit": "نشر نموذج عربي داخل مؤسسة",
+   "long": "يقدم نماذج عربية مملوكة تُنشر داخل بنية الجهة (on-premise) للحكومات والبنوك، مع تحكم كامل في البيانات.",
+   "alts": [],
+   "new": false,
+   "added": "2026-12-18",
+   "http": null
+  },
+  {
+   "id": "mishkat",
+   "name": "مِشكاة (Mishkat)",
+   "url": "https://www.mishkat.ai",
+   "cat": "arabic",
+   "price": "freemium",
+   "arabic": "yes",
+   "api": false,
+   "desc": "مساعد بحثي عربي يجيب من المصادر العربية.",
+   "fit": "بحث عربي بمصادر",
+   "long": "مساعد بحث يجيب بالعربية من مصادر عربية ويعرض المراجع، مع واجهة عربية كاملة. مناسب للباحثين والطلاب.",
+   "alts": [],
+   "new": true,
+   "added": "2026-12-18",
+   "http": null
+  }
+ ]
+}

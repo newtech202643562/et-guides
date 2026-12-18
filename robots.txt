@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://newtech202643562.github.io/et-guides/sitemap.xml

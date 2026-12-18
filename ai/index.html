@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دليل الذكاء الاصطناعي بالعربي: البرومبت والوكلاء والأتمتة — أدلة التكنولوجيون المصريون</title>
+<meta name="description" content="دليل عربي للذكاء الاصطناعي: أنواع البرومبت وقوالب جاهزة، الوكلاء (Agents) وأمثلة عملية، الأتمتة بسيناريوهات بالخطوات، و153 أداة مقسمة على 12 قسم.">
+<meta name="theme-color" content="#0d6e5a">
+<meta name="author" content="Egyptian Technologists | التكنولوجيون المصريون">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://newtech202643562.github.io/et-guides/ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أدلة التكنولوجيون المصريون">
+<meta property="og:title" content="دليل الذكاء الاصطناعي بالعربي: البرومبت والوكلاء والأتمتة — أدلة التكنولوجيون المصريون">
+<meta property="og:description" content="دليل عربي للذكاء الاصطناعي: أنواع البرومبت وقوالب جاهزة، الوكلاء (Agents) وأمثلة عملية، الأتمتة بسيناريوهات بالخطوات، و153 أداة مقسمة على 12 قسم.">
+<meta property="og:url" content="https://newtech202643562.github.io/et-guides/ai/">
+<meta property="og:image" content="https://newtech202643562.github.io/et-guides/assets/img/logo-et.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/logo-et.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/logo-et.png">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html">
+      <img src="../assets/img/logo-et.png" alt="شعار التكنولوجيون المصريون" width="36" height="36">
+      <span class="brand-txt"><b>أدلة التكنولوجيون المصريون</b><i>Egyptian Technologists Guides</i></span>
+    </a>
+    <nav class="head-nav" aria-label="أدلة الموقع">
+      <a href="../index.html">الرئيسية</a><a href="../cyber/">الأمن السيبراني</a><a href="../twofa/">المصادقة الثنائية</a><a href="../ai/" aria-current="page">الذكاء الاصطناعي</a><a href="../tools/">كل الأدوات</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.4-6.4l-.7.7M7.3 18.7l-.7.7m12.8 0l-.7-.7M7.3 5.3l-.7-.7M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13.5A8.5 8.5 0 1110.5 3a7 7 0 0010.4 10.5z"/></svg>
+    </button>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <p class="eyebrow"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M15.5 13a3.5 3.5 0 0 0 -3.5 3.5v1a3.5 3.5 0 0 0 7 0v-1.8" />
+  <path d="M8.5 13a3.5 3.5 0 0 1 3.5 3.5v1a3.5 3.5 0 0 1 -7 0v-1.8" />
+  <path d="M17.5 16a3.5 3.5 0 0 0 0 -7h-.5" />
+  <path d="M19 9.3v-2.8a3.5 3.5 0 0 0 -7 0" />
+  <path d="M6.5 16a3.5 3.5 0 0 1 0 -7h.5" />
+  <path d="M5 9.3v-2.8a3.5 3.5 0 0 1 7 0v10" />
+</svg>الدليل الثالث</p>
+      <h1>دليل الذكاء الاصطناعي</h1>
+      <p class="lede">البرومبت وأنواعه وقوالبه العربية، الوكلاء (Agents) وإمتى تستخدمهم، الأتمتة بسيناريوهات جاهزة، ومكتبة 153 أداة مقسمة.</p>
+      <ul class="hero-meta"><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1" />
+</svg>١٠ قوالب برومبت</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6 4m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z" />
+  <path d="M12 2v2" />
+  <path d="M9 12v9" />
+  <path d="M15 12v9" />
+  <path d="M5 16l4 -2" />
+  <path d="M15 14l4 2" />
+  <path d="M9 18h6" />
+  <path d="M10 8v.01" />
+  <path d="M14 8v.01" />
+</svg>٥ أمثلة وكلاء</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" />
+</svg>٧ سيناريوهات أتمتة</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M15 15m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M18.5 18.5l2.5 2.5" />
+  <path d="M4 6h16" />
+  <path d="M4 12h4" />
+  <path d="M4 18h4" />
+</svg>153 أداة</li></ul>
+    </div>
+    <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+<rect x="72" y="52" width="116" height="116" rx="20" stroke="var(--brand)" stroke-width="2.5" fill="var(--brand)" fill-opacity=".05"/>
+<rect x="102" y="82" width="56" height="56" rx="12" stroke="var(--brand)" stroke-width="2.5"/>
+<path d="M130 96v28M116 110h28" stroke="var(--brand)" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+<g stroke="var(--brand)" stroke-width="2.5" stroke-linecap="round"><path d="M108 52V36M130 52V32M152 52V36M108 168v16M130 168v20M152 168v16M72 80H56M72 110H52M72 140H56M188 80h16M188 110h20M188 140h16"/></g>
+<g fill="var(--brand)"><circle cx="108" cy="34" r="3.5"/><circle cx="130" cy="30" r="3.5"/><circle cx="152" cy="34" r="3.5"/><circle cx="52" cy="110" r="3.5"/><circle cx="208" cy="110" r="3.5"/></g>
+<path d="M206 40l3.5 8 8 3.5-8 3.5-3.5 8-3.5-8-8-3.5 8-3.5z" fill="var(--brand)" opacity=".7"/>
+</svg></div>
+  </div>
+</section>
+<main id="main" class="wrap layout"><aside class="toc" aria-label="فهرس الصفحة"><h2>في الصفحة</h2><nav><ol><li><a href="#prompt">البرومبت</a></li><li><a href="#agents">الوكلاء (Agents)</a></li><li><a href="#automation">الأتمتة</a></li><li><a href="#tools">الأدوات (153)</a></li><ol class="toc-sub"><li><a href="#cat-writing">كتابة ومحتوى (13)</a></li><li><a href="#cat-images">صور وتصميم (13)</a></li><li><a href="#cat-video">فيديو ومونتاج (14)</a></li><li><a href="#cat-audio">صوت وموسيقى (11)</a></li><li><a href="#cat-code">برمجة (13)</a></li><li><a href="#cat-research">بحث أكاديمي (12)</a></li><li><a href="#cat-education">تعليم وشرح (12)</a></li><li><a href="#cat-translation">ترجمة وتفريغ (13)</a></li><li><a href="#cat-productivity">إنتاجية (14)</a></li><li><a href="#cat-security">أمن سيبراني (13)</a></li><li><a href="#cat-business">أعمال وتسويق (13)</a></li><li><a href="#cat-arabic">أدوات عربية (12)</a></li></ol></ol></nav></aside><div class="content"><section class="section" id="prompt"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1" />
+</svg></span>البرومبت</h2><p class="lede">تشريح البرومبت، أنواعه الثمانية، ١٠ قوالب عربية جاهزة، والأخطاء اللي بتضيّع الناتج.</p><p>البرومبت هو الطلب اللي بتكتبه للموديل. الفرق بين ناتج عادي وناتج ممتاز مش في الموديل، في وضوح الطلب: مين بيقرأ، وإيه المطلوب بالظبط، وبأي شكل، وبأي حدود.</p><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M15 15m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M18.5 18.5l2.5 2.5" />
+  <path d="M4 6h16" />
+  <path d="M4 12h4" />
+  <path d="M4 18h4" />
+</svg>تشريح برومبت جيد</h3><div class="table-wrap"><table class=""><thead><tr><th>المكوّن</th><th>بيجاوب على سؤال</th><th>مثال</th></tr></thead><tbody><tr><td class="name-cell" data-label="المكوّن">الدور</td><td data-label="بيجاوب على سؤال">مين المفروض يكون؟</td><td data-label="مثال">«إنت محرر عربي متخصص في المحتوى التقني.»</td></tr><tr><td class="name-cell" data-label="المكوّن">السياق</td><td data-label="بيجاوب على سؤال">المعلومات اللي محتاجها عشان يشتغل صح</td><td data-label="مثال">«الجمهور موظفين غير تقنيين، والشركة صغيرة.»</td></tr><tr><td class="name-cell" data-label="المكوّن">المهمة</td><td data-label="بيجاوب على سؤال">فعل واضح واحد</td><td data-label="مثال">«اكتب» أو «لخّص» أو «قارن» أو «راجع».</td></tr><tr><td class="name-cell" data-label="المكوّن">القيود</td><td data-label="بيجاوب على سؤال">الحدود والشروط</td><td data-label="مثال">«٤٠٠ كلمة، بلا مصطلحات إنجليزية، بلا مبالغات.»</td></tr><tr><td class="name-cell" data-label="المكوّن">الشكل</td><td data-label="بيجاوب على سؤال">الناتج يبان إزاي</td><td data-label="مثال">«جدول بعمودين» أو «٣ فقرات» أو «JSON بالمفاتيح دي».</td></tr><tr><td class="name-cell" data-label="المكوّن">أمثلة</td><td data-label="بيجاوب على سؤال">نموذج للناتج المطلوب</td><td data-label="مثال">«زي المثال ده: …» (few-shot)</td></tr><tr><td class="name-cell" data-label="المكوّن">معيار النجاح</td><td data-label="بيجاوب على سؤال">إزاي تعرف إن الناتج كويس</td><td data-label="مثال">«كل توصية لازم يكون معاها سبب ورقم.»</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 8v4.172a2 2 0 0 0 .586 1.414l5.71 5.71a2.41 2.41 0 0 0 3.408 0l3.592 -3.592a2.41 2.41 0 0 0 0 -3.408l-5.71 -5.71a2 2 0 0 0 -1.414 -.586h-4.172a2 2 0 0 0 -2 2z" />
+  <path d="M18 19l1.592 -1.592a4.82 4.82 0 0 0 0 -6.816l-4.592 -4.592" />
+  <path d="M7 10h-.01" />
+</svg>أنواع البرومبت</h3><div class="table-wrap"><table class=""><thead><tr><th>النوع</th><th>إيه هو</th><th>تستخدمه إمتى</th><th>مثال</th></tr></thead><tbody><tr><td class="name-cell" data-label="النوع">برومبت مباشر (Zero-shot)</td><td data-label="إيه هو">طلب من غير أمثلة</td><td data-label="تستخدمه إمتى">مهام بسيطة ومألوفة</td><td data-label="مثال"><code>«لخّص النص ده في ٥ نقاط.»</code></td></tr><tr><td class="name-cell" data-label="النوع">برومبت بأمثلة (Few-shot)</td><td data-label="إيه هو">بتدي ٢–٣ أمثلة على الشكل المطلوب</td><td data-label="تستخدمه إمتى">لما الشكل مهم أو الناتج بيتكرر</td><td data-label="مثال"><code>«دي ٣ أمثلة على وصف منتج، اكتب الرابع بنفس الأسلوب.»</code></td></tr><tr><td class="name-cell" data-label="النوع">برومبت بدور (Role)</td><td data-label="إيه هو">بتحدد شخصية وخبرة</td><td data-label="تستخدمه إمتى">لما تحتاج نبرة أو مستوى خبرة معين</td><td data-label="مثال"><code>«إنت محاسب قانوني بتراجع عقد إيجار.»</code></td></tr><tr><td class="name-cell" data-label="النوع">سلسلة تفكير (Chain-of-thought)</td><td data-label="إيه هو">بتطلب خطوات قبل النتيجة</td><td data-label="تستخدمه إمتى">مسائل حسابية أو قرارات متعددة العوامل</td><td data-label="مثال"><code>«فكّر خطوة خطوة: احسب، بعدين قارن، بعدين قرر.»</code></td></tr><tr><td class="name-cell" data-label="النوع">برومبت منظم (Structured output)</td><td data-label="إيه هو">بتطلب JSON أو جدول بمفاتيح محددة</td><td data-label="تستخدمه إمتى">لما الناتج هيدخل نظام أو أتمتة</td><td data-label="مثال"><code>«رجّع JSON بالمفاتيح: name, price, risk.»</code></td></tr><tr><td class="name-cell" data-label="النوع">برومبت تكراري (Iterative)</td><td data-label="إيه هو">بتبني على الناتج في جولات</td><td data-label="تستخدمه إمتى">الكتابة الطويلة والتطوير</td><td data-label="مثال"><code>«حسن الفقرة التانية، وقلل المصطلحات، وابعت النسخة الجديدة كاملة.»</code></td></tr><tr><td class="name-cell" data-label="النوع">برومبت سياقي طويل</td><td data-label="إيه هو">بتحط مستند أو بيانات كاملة</td><td data-label="تستخدمه إمتى">تحليل عقد أو تقرير أو محضر</td><td data-label="مثال"><code>«دي مراجعة ١٢ صفحة، استخرج كل التزام وموعده.»</code></td></tr><tr><td class="name-cell" data-label="النوع">برومبت سلبي (Negative)</td><td data-label="إيه هو">بتقول إيه اللي ما تعملوش</td><td data-label="تستخدمه إمتى">لما الناتج بيقع في نمط معيّن</td><td data-label="مثال"><code>«بلا مقدمات، بلا اعتذار، بلا عبارات تحفيزية.»</code></td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6z" />
+</svg>قوالب جاهزة بالعربي</h3><p>انسخ القالب، بدّل اللي بين الأقواس المربعة، وشيل اللي مش محتاجه. كل قالب مكتوب عشان يطلع ناتج قابل للاستخدام من أول مرة.</p><details class="acc" open><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" />
+  <path d="M3 7l9 6l9 -6" />
+</svg><span>إيميل عمل واضح ومهذب</span></summary><div class="acc-body"><p class="muted">بيوفر وقت في المراسلات وبيقلل الإيميلات اللي بتتفهم غلط.</p><pre class="prompt-box"><code>إنت مساعد إداري بيكتب إيميلات عمل بالعربي الفصيح البسيط.
+السياق: [مين المرسل، ومين المستلم، والعلاقة بينهم].
+المهمة: اكتب إيميل عن [الموضوع] هدفه [الطلب/التوضيح/المتابعة].
+القيود: أقل من 150 كلمة، بلا مقدمات طويلة، بلا مبالغة، ونبرة مهنية دافئة.
+الشكل: سطر موضوع + تحية + ٣ فقرات قصيرة + طلب واضح في الآخر.</code></pre></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+  <path d="M12 21h-5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v4.5" />
+  <path d="M16.5 17.5m-2.5 0a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0" />
+  <path d="M18.5 19.5l2.5 2.5" />
+</svg><span>تلخيص تقرير طويل</span></summary><div class="acc-body"><p class="muted">لما يوصلك تقرير ٣٠ صفحة ومحتاج تعرف المهم في ٣ دقايق.</p><pre class="prompt-box"><code>إنت محلل بيقرأ تقارير ويطلع منها الخلاصة التنفيذية.
+المهمة: لخّص النص اللي هبعتلك في: ٥ نقاط أساسية، ٣ أرقام مهمة، ٣ قرارات مطلوبة.
+القيود: ما تضفش معلومات من بره النص، ولو رقم مش موجود اكتب «غير مذكور».
+الشكل: عناوين قصيرة + نقاط، بلا فقرات طويلة.</code></pre></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1" />
+</svg><span>تحويل مقال لمنشور سوشيال</span></summary><div class="acc-body"><p class="muted">من مقال واحد تطلع ٥ منشورات بزوايا مختلفة.</p><pre class="prompt-box"><code>إنت كاتب محتوى عربي.
+المهمة: حوّل المقال ده لمنشور [لينكدإن/فيسبوك/إنستجرام] من [٣٠٠/٦٠٠] حرف.
+القيود: جملة أولى توقف السكرول، بلا هاشتاجات أكتر من ٣، بلا مبالغات، وبلغة الجمهور [الجمهور].
+الشكل: جملة افتتاحية + ٣ نقاط + دعوة لإجراء واحدة.</code></pre></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7" />
+  <path d="M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3" />
+  <path d="M9.7 17l4.6 0" />
+</svg><span>شرح مفهوم لمبتدئ</span></summary><div class="acc-body"><p class="muted">بيحوّل أي موضوع معقد لشرح تقدر تبعته لوالدك أو لعميل.</p><pre class="prompt-box"><code>إنت مدرّس بيشرح ببساطة.
+المهمة: اشرح [المفهوم] لشخص [عمره/خبرته] من غير خلفية تقنية.
+القيود: مثال من الحياة اليومية، بلا مصطلحات أجنبية إلا مع شرحها في سطر، وبلا تبسيط مخل.
+الشكل: تشبيه + شرح في ٣ فقرات + ٣ أسئلة يتأكد بيها إنه فهم.</code></pre></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 12l5 5l10 -10" />
+</svg><span>مراجعة كود</span></summary><div class="acc-body"><p class="muted">بيمسك الأخطاء الواضحة قبل المراجعة البشرية، مش بديل عنها.</p><pre class="prompt-box"><code>إنت مراجع كود صارم ومهذب.
+المهمة: راجع الكود ده وطلّع: أخطاء محتملة، مشاكل أمان، تحسينات أداء، وأسلوب.
+القيود: اذكر السطر والسبب والإصلاح المقترح. ما تفترضش مكتبات مش موجودة.
+الشكل: جدول: السطر | المشكلة | الخطورة | الإصلاح.</code></pre></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z" />
+  <path d="M16 3v4" />
+  <path d="M8 3v4" />
+  <path d="M4 11h16" />
+  <path d="M11 15h1" />
+  <path d="M12 15v3" />
+</svg><span>خطة محتوى شهرية</span></summary><div class="acc-body"><p class="muted">بيخلي النشر منتظم بدل ما تدور على فكرة كل يوم.</p><pre class="prompt-box"><code>إنت مسؤول محتوى.
+المهمة: اعمل خطة محتوى [شهر] لـ[المجال] على [المنصات].
+القيود: ٣ منشورات أسبوعيًا، كل منشور له هدف واحد، وتنويع بين تعليمي وتجربة وترويج (٧٠/٢٠/١٠).
+الشكل: جدول: الأسبوع | اليوم | المنصة | الفكرة | الهدف | صيغة النشر.</code></pre></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M4 20h14" />
+</svg><span>مقارنة خيارات وقرار</span></summary><div class="acc-body"><p class="muted">بيخلي القرار مبني على معايير مكتوبة بدل الانطباع.</p><pre class="prompt-box"><code>إنت مستشار قرارات.
+المهمة: قارن بين [الخيارات] على أساس [المعايير] ورتبهم.
+القيود: ما تخترعش أرقام، ولو معلومة ناقصة قول إنها ناقصة، واذكر المخاطر.
+الشكل: جدول مقارنة + توصية واحدة + شرط تتغير عنده التوصية.</code></pre></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" />
+</svg><span>استخراج بيانات إلى JSON</span></summary><div class="acc-body"><p class="muted">بيخلي الناتج يدخل شيت أو أتمتة على طول.</p><pre class="prompt-box"><code>إنت محوّل بيانات دقيق.
+المهمة: استخرج من النص المرفق كل [البنود/المنتجات/المدفوعات] في JSON.
+القيود: المفاتيح: name, amount, currency, date, note. لو القيمة مش موجودة اكتب null. بلا أي كلام خارج JSON.
+الشكل: JSON صالح فقط.</code></pre></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 7m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2" />
+  <path d="M12 12l0 .01" />
+  <path d="M3 13a20 20 0 0 0 18 0" />
+</svg><span>تحضير لمقابلة عمل</span></summary><div class="acc-body"><p class="muted">بيقلل التوتر وبيدي إجابات مرتبة مش محفوظة.</p><pre class="prompt-box"><code>إنت مدرب مقابلات.
+المهمة: حضّرني لمقابلة لوظيفة [المسمى] في [المجال].
+القيود: ١٠ أسئلة متوقعة + إجابة نموذجية قصيرة لكل واحد + ٣ أسئلة أسألها أنا.
+الشكل: جدول: السؤال | اللي بيتقاس | إجابة قصيرة.</code></pre></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+  <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+  <path d="M3 6l0 13" />
+  <path d="M12 6l0 13" />
+  <path d="M21 6l0 13" />
+</svg><span>مراجعة نص عربي</span></summary><div class="acc-body"><p class="muted">بيطلع نص نظيف من غير ما حد يغيّر معناه.</p><pre class="prompt-box"><code>إنت محرر لغوي عربي.
+المهمة: راجع النص ده لغويًا وأسلوبيًا.
+القيود: حافظ على المعنى والنبرة، ما تغيّرش المصطلحات التقنية، وبيّن كل تعديل وسببه.
+الشكل: جدول: الأصل | التعديل | السبب، وبعده النص النهائي كامل.</code></pre></div></details><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 9v4" />
+  <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z" />
+  <path d="M12 16h.01" />
+</svg>أخطاء شائعة</h3><div class="warn"><h4>الطلب الغامض</h4><p>«اكتبلي عن التسويق» مش طلب، ده موضوع. حدد الجمهور، الهدف، الطول، والشكل.</p></div><div class="warn"><h4>تعليمات متضاربة</h4><p>«اختصر جدًا» + «غطي كل التفاصيل» في نفس البرومبت = ناتج متوسط في الحالتين.</p></div><div class="warn"><h4>إهمال السياق</h4><p>من غير جمهور وسياق، الموديل بيختار متوسطًا عامًا. السياق هو اللي بيفرق.</p></div><div class="warn"><h4>عدم تحديد الشكل</h4><p>لو عايز جدول أو JSON، اطلبه صريح. غير كده هتاخد فقرات وتعيد الصياغة بنفسك.</p></div><div class="warn"><h4>الثقة في الأرقام والمصادر</h4><p>الموديل ممكن يخترع رقم أو مرجع بثقة كاملة. أي رقم أو مصدر بيتحقق منه من مصدره.</p></div><div class="warn"><h4>الإطالة بلا هدف</h4><p>برومبت من ٥٠٠ كلمة بيشتت الموديل. زوّد تفاصيل مؤثرة، مش كلام.</p></div><div class="warn"><h4>محاولة واحدة وسيبة</h4><p>أول ناتج نادرًا ما يكون الأفضل. اطلب تحسين نقطة محددة، مش «حسّنه».</p></div><div class="warn"><h4>خلط مهام في برومبت واحد</h4><p>«لخّص، ترجم، واعمل خطة» = ثلاث مهام ضعيفة. واحدة في كل مرة.</p></div><div class="warn"><h4>إدخال بيانات سرية</h4><p>ما تحطش بيانات عملاء أو كلمات مرور أو عقود سرية في أداة عامة بلا سياسة واضحة.</p></div><div class="warn"><h4>النشر بلا مراجعة</h4><p>أي ناتج بيتنشر باسمك لازم يعدي على عينك: معلومة، نبرة، وسياق.</p></div><div class="note"><h4>قاعدة واحدة تكفي</h4><p>لو برومبتك مش واضح لزميلك في الشغل، فهو مش واضح للموديل. اكتب كأنك بتشرح لشخص جديد أول يوم له.</p></div></section><section class="section" id="agents"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6 4m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z" />
+  <path d="M12 2v2" />
+  <path d="M9 12v9" />
+  <path d="M15 12v9" />
+  <path d="M5 16l4 -2" />
+  <path d="M15 14l4 2" />
+  <path d="M9 18h6" />
+  <path d="M10 8v.01" />
+  <path d="M14 8v.01" />
+</svg></span>الوكلاء (Agents)</h2><p class="lede">إيه هو الوكيل، مكوناته، ٥ أمثلة عملية، وإمتى يكون اختيار صح وإمتى يكون تكلفة زيادة.</p><p>الوكيل (Agent) مش شات أذكى. الفرق إنه بيدي هدف، وبعدين يخطط وينفذ خطوات بأدوات حقيقية: يبحث، يقرأ، يشغّل كود، يكتب ملف، ويتحقق من النتيجة قبل ما يرجعلك.</p><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6 4m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z" />
+  <path d="M12 2v2" />
+  <path d="M9 12v9" />
+  <path d="M15 12v9" />
+  <path d="M5 16l4 -2" />
+  <path d="M15 14l4 2" />
+  <path d="M9 18h6" />
+  <path d="M10 8v.01" />
+  <path d="M14 8v.01" />
+</svg>الفرق بين الشات والوكيل</h3><div class="table-wrap"><table class=""><thead><tr><th>الجانب</th><th>الشات</th><th>الوكيل</th></tr></thead><tbody><tr><td class="name-cell" data-label="الجانب">سؤال وجواب</td><td data-label="الشات">بتسأل، بيجاوب، وخلاص</td><td data-label="الوكيل">بتدي هدف، بيخطط وينفذ خطوات</td></tr><tr><td class="name-cell" data-label="الجانب">الذاكرة</td><td data-label="الشات">جوه المحادثة</td><td data-label="الوكيل">ذاكرة للجلسة + ملفات + نتائج أدوات</td></tr><tr><td class="name-cell" data-label="الجانب">الأدوات</td><td data-label="الشات">غالبًا مفيش</td><td data-label="الوكيل">بحث، كود، ملفات، متصفح، بريد، قواعد بيانات</td></tr><tr><td class="name-cell" data-label="الجانب">التحقق</td><td data-label="الشات">إنت اللي بتتحقق</td><td data-label="الوكيل">بيقدر يشغّل كود ويقارن نتائج ويتحقق</td></tr><tr><td class="name-cell" data-label="الجانب">التكلفة</td><td data-label="الشات">سؤال واحد</td><td data-label="الوكيل">خطوات متعددة وأدوات = وقت وتكلفة أكتر</td></tr><tr><td class="name-cell" data-label="الجانب">المناسب لـ</td><td data-label="الشات">مهمة واحدة واضحة</td><td data-label="الوكيل">مهمة متعددة الخطوات ومتكررة</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M4 7h3a1 1 0 0 0 1 -1v-1a2 2 0 0 1 4 0v1a1 1 0 0 0 1 1h3a1 1 0 0 1 1 1v3a1 1 0 0 0 1 1h1a2 2 0 0 1 0 4h-1a1 1 0 0 0 -1 1v3a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-1a2 2 0 0 0 -4 0v1a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h1a2 2 0 0 0 0 -4h-1a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1" />
+</svg>مكونات الوكيل</h3><div class="table-wrap"><table class=""><thead><tr><th>المكوّن</th><th>معناه</th></tr></thead><tbody><tr><td class="name-cell" data-label="المكوّن">تعليمات (Instructions)</td><td data-label="معناه">مين هو، إيه هدفه، وإيه اللي ممنوع يعمله.</td></tr><tr><td class="name-cell" data-label="المكوّن">أدوات (Tools)</td><td data-label="معناه">الصلاحيات اللي بيشتغل بيها: بحث، كود، ملفات، متصفح، API.</td></tr><tr><td class="name-cell" data-label="المكوّن">ذاكرة (Memory)</td><td data-label="معناه">سياق الجلسة + ملفات + نتائج سابقة.</td></tr><tr><td class="name-cell" data-label="المكوّن">حلقة تنفيذ (Loop)</td><td data-label="معناه">يخطط، ينفذ، يشوف النتيجة، يعدّل، لحد ما يوصل أو يتوقف.</td></tr><tr><td class="name-cell" data-label="المكوّن">ضوابط (Guardrails)</td><td data-label="معناه">حدود الصرف، تأكيد قبل أي إجراء خطر، وسجل لكل خطوة.</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6z" />
+</svg>أمثلة عملية</h3><details class="acc" open><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+  <path d="M21 21l-6 -6" />
+</svg><span>وكيل بحث ومراجعة مصادر</span></summary><div class="acc-body"><p>بتديه سؤال، بيروح يدور في مصادر، يقرأ الصفحات، يقارن، ويرجعلك إجابة بمصادر ولينكات.</p><h4>إزاي تبنيه</h4><ol><li>حدد السؤال ومعايير القبول (مثلاً: ٣ مصادر على الأقل بعد 2025).</li><li>الأدوات: بحث ويب + قراءة صفحات.</li><li>اطلب ناتج منظم: خلاصة، نقاط، مصادر بلينكات.</li><li>راجع إنت المصادر الأساسية قبل النشر.</li></ol></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1" />
+</svg><span>وكيل دعم عملاء</span></summary><div class="acc-body"><p>بيقرأ تذكرة، يدور في قاعدة المعرفة، يقترح رد، ويحوّل للبشري لو الموضوع حساس.</p><h4>إزاي تبنيه</h4><ol><li>اربطه بقاعدة معرفة محدثة، مش بذاكرة الموديل.</li><li>حدد الحالات اللي بيحوّلها فورًا: فلوس، شكوى، بيانات حساب.</li><li>خليه يكتب الرد في مسودة، والبشري يبعت.</li><li>قِس: نسبة الحل من غير تحويل، ورضا العميل.</li></ol></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M4 20h14" />
+</svg><span>وكيل تحليل بيانات</span></summary><div class="acc-body"><p>بتديه ملف CSV، بيكتب كود، يشغله، يطلع رسوم وجدول، ويشرح النتيجة.</p><h4>إزاي تبنيه</h4><ol><li>بيئة معزولة بلا وصول لبيانات حقيقية غير الملف المطلوب.</li><li>اطلب الكود مع النتيجة عشان تراجع الحساب.</li><li>أي رقم في التقرير لازم يكون له سطر كود بيجيبه.</li></ol></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" />
+  <path d="M12 11m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  <path d="M12 12l0 2.5" />
+</svg><span>وكيل تدقيق أمني للأصول</span></summary><div class="acc-body"><p>بيفحص دوميناتك: SPF/DKIM/DMARC، الشهادات، الملفات المكشوفة، ويطلع تقرير إصلاح مرتب.</p><h4>إزاي تبنيه</h4><ol><li>أصولك إنت بس، وبموافقة مكتوبة لو فيه فحص أعمق.</li><li>استخدم أدوات درع للفحص السريع، ووكيل للتنظيم والتقرير.</li><li>أي إجراء إصلاح يتعمل بيدك، الوكيل يقترح بس.</li></ol></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6z" />
+</svg><span>وكيل بناء محتوى</span></summary><div class="acc-body"><p>من فكرة، بيطلع مخطط مقال، مسودة، تحسين SEO، ونسخ سوشيال، ويسلمهم في ملف.</p><h4>إزاي تبنيه</h4><ol><li>حدد الأسلوب والجمهور في التعليمات.</li><li>خليه يسلّم في ملف واحد منظم بدل رسائل متفرقة.</li><li>المراجعة البشرية إجبارية قبل النشر.</li></ol></div></details><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" />
+</svg>إمتى تستخدم وكيل وإمتى لأ</h3><div class="table-wrap"><table class=""><thead><tr><th>الحالة</th><th>مثال</th><th>القرار</th></tr></thead><tbody><tr><td class="name-cell" data-label="الحالة">مهمة متعددة الخطوات</td><td data-label="مثال">بحث + قراءة + مقارنة + كتابة</td><td data-label="القرار">نعم، وكيل</td></tr><tr><td class="name-cell" data-label="الحالة">مهمة بتتكرر بنفس الشكل</td><td data-label="مثال">تقرير أسبوعي</td><td data-label="القرار">نعم، وأتمتة كمان</td></tr><tr><td class="name-cell" data-label="الحالة">سؤال واحد بسيط</td><td data-label="مثال">«إيه معنى DNS؟»</td><td data-label="القرار">لا، شات عادي</td></tr><tr><td class="name-cell" data-label="الحالة">مهمة فيها إجراء مالي أو حذف</td><td data-label="مثال">دفع، حذف بيانات</td><td data-label="القرار">بحذر شديد + تأكيد بشري</td></tr><tr><td class="name-cell" data-label="الحالة">بيانات سرية</td><td data-label="مثال">عقود، بيانات عملاء</td><td data-label="القرار">بس في بيئة داخلية مسموحة</td></tr><tr><td class="name-cell" data-label="الحالة">محتاج دقة ١٠٠٪ قانونية</td><td data-label="مثال">صياغة عقد</td><td data-label="القرار">مراجعة محامي إجبارية</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M15.04 19.745c-.942 .551 -1.964 .976 -3.04 1.255a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 .195 6.015" />
+  <path d="M19 16v3" />
+  <path d="M19 22v.01" />
+</svg>مخاطر لازم تتحكم فيها</h3><ul><li>هلوسة: بيأكد معلومة غلط بثقة. الحل: تحقق من المصدر أو شغّل الكود.</li><li>صلاحيات واسعة: وكيل بيقدر يبعت إيميلات ويحذف ملفات = خطر. الحل: أقل صلاحية + تأكيد.</li><li>تكلفة غير متوقعة: حلقات طويلة بتستهلك رصيد. الحل: حد أقصى للخطوات والمصروف.</li><li>تسريب بيانات: بيانات بتخرج لأدوات خارجية. الحل: سياسة بيانات مكتوبة ومقننة.</li><li>بلا سجل: مفيش أثر للي حصل. الحل: سجل لكل خطوة وكل نتيجة.</li></ul><div class="warn"><h4>القاعدة الذهبية</h4><p>أي وكيل بياخد صلاحية، لازم يكون معاه سجل وتأكيد بشري قبل أي إجراء مالي أو حذف أو إرسال لجمهور. الصلاحية اللي مش محتاجها، ما تديهاش.</p></div></section><section class="section" id="automation"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" />
+</svg></span>الأتمتة</h2><p class="lede">سبع سيناريوهات جاهزة بالخطوات، أدوات التنفيذ، وقواعد تمنع الأتمتة إنها تبقى مصدر مشاكل.</p><p>الأتمتة هي الفرق بين إنك تستخدم الذكاء الاصطناعي مرة، وإنه يشتغل لك كل يوم وإنت نايم. الفكرة: مُشغّل (trigger) + خطوات + تحقق + إشعار.</p><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" />
+</svg>برومبت ولا وكيل ولا أتمتة؟</h3><div class="table-wrap"><table class=""><thead><tr><th>المستوى</th><th>مين بينفذ</th><th>الوقت</th><th>الاستخدام</th></tr></thead><tbody><tr><td class="name-cell" data-label="المستوى">برومبت</td><td data-label="مين بينفذ">إنت بتكتب وتنسخ الناتج</td><td data-label="الوقت">دقيقة</td><td data-label="الاستخدام">مهمة لمرة واحدة</td></tr><tr><td class="name-cell" data-label="المستوى">وكيل</td><td data-label="مين بينفذ">بيشتغل لوحده على هدف</td><td data-label="الوقت">دقايق</td><td data-label="الاستخدام">مهمة معقدة لمرة واحدة</td></tr><tr><td class="name-cell" data-label="المستوى">أتمتة</td><td data-label="مين بينفذ">بتشتغل لوحدها بمُشغّل (trigger)</td><td data-label="الوقت">مستمرة</td><td data-label="الاستخدام">مهمة متكررة بنفس الشكل</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" />
+</svg>٧ سيناريوهات جاهزة بالخطوات</h3><details class="acc" open><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" />
+  <path d="M3 7l9 6l9 -6" />
+</svg><span>أرشفة فواتير الإيميل تلقائيًا</span></summary><div class="acc-body"><ol><li>مُشغّل: إيميل جديد فيه مرفق PDF وموضوعه فيه «فاتورة».</li><li>خطوة ١: استخراج المرفق وحفظه في مجلد درايف باسم السنة/الشهر.</li><li>خطوة ٢: وكيل يقرأ الـPDF ويطلع: اسم المورّد، المبلغ، التاريخ، رقم الفاتورة.</li><li>خطوة ٣: إضافة سطر في Google Sheets.</li><li>خطوة ٤: لو المبلغ أكبر من حد معيّن، إشعار للمحاسب.</li><li>الحماية: أي فاتورة مش واضحة تروح لمراجعة بشرية بدل التخمين.</li></ol></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+  <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+</svg><span>تلخيص اجتماع أسبوعي</span></summary><div class="acc-body"><ol><li>مُشغّل: نهاية الاجتماع (تقويم) أو ملف تسجيل مرفوع.</li><li>خطوة ١: تفريغ صوتي للتسجيل.</li><li>خطوة ٢: وكيل يطلع: قرارات، مهام، مسؤول لكل مهمة، ومواعيد.</li><li>خطوة ٣: إنشاء مسودة إيميل للمشاركين.</li><li>خطوة ٤: إضافة المهام في أداة المهام.</li><li>الحماية: المسودة بتتراجع قبل الإرسال.</li></ol></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+  <path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6" />
+</svg><span>مراقبة سعر أو صفحة</span></summary><div class="acc-body"><ol><li>مُشغّل: كل ٦ ساعات.</li><li>خطوة ١: جلب الصفحة وحفظ نسخة نصية.</li><li>خطوة ٢: مقارنة بالنسخة السابقة (فرق نصي).</li><li>خطوة ٣: لو فيه تغيير في السعر أو الشروط، إشعار.</li><li>الحماية: احترم شروط الموقع، وما تعملش طلبات كثيرة تقفل حسابك.</li></ol></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2" />
+</svg><span>فرز المرفقات والملفات</span></summary><div class="acc-body"><ol><li>مُشغّل: ملف جديد في مجلد التنزيلات أو درايف.</li><li>خطوة ١: تحديد النوع (فاتورة، عقد، صورة، تقرير).</li><li>خطوة ٢: إعادة تسمية بنمط موحد: النوع_التاريخ_الجهة.</li><li>خطوة ٣: نقل للمجلد المناسب.</li><li>الحماية: نسخة احتياطية قبل أي نقل جماعي، ومجلد «غير مصنّف» للحالات الغامضة.</li></ol></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M4 20h14" />
+</svg><span>تقرير أسبوعي من شيت</span></summary><div class="acc-body"><ol><li>مُشغّل: كل يوم أحد صباحًا.</li><li>خطوة ١: قراءة نطاق البيانات من الشيت.</li><li>خطوة ٢: حساب المؤشرات (نمو، أفضل مصدر، مشاكل).</li><li>خطوة ٣: كتابة تقرير قصير + رسم بياني.</li><li>خطوة ٤: إرسال للمدير أو نشر في قناة الفريق.</li><li>الحماية: الأرقام بتتحسب بكود، مش بوصف نصي.</li></ol></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" />
+  <path d="M12 11m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  <path d="M12 12l0 2.5" />
+</svg><span>فحص أمني دوري لأصولك</span></summary><div class="acc-body"><ol><li>مُشغّل: أول كل شهر.</li><li>خطوة ١: قائمة الدومينات من شيت.</li><li>خطوة ٢: تشغيل فحص درع لكل دومين (SPF/DKIM/DMARC، شهادة، أرشيف).</li><li>خطوة ٣: مقارنة بالشهر السابق.</li><li>خطوة ٤: تقرير بالتغيّرات والإصلاحات المطلوبة.</li><li>الحماية: أصولك إنت بس، وبلا أي محاولة دخول.</li></ol></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6z" />
+</svg><span>محتوى سوشيال من المدونة</span></summary><div class="acc-body"><ol><li>مُشغّل: مقال جديد منشور (RSS).</li><li>خطوة ١: وكيل يقرأ المقال ويطلع ٣ زوايا.</li><li>خطوة ٢: كتابة ٣ منشورات بأسلوب الهوية.</li><li>خطوة ٣: توليد صورة أو اختيار صورة من مكتبة.</li><li>خطوة ٤: وضعهم في مسودات بمواعيد نشر.</li><li>الحماية: مراجعة بشرية قبل النشر، ومفيش نشر تلقائي في أول شهرين.</li></ol></div></details><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M3.6 9h16.8" />
+  <path d="M3.6 15h16.8" />
+  <path d="M11.5 3a17 17 0 0 0 0 18" />
+  <path d="M12.5 3a17 17 0 0 1 0 18" />
+</svg>أدوات الأتمتة</h3><div class="table-wrap"><table class=""><thead><tr><th>الأداة</th><th>الميزة</th><th>اللينك</th></tr></thead><tbody><tr><td class="name-cell" data-label="الأداة">n8n</td><td data-label="الميزة">أتمتة مفتوحة المصدر، تستضيفها عندك، وتكاملات كتير + عقد ذكاء اصطناعي.</td><td data-label="اللينك"><a href="https://n8n.io" target="_blank" rel="noopener noreferrer">n8n.io</a></td></tr><tr><td class="name-cell" data-label="الأداة">Make</td><td data-label="الميزة">بناء مرئي بسحب وإفلات، سهل لغير المبرمجين.</td><td data-label="اللينك"><a href="https://www.make.com" target="_blank" rel="noopener noreferrer">www.make.com</a></td></tr><tr><td class="name-cell" data-label="الأداة">Zapier</td><td data-label="الميزة">أكبر مكتبة تكاملات، مناسب للبداية السريعة.</td><td data-label="اللينك"><a href="https://zapier.com" target="_blank" rel="noopener noreferrer">zapier.com</a></td></tr><tr><td class="name-cell" data-label="الأداة">Power Automate</td><td data-label="الميزة">لو شركتك على Microsoft 365، تكامل عميق مع Outlook وTeams.</td><td data-label="اللينك"><a href="https://powerautomate.microsoft.com" target="_blank" rel="noopener noreferrer">powerautomate.microsoft.com</a></td></tr><tr><td class="name-cell" data-label="الأداة">Google Apps Script</td><td data-label="الميزة">سكربت جوه Google Sheets وGmail، مجاني وقوي للجداول.</td><td data-label="اللينك"><a href="https://script.google.com" target="_blank" rel="noopener noreferrer">script.google.com</a></td></tr><tr><td class="name-cell" data-label="الأداة">GitHub Actions</td><td data-label="الميزة">أتمتة للمطوّرين: تشغيل مهام مجدولة على الريبو.</td><td data-label="اللينك"><a href="https://github.com/features/actions" target="_blank" rel="noopener noreferrer">github.com/features/actions</a></td></tr><tr><td class="name-cell" data-label="الأداة">Activepieces</td><td data-label="الميزة">بديل مفتوح المصدر، خفيف وسهل الاستضافة.</td><td data-label="اللينك"><a href="https://www.activepieces.com" target="_blank" rel="noopener noreferrer">www.activepieces.com</a></td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" />
+</svg>٧ قواعد قبل ما تشغّل أي أتمتة</h3><ul><li>ابدأ بخطوة واحدة شغالة، وبعدين زوّد. الأتمتة اللي بتقع أسوأ من مفيش أتمتة.</li><li>سجّل كل تشغيل: وقت، مدخلات، مخرجات، وأخطاء. من غير سجل مش هتعرف ليه وقع.</li><li>تعامل مع الفشل صريح: لو خطوة فشلت، أوقف وأرسل إشعار بدل ما تكمل ببيانات ناقصة.</li><li>المفاتيح في خزنة (Secrets)، مش في الكود ولا في الشيت.</li><li>اختبر ببيانات وهمية، وبعدين ببيانات حقيقية على نطاق صغير.</li><li>أي إجراء مالي أو إرسال لجمهور: تأكيد بشري قبل التنفيذ.</li><li>راجع التكلفة شهريًا: الأتمتة اللي بتستهلك رصيد أكتر من قيمتها تتقفل.</li></ul><div class="note"><h4>ابدأ من هنا</h4><p>اختار سيناريو واحد بياخد منك ٢٠ دقيقة كل أسبوع. أتمته بتوفر لك ساعة شهريًا. السيناريوهات اللي بتلمس فلوس أو عملاء، سيبها لآخر مرحلة.</p></div></section><section class="section" id="tools"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M15 15m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M18.5 18.5l2.5 2.5" />
+  <path d="M4 6h16" />
+  <path d="M4 12h4" />
+  <path d="M4 18h4" />
+</svg></span>الأدوات (153)</h2><p class="lede">مكتبة الأدوات كاملة، مقسمة على التصنيفات، بلوجو كل أداة ووصفها وسعرها.</p><p>كل الأدوات (153 أداة) مقسمة على 12 قسم. كل كارت فيه اللوجو والاسم ووصف عربي في سطر، ووسم مجاني/مدفوع، ولو الأداة بتدعم العربية أو ليها API. واللينكات كلها متفحصة.</p><div class="controls"><a class="chip" href="../tools/" style="text-decoration:none">افتح جدول الأدوات الموحد ←</a><span class="count" style="margin:0">بحث وفلترة لكل الأدوات في مكان واحد</span></div><div class="sub" id="cat-writing"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+  <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+  <path d="M3 6l0 13" />
+  <path d="M12 6l0 13" />
+  <path d="M21 6l0 13" />
+</svg>كتابة ومحتوى (13)</h3><p><span class="muted">مساعدات الكتابة والتحرير والمحتوى التسويقي.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/chatgpt.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">ChatGPT</a></h3><p class="t-desc">مساعد محادثة من OpenAI يكتب ويحرر ويلخص ويحلل بالعربية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/claude.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://claude.ai" target="_blank" rel="noopener noreferrer">Claude</a></h3><p class="t-desc">مساعد كتابة وتحليل من Anthropic، قوي في النصوص الطويلة والتفكير المنطقي.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/copyai.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.copy.ai" target="_blank" rel="noopener noreferrer">Copy.ai</a></h3><p class="t-desc">كتابة إعلانات وإيميلات وسير عمل أتمتة للمحتوى.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/gemini.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Google Gemini</a></h3><p class="t-desc">مساعد Google المدمج مع البحث وخدمات Workspace، يدعم العربية كتابة وصوتاً.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/grammarly.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.grammarly.com" target="_blank" rel="noopener noreferrer">Grammarly</a></h3><p class="t-desc">تصحيح نحوي وأسلوبي في المتصفح والبرامج.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/jasper.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.jasper.ai" target="_blank" rel="noopener noreferrer">Jasper</a></h3><p class="t-desc">منصة كتابة تسويقية للفرق مع قوالب ونبرة صوت للعلامة.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/copilot.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://copilot.microsoft.com" target="_blank" rel="noopener noreferrer">Microsoft Copilot</a></h3><p class="t-desc">مساعد مايكروسوفت بالبحث الحي ودمج مع Office وويندوز.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/notion-ai.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.notion.com/product/ai" target="_blank" rel="noopener noreferrer">Notion AI</a></h3><p class="t-desc">مساعد داخل Notion يكتب ويلخص ويجاوب من صفحات فريقك.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/perplexity.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.perplexity.ai" target="_blank" rel="noopener noreferrer">Perplexity</a></h3><p class="t-desc">محرك بحث بالذكاء الاصطناعي يجاوب بمصادر ولينكات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/quillbot.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://quillbot.com" target="_blank" rel="noopener noreferrer">QuillBot</a></h3><p class="t-desc">إعادة صياغة وتدقيق وتلخيص للنصوص، مفيد للطلاب.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/rytr.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://rytr.me" target="_blank" rel="noopener noreferrer">Rytr</a></h3><p class="t-desc">كاتب AI بسيط ورخيص بقوالب جاهزة لعدة أنواع محتوى.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/sudowrite.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.sudowrite.com" target="_blank" rel="noopener noreferrer">Sudowrite</a></h3><p class="t-desc">مساعد كتابة إبداعية للروايات والقصة.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/writesonic.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://writesonic.com" target="_blank" rel="noopener noreferrer">Writesonic</a></h3><p class="t-desc">كتابة مقالات SEO وأدوات تسويق وروبوت دردشة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article></div></div><div class="sub" id="cat-images"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6z" />
+</svg>صور وتصميم (13)</h3><p><span class="muted">توليد الصور والتصميم والهوية البصرية.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/adobe-express.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.adobe.com/express/" target="_blank" rel="noopener noreferrer">Adobe Express</a></h3><p class="t-desc">تصميم سريع بقوالب وإزالة خلفية وكتابة AI.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/firefly.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://firefly.adobe.com" target="_blank" rel="noopener noreferrer">Adobe Firefly</a></h3><p class="t-desc">مولّد صور من Adobe آمن تجارياً ومدمج مع فوتوشوب.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/canva.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.canva.com" target="_blank" rel="noopener noreferrer">Canva</a></h3><p class="t-desc">تصميم منشورات وعروض ومحتوى سوشيال بالعربية مع أدوات AI.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/figma.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.figma.com" target="_blank" rel="noopener noreferrer">Figma</a></h3><p class="t-desc">تصميم واجهات وتعاون لحظي مع إضافات AI.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/freepik-ai.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.freepik.com/ai" target="_blank" rel="noopener noreferrer">Freepik AI</a></h3><p class="t-desc">مجموعة أدوات AI مع مكتبة أصول ضخمة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/ideogram.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://ideogram.ai" target="_blank" rel="noopener noreferrer">Ideogram</a></h3><p class="t-desc">مولّد صور قوي في كتابة النص داخل الصورة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/krea.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.krea.ai" target="_blank" rel="noopener noreferrer">Krea AI</a></h3><p class="t-desc">توليد وتحسين صور وفيديو في الوقت الحقيقي.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/leonardo.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://leonardo.ai" target="_blank" rel="noopener noreferrer">Leonardo AI</a></h3><p class="t-desc">توليد صور مع تحكم دقيق ونماذج مخصصة وأصول للألعاب.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/midjourney.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.midjourney.com" target="_blank" rel="noopener noreferrer">Midjourney</a></h3><p class="t-desc">مولّد صور فنية عالية الجودة بأسلوب سينمائي.</p><div class="t-foot"><span class="tag paid">مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/photoroom.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.photoroom.com" target="_blank" rel="noopener noreferrer">Photoroom</a></h3><p class="t-desc">إزالة خلفية وتصوير منتجات ومشاهد جاهزة للمتاجر.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/playground.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://playground.com" target="_blank" rel="noopener noreferrer">Playground AI</a></h3><p class="t-desc">لوحة توليد صور بتحكم في الأنماط والتكوين.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/recraft.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.recraft.ai" target="_blank" rel="noopener noreferrer">Recraft</a></h3><p class="t-desc">توليد رسومات متجهة وأيقونات وهوية بصرية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/removebg.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.remove.bg" target="_blank" rel="noopener noreferrer">remove.bg</a></h3><p class="t-desc">إزالة خلفية الصور بضغطة وبدقة عالية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article></div></div><div class="sub" id="cat-video"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+  <path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6" />
+</svg>فيديو ومونتاج (14)</h3><p><span class="muted">توليد الفيديو والأفاتار والمونتاج.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/capcut.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.capcut.com" target="_blank" rel="noopener noreferrer">CapCut</a></h3><p class="t-desc">مونتاج سوشيال سهل بأدوات AI وترجمة تلقائية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/colossyan.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.colossyan.com" target="_blank" rel="noopener noreferrer">Colossyan</a></h3><p class="t-desc">فيديو تدريبي بأفاتار وسيناريو وتفاعل.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/did.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.d-id.com" target="_blank" rel="noopener noreferrer">D-ID</a></h3><p class="t-desc">تحريك صورة أو أفاتار يتكلم من نص.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/descript.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.descript.com" target="_blank" rel="noopener noreferrer">Descript</a></h3><p class="t-desc">تحرير فيديو وبودكاست عن طريق تعديل النص المكتوب.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/heygen.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.heygen.com" target="_blank" rel="noopener noreferrer">HeyGen</a></h3><p class="t-desc">أفاتار متحدث ودبلجة فيديو مع دعم العربية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/invideo.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://invideo.io" target="_blank" rel="noopener noreferrer">InVideo AI</a></h3><p class="t-desc">فيديو كامل من برومبت واحد مع تعليق صوتي ومشاهد.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/kling.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://klingai.com" target="_blank" rel="noopener noreferrer">Kling AI</a></h3><p class="t-desc">مولّد فيديو قوي في الحركة الواقعية والتفاصيل.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/luma.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://lumalabs.ai/dream-machine" target="_blank" rel="noopener noreferrer">Luma Dream Machine</a></h3><p class="t-desc">فيديو سينمائي من نص أو صورة بجودة عالية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/opus-clip.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.opus.pro" target="_blank" rel="noopener noreferrer">OpusClip</a></h3><p class="t-desc">تقطيع فيديو طويل إلى مقاطع قصيرة جاهزة للنشر.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/pika.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://pika.art" target="_blank" rel="noopener noreferrer">Pika</a></h3><p class="t-desc">توليد فيديو قصير من نص أو صورة بتأثيرات ممتعة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/runway.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://runwayml.com" target="_blank" rel="noopener noreferrer">Runway</a></h3><p class="t-desc">استوديو فيديو AI: توليد من نص وصورة وتحرير وإزالة خلفية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/sora.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://sora.com" target="_blank" rel="noopener noreferrer">Sora</a></h3><p class="t-desc">مولّد فيديو من OpenAI بمشاهد معقدة من وصف نصي.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/synthesia.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.synthesia.io" target="_blank" rel="noopener noreferrer">Synthesia</a></h3><p class="t-desc">فيديوهات تدريبية بأفاتار وترجمة بلغات كثيرة.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/veed.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.veed.io" target="_blank" rel="noopener noreferrer">VEED</a></h3><p class="t-desc">محرر فيديو أونلاين بترجمة تلقائية وتسجيل شاشة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article></div></div><div class="sub" id="cat-audio"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1" />
+</svg>صوت وموسيقى (11)</h3><p><span class="muted">تحويل النص لصوت وتوليد الموسيقى ومعالجة الصوت.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/adobe-podcast.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://podcast.adobe.com" target="_blank" rel="noopener noreferrer">Adobe Podcast</a></h3><p class="t-desc">تحسين جودة الصوت وإزالة الضوضاء والصدى.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/aiva.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.aiva.ai" target="_blank" rel="noopener noreferrer">AIVA</a></h3><p class="t-desc">تأليف موسيقى تصويرية أصلية حسب المزاج والنمط.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/elevenlabs.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://elevenlabs.io" target="_blank" rel="noopener noreferrer">ElevenLabs</a></h3><p class="t-desc">تحويل نص لصوت واقعي بالعربية مع استنساخ صوت.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/lalal.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.lalal.ai" target="_blank" rel="noopener noreferrer">LALAL.AI</a></h3><p class="t-desc">فصل الغناء عن الموسيقى وعزل الآلات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/murf.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://murf.ai" target="_blank" rel="noopener noreferrer">Murf AI</a></h3><p class="t-desc">تعليق صوتي بأصوات عربية احترافية لمشاريع الفيديو.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/resemble.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.resemble.ai" target="_blank" rel="noopener noreferrer">Resemble AI</a></h3><p class="t-desc">توليد أصوات واقعية واستنساخ صوت عبر الواجهة أو الـAPI.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/soundraw.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://soundraw.io" target="_blank" rel="noopener noreferrer">Soundraw</a></h3><p class="t-desc">توليد موسيقى خلفية قابلة للتخصيص بلا حقوق.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/speechify.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://speechify.com" target="_blank" rel="noopener noreferrer">Speechify</a></h3><p class="t-desc">قراءة نصوص ومستندات بصوت طبيعي بالعربية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/suno.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://suno.com" target="_blank" rel="noopener noreferrer">Suno</a></h3><p class="t-desc">توليد أغاني كاملة بكلمات وغناء من وصف نصي.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/udio.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.udio.com" target="_blank" rel="noopener noreferrer">Udio</a></h3><p class="t-desc">توليد موسيقى وأغاني بجودة عالية من نص.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/voicemod.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.voicemod.net" target="_blank" rel="noopener noreferrer">Voicemod</a></h3><p class="t-desc">تغيير الصوت في الوقت الحقيقي للبث والألعاب.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article></div></div><div class="sub" id="cat-code"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 12l5 5l10 -10" />
+</svg>برمجة (13)</h3><p><span class="muted">مساعدات الكود والوكلاء ومحررات AI.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/aws-q.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://aws.amazon.com/q/developer/" target="_blank" rel="noopener noreferrer">Amazon Q Developer</a></h3><p class="t-desc">مساعد برمجة وسحاب من AWS مع تحسين بنية وتكاليف.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/bolt.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://bolt.new" target="_blank" rel="noopener noreferrer">Bolt.new</a></h3><p class="t-desc">بناء تطبيق ويب كامل في المتصفح من برومبت.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/claude-code.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.claude.com/product/claude-code" target="_blank" rel="noopener noreferrer">Claude Code</a></h3><p class="t-desc">وكيل برمجة في التيرمنال يقرأ المشروع وينفذ مهام.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/codeium.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://codeium.com" target="_blank" rel="noopener noreferrer">Codeium</a></h3><p class="t-desc">إكمال كود مجاني ودردشة داخل المحرر.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/cursor.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://cursor.com" target="_blank" rel="noopener noreferrer">Cursor</a></h3><p class="t-desc">محرر كود مبني على VS Code بوكلاء AI وتعديل مشاريع كاملة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/github-copilot.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://github.com/features/copilot" target="_blank" rel="noopener noreferrer">GitHub Copilot</a></h3><p class="t-desc">مساعد كود داخل المحرر بإكمال وشرح واختبارات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/lovable.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://lovable.dev" target="_blank" rel="noopener noreferrer">Lovable</a></h3><p class="t-desc">بناء تطبيقات full-stack بالمحادثة مع قاعدة بيانات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/qodo.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.qodo.ai" target="_blank" rel="noopener noreferrer">Qodo</a></h3><p class="t-desc">توليد ومراجعة الاختبارات وجودة الكود.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/replit.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://replit.com" target="_blank" rel="noopener noreferrer">Replit</a></h3><p class="t-desc">بيئة تطوير سحابية مع وكيل يبني وينشر التطبيقات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/sourcegraph-cody.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://sourcegraph.com/cody" target="_blank" rel="noopener noreferrer">Sourcegraph Cody</a></h3><p class="t-desc">مساعد يفهم قاعدة كود كبيرة ويجيب بمصادر من الكود.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/tabnine.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.tabnine.com" target="_blank" rel="noopener noreferrer">Tabnine</a></h3><p class="t-desc">إكمال كود يركز على الخصوصية ويمكن تشغيله محلياً.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/v0.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://v0.dev" target="_blank" rel="noopener noreferrer">v0 by Vercel</a></h3><p class="t-desc">توليد واجهات React وTailwind من وصف أو صورة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/windsurf.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://windsurf.com" target="_blank" rel="noopener noreferrer">Windsurf</a></h3><p class="t-desc">محرر AI بوكيل يشتغل على الملفات والسياق تلقائياً.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article></div></div><div class="sub" id="cat-research"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+  <path d="M12 21h-5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v4.5" />
+  <path d="M16.5 17.5m-2.5 0a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0" />
+  <path d="M18.5 19.5l2.5 2.5" />
+</svg>بحث أكاديمي (12)</h3><p><span class="muted">البحث العلمي ومراجعة الأدبيات وإدارة المراجع.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/connected-papers.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.connectedpapers.com" target="_blank" rel="noopener noreferrer">Connected Papers</a></h3><p class="t-desc">خريطة بصرية للأوراق المرتبطة ببعضها.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/consensus.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://consensus.app" target="_blank" rel="noopener noreferrer">Consensus</a></h3><p class="t-desc">محرك بحث يجاوب من أوراق علمية محكمة بمصادر.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/elicit.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://elicit.com" target="_blank" rel="noopener noreferrer">Elicit</a></h3><p class="t-desc">استخراج بيانات من أوراق علمية وعمل مراجعة أدبيات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/litmaps.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.litmaps.com" target="_blank" rel="noopener noreferrer">Litmaps</a></h3><p class="t-desc">خرائط استشهادات لتتبع تطور موضوع.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/paperdigest.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.paperdigest.org" target="_blank" rel="noopener noreferrer">Paper Digest</a></h3><p class="t-desc">تلخيص أوراق وأخبار بحثية يومية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/research-rabbit.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.researchrabbitapp.com" target="_blank" rel="noopener noreferrer">ResearchRabbit</a></h3><p class="t-desc">اكتشاف أوراق وتوصيات بناءً على مكتبتك.</p><div class="t-foot"><span class="tag free">مجاني</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/scholarcy.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.scholarcy.com" target="_blank" rel="noopener noreferrer">Scholarcy</a></h3><p class="t-desc">تلخيص أوراق PDF في بطاقات حقائق.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/scispace.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://scispace.com" target="_blank" rel="noopener noreferrer">SciSpace</a></h3><p class="t-desc">قراءة أوراق وشرحها والتفاعل مع PDF.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/scite.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://scite.ai" target="_blank" rel="noopener noreferrer">Scite</a></h3><p class="t-desc">يوضح كيف استُشهد بالورقة: مؤيد أم معارض.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/semantic-scholar.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.semanticscholar.org" target="_blank" rel="noopener noreferrer">Semantic Scholar</a></h3><p class="t-desc">محرك بحث أكاديمي مجاني بأدوات AI وتلخيصات.</p><div class="t-foot"><span class="tag free">مجاني</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/undermind.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.undermind.ai" target="_blank" rel="noopener noreferrer">Undermind</a></h3><p class="t-desc">بحث علمي عميق بالذكاء الاصطناعي لأسئلة متخصصة.</p><div class="t-foot"><span class="tag paid">مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/zotero.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.zotero.org" target="_blank" rel="noopener noreferrer">Zotero</a></h3><p class="t-desc">إدارة مراجع واقتباسات مع إضافات ذكية.</p><div class="t-foot"><span class="tag free">مجاني</span><span class="tag neutral">API</span></div></div></article></div></div><div class="sub" id="cat-education"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7" />
+  <path d="M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3" />
+  <path d="M9.7 17l4.6 0" />
+</svg>تعليم وشرح (12)</h3><p><span class="muted">الشرح والمدرسين الخصوصيين وأدوات المعلمين.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/curipod.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://curipod.com" target="_blank" rel="noopener noreferrer">Curipod</a></h3><p class="t-desc">دروس تفاعلية وعروض تولدها من موضوع.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/diffit.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://diffit.me" target="_blank" rel="noopener noreferrer">Diffit</a></h3><p class="t-desc">تكييف نصوص لمستويات قراءة مختلفة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/gauth.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.gauthmath.com" target="_blank" rel="noopener noreferrer">Gauth</a></h3><p class="t-desc">حل واجبات بالتصوير في مواد متعددة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/notebooklm.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://notebooklm.google.com" target="_blank" rel="noopener noreferrer">Google NotebookLM</a></h3><p class="t-desc">مساعد يفهم مستنداتك ويعمل ملخصات وبودكاست صوتي.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/khanmigo.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.khanmigo.ai" target="_blank" rel="noopener noreferrer">Khanmigo</a></h3><p class="t-desc">مدرس AI من Khan Academy يشرح خطوة بخطوة بلا إعطاء الحل.</p><div class="t-foot"><span class="tag paid">مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/magicschool.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.magicschool.ai" target="_blank" rel="noopener noreferrer">MagicSchool</a></h3><p class="t-desc">أدوات للمعلمين: خطط دروس وتقييم ورسائل لأولياء الأمور.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/numerade.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.numerade.com" target="_blank" rel="noopener noreferrer">Numerade</a></h3><p class="t-desc">شرح مسائل من كتب دراسية بفيديو خطوة بخطوة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/photomath.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://photomath.com" target="_blank" rel="noopener noreferrer">Photomath</a></h3><p class="t-desc">حل مسائل رياضيات بالكاميرا مع خطوات الحل.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/quizizz.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://quizizz.com" target="_blank" rel="noopener noreferrer">Quizizz AI</a></h3><p class="t-desc">إنشاء اختبارات تفاعلية من مستند أو رابط.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/quizlet.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://quizlet.com" target="_blank" rel="noopener noreferrer">Quizlet</a></h3><p class="t-desc">بطاقات مراجعة واختبارات تولدها من ملاحظاتك.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/socratic.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://socratic.org" target="_blank" rel="noopener noreferrer">Socratic</a></h3><p class="t-desc">تطبيق جوجل يصوّر السؤال ويشرح الحل بخطوات.</p><div class="t-foot"><span class="tag free">مجاني</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/wolfram-alpha.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.wolframalpha.com" target="_blank" rel="noopener noreferrer">Wolfram Alpha</a></h3><p class="t-desc">محرك حسابات ومعرفة رياضية وعلمية دقيق.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article></div></div><div class="sub" id="cat-translation"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M3.6 9h16.8" />
+  <path d="M3.6 15h16.8" />
+  <path d="M11.5 3a17 17 0 0 0 0 18" />
+  <path d="M12.5 3a17 17 0 0 1 0 18" />
+</svg>ترجمة وتفريغ (13)</h3><p><span class="muted">الترجمة وتحويل الصوت إلى نص.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/assemblyai.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.assemblyai.com" target="_blank" rel="noopener noreferrer">AssemblyAI</a></h3><p class="t-desc">تفريغ وتحليل صوت عبر API مع ملخصات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/deepl.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.deepl.com" target="_blank" rel="noopener noreferrer">DeepL</a></h3><p class="t-desc">ترجمة عالية الجودة بين العربية واللغات الأوروبية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/fireflies.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://fireflies.ai" target="_blank" rel="noopener noreferrer">Fireflies.ai</a></h3><p class="t-desc">تسجيل وتفريغ اجتماعات مع ملخص ومهام.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/google-translate.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://translate.google.com" target="_blank" rel="noopener noreferrer">Google Translate</a></h3><p class="t-desc">ترجمة فورية لأكثر من ٢٤٠ لغة مع كاميرا وصوت.</p><div class="t-foot"><span class="tag free">مجاني</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/happyscribe.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.happyscribe.com" target="_blank" rel="noopener noreferrer">Happy Scribe</a></h3><p class="t-desc">تفريغ وترجمة بشرية وآلية بدقة عالية.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">M</span><div class="t-body"><h3 class="t-name"><a href="https://translator.microsoft.com" target="_blank" rel="noopener noreferrer">Microsoft Translator</a></h3><p class="t-desc">ترجمة نصية وصوتية ومحادثات جماعية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/whisper-api.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://platform.openai.com/docs/guides/speech-to-text" target="_blank" rel="noopener noreferrer">OpenAI Whisper API</a></h3><p class="t-desc">تفريغ صوتي سحابي بدقة عالية عبر API.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/otter.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://otter.ai" target="_blank" rel="noopener noreferrer">Otter.ai</a></h3><p class="t-desc">تدوين ملاحظات اجتماعات بالإنجليزية وتلخيصها.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/reverso.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.reverso.net" target="_blank" rel="noopener noreferrer">Reverso</a></h3><p class="t-desc">ترجمة سياقية ومرادفات ونطق.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/sonix.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://sonix.ai" target="_blank" rel="noopener noreferrer">Sonix</a></h3><p class="t-desc">تفريغ وترجمة تلقائية بسرعة عالية.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/tactiq.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://tactiq.io" target="_blank" rel="noopener noreferrer">Tactiq</a></h3><p class="t-desc">تفريغ اجتماعات أونلاين مباشرة في المتصفح.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/trint.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://trint.com" target="_blank" rel="noopener noreferrer">Trint</a></h3><p class="t-desc">تفريغ وتحرير نصي للفيديو مع تعاون.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/whisper.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://github.com/openai/whisper" target="_blank" rel="noopener noreferrer">Whisper (OpenAI)</a></h3><p class="t-desc">نموذج تفريغ صوتي مفتوح المصدر يدعم العربية بقوة.</p><div class="t-foot"><span class="tag free">مجاني</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article></div></div><div class="sub" id="cat-productivity"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" />
+</svg>إنتاجية (14)</h3><p><span class="muted">تنظيم العمل والملاحظات والاجتماعات والأتمتة.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/asana.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://asana.com/product/ai" target="_blank" rel="noopener noreferrer">Asana AI</a></h3><p class="t-desc">مساعد يلخص المشاريع ويقترح الخطوات والمخاطر.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/clickup-ai.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://clickup.com/ai" target="_blank" rel="noopener noreferrer">ClickUp AI</a></h3><p class="t-desc">مساعد إدارة مشاريع داخل ClickUp.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/fathom.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://fathom.video" target="_blank" rel="noopener noreferrer">Fathom</a></h3><p class="t-desc">مسجل اجتماعات مع ملخص ومتابعة تلقائية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/gamma.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://gamma.app" target="_blank" rel="noopener noreferrer">Gamma</a></h3><p class="t-desc">عروض تقديمية ومستندات تولدها من فكرة أو ملف.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/granola.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.granola.ai" target="_blank" rel="noopener noreferrer">Granola</a></h3><p class="t-desc">ملاحظات اجتماعات ذكية تدمج ملاحظاتك مع الصوت.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/make.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.make.com" target="_blank" rel="noopener noreferrer">Make</a></h3><p class="t-desc">أتمتة بصرية متقدمة لسير العمل.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/mem.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://mem.ai" target="_blank" rel="noopener noreferrer">Mem</a></h3><p class="t-desc">ملاحظات تنظم نفسها وتجاوب على أسئلتك.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/monday.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://monday.com/ai" target="_blank" rel="noopener noreferrer">monday AI</a></h3><p class="t-desc">أتمتة وتحليلات داخل منصة monday.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/motion.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.usemotion.com" target="_blank" rel="noopener noreferrer">Motion</a></h3><p class="t-desc">إدارة مهام وتقويم تلقائي بأولوية ذكية.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/notion.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.notion.com" target="_blank" rel="noopener noreferrer">Notion</a></h3><p class="t-desc">مساحة عمل للملاحظات وقواعد البيانات مع AI.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/reclaim.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://reclaim.ai" target="_blank" rel="noopener noreferrer">Reclaim.ai</a></h3><p class="t-desc">جدولة ذكية تحمي وقت التركيز في التقويم.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/sanebox.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.sanebox.com" target="_blank" rel="noopener noreferrer">SaneBox</a></h3><p class="t-desc">فرز بريد ذكي وتذكيرات متابعة.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/superhuman.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://superhuman.com" target="_blank" rel="noopener noreferrer">Superhuman</a></h3><p class="t-desc">بريد إلكتروني سريع مع كتابة AI.</p><div class="t-foot"><span class="tag paid">مدفوع</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/zapier.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://zapier.com" target="_blank" rel="noopener noreferrer">Zapier</a></h3><p class="t-desc">ربط التطبيقات وأتمتة المهام مع أدوات AI.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article></div></div><div class="sub" id="cat-security"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" />
+  <path d="M12 11m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  <path d="M12 12l0 2.5" />
+</svg>أمن سيبراني (13)</h3><p><span class="muted">فحص التهديدات وتحليل الملفات وأمن الكود.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/abuseipdb.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.abuseipdb.com" target="_blank" rel="noopener noreferrer">AbuseIPDB</a></h3><p class="t-desc">قاعدة بيانات عناوين IP مسيئة مع API.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">C</span><div class="t-body"><h3 class="t-name"><a href="https://censys.com" target="_blank" rel="noopener noreferrer">Censys</a></h3><p class="t-desc">فحص سطح الهجوم وشهادات وخدمات الإنترنت.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/talos.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://talosintelligence.com" target="_blank" rel="noopener noreferrer">Cisco Talos</a></h3><p class="t-desc">تحليل تهديدات وسمعة عناوين ونطاقات.</p><div class="t-foot"><span class="tag free">مجاني</span><span class="tag neutral">يدعم العربية</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/greynoise.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.greynoise.io" target="_blank" rel="noopener noreferrer">GreyNoise</a></h3><p class="t-desc">تمييز المسح العشوائي من الهجوم المستهدف.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/hibp.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://haveibeenpwned.com" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a></h3><p class="t-desc">كشف تسريب إيميلك أو رقمك في اختراقات معروفة.</p><div class="t-foot"><span class="tag free">مجاني</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/hybrid-analysis.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.hybrid-analysis.com" target="_blank" rel="noopener noreferrer">Hybrid Analysis</a></h3><p class="t-desc">تحليل ملفات في بيئة معزولة (sandbox).</p><div class="t-foot"><span class="tag free">مجاني</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/ms-security-copilot.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.microsoft.com/en-us/security/business/ai-machine-learning/microsoft-security-copilot" target="_blank" rel="noopener noreferrer">Microsoft Security Copilot</a></h3><p class="t-desc">مساعد أمني للمحللين يجمع التنبيهات ويشرحها بسرعة.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/pentestgpt.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://github.com/GreyDGL/PentestGPT" target="_blank" rel="noopener noreferrer">PentestGPT</a></h3><p class="t-desc">مساعد اختبار اختراق مفتوح المصدر يعمل بمحادثة.</p><div class="t-foot"><span class="tag free">مجاني</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/phishtank.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://phishtank.org" target="_blank" rel="noopener noreferrer">PhishTank</a></h3><p class="t-desc">قاعدة روابط تصيّد موثقة من المجتمع.</p><div class="t-foot"><span class="tag free">مجاني</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">S</span><div class="t-body"><h3 class="t-name"><a href="https://www.shodan.io" target="_blank" rel="noopener noreferrer">Shodan</a></h3><p class="t-desc">محرك بحث للأجهزة والخدمات المكشوفة على الإنترنت.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/snyk.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://snyk.io" target="_blank" rel="noopener noreferrer">Snyk</a></h3><p class="t-desc">فحص أمني للكود والمكتبات والحاويات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/urlscan.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://urlscan.io" target="_blank" rel="noopener noreferrer">urlscan.io</a></h3><p class="t-desc">فحص روابط وتسجيل ما تفعله في المتصفح.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/virustotal.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.virustotal.com" target="_blank" rel="noopener noreferrer">VirusTotal</a></h3><p class="t-desc">فحص ملفات وروابط بعشرات محركات الحماية قبل فتحها.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article></div></div><div class="sub" id="cat-business"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M4 20h14" />
+</svg>أعمال وتسويق (13)</h3><p><span class="muted">CRM وخدمة العملاء والتسويق وSEO.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/adcreative.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.adcreative.ai" target="_blank" rel="noopener noreferrer">AdCreative.ai</a></h3><p class="t-desc">توليد إعلانات وبانرات وتقارير أداء.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/ahrefs.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://ahrefs.com" target="_blank" rel="noopener noreferrer">Ahrefs</a></h3><p class="t-desc">تحليل روابط وكلمات مفتاحية وأدوات AI للكتابة.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/botpress.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://botpress.com" target="_blank" rel="noopener noreferrer">Botpress</a></h3><p class="t-desc">منصة بوتات محادثة متقدمة وقابلة للبرمجة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/brevo.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.brevo.com" target="_blank" rel="noopener noreferrer">Brevo</a></h3><p class="t-desc">إيميل وSMS وواتساب مع أدوات AI في منصة واحدة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/chatbase.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.chatbase.co" target="_blank" rel="noopener noreferrer">Chatbase</a></h3><p class="t-desc">بناء شات بوت من مستنداتك في دقائق.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/hubspot.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.hubspot.com/products/artificial-intelligence" target="_blank" rel="noopener noreferrer">HubSpot AI</a></h3><p class="t-desc">أدوات AI داخل CRM للتسويق والمبيعات وخدمة العملاء.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/intercom.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.intercom.com/fin" target="_blank" rel="noopener noreferrer">Intercom Fin</a></h3><p class="t-desc">بوت دعم عملاء يجيب من معرفة شركتك ويحل التذاكر.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/klaviyo.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.klaviyo.com" target="_blank" rel="noopener noreferrer">Klaviyo</a></h3><p class="t-desc">تسويق أتمتة للمتاجر الإلكترونية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/mailchimp.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://mailchimp.com" target="_blank" rel="noopener noreferrer">Mailchimp</a></h3><p class="t-desc">تسويق بالإيميل مع كتابة AI وأتمتة حملات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/salesforce.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.salesforce.com/artificial-intelligence/" target="_blank" rel="noopener noreferrer">Salesforce Einstein</a></h3><p class="t-desc">ذكاء اصطناعي داخل CRM للتنبؤ والردود والتوصيات.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/semrush.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.semrush.com" target="_blank" rel="noopener noreferrer">Semrush</a></h3><p class="t-desc">أدوات SEO وإعلانات ومحتوى مع مساعد AI.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/surfer.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://surferseo.com" target="_blank" rel="noopener noreferrer">Surfer SEO</a></h3><p class="t-desc">تحسين مقالات SEO بناءً على تحليل نتائج البحث.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/tidio.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.tidio.com" target="_blank" rel="noopener noreferrer">Tidio</a></h3><p class="t-desc">شات بوت دعم وتسويق مع AI لموقعك ومتجرك.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article></div></div><div class="sub" id="cat-arabic"><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+  <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+  <path d="M3 6l0 13" />
+  <path d="M12 6l0 13" />
+  <path d="M21 6l0 13" />
+</svg>أدوات عربية (12)</h3><p><span class="muted">أدوات مبنية للعربية أو تدعمها بعمق.</span></p><div class="grid auto"><article class="tool"><span class="logo"><img src="../assets/logos/arabic-ai.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.arabic.ai" target="_blank" rel="noopener noreferrer">Arabic.ai</a></h3><p class="t-desc">نماذج عربية خاصة للجهات الكبيرة والحكومات.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/camb.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.camb.ai" target="_blank" rel="noopener noreferrer">camb.ai</a></h3><p class="t-desc">دبلجة فورية وترجمة صوتية بلغات ولهجات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/elevenreader.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://elevenreader.io" target="_blank" rel="noopener noreferrer">ElevenReader</a></h3><p class="t-desc">تطبيق يقرأ الكتب والمستندات بصوت عربي طبيعي.</p><div class="t-foot"><span class="tag free">مجاني</span><span class="tag neutral">يدعم العربية</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/fliki.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://fliki.ai" target="_blank" rel="noopener noreferrer">Fliki</a></h3><p class="t-desc">تحويل النص إلى فيديو بأصوات عربية جاهزة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/wittify.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.wittify.ai" target="_blank" rel="noopener noreferrer">Wittify AI</a></h3><p class="t-desc">وكلاء محادثة وصوت بلهجات عربية لخدمة العملاء.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/tarteel.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://tarteel.ai" target="_blank" rel="noopener noreferrer">ترتيل (Tarteel)</a></h3><p class="t-desc">مساعد ذكي لتصحيح تلاوة القرآن ومتابعتها.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/jais.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://jais.ai" target="_blank" rel="noopener noreferrer">جيس (Jais)</a></h3><p class="t-desc">نموذج لغوي عربي من Inception في الإمارات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/fanar.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://fanar.qa" target="_blank" rel="noopener noreferrer">فَنار (Fanar)</a></h3><p class="t-desc">منصة نماذج لغوية عربية طورها معهد قطر للحوسبة.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/qalam.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.qalam.ai" target="_blank" rel="noopener noreferrer">قلم (Qalam)</a></h3><p class="t-desc">مدقق لغوي عربي آلي ومساعد كتابة.</p><div class="t-foot"><span class="tag paid">مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/munsit.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.munsit.com" target="_blank" rel="noopener noreferrer">منصت (Munsit)</a></h3><p class="t-desc">أدق منصة تفريغ صوتي عربي مع دعم اللهجات.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span><span class="tag neutral">API</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/mishkat.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.mishkat.ai" target="_blank" rel="noopener noreferrer">مِشكاة (Mishkat)</a></h3><p class="t-desc">مساعد بحثي عربي يجيب من المصادر العربية.</p><div class="t-foot"><span class="tag freemium">مجاني/مدفوع</span><span class="tag neutral">يدعم العربية</span></div></div></article><article class="tool"><span class="logo"><img src="../assets/logos/yamli.png" alt="" width="26" height="26" loading="lazy"></span><div class="t-body"><h3 class="t-name"><a href="https://www.yamli.com" target="_blank" rel="noopener noreferrer">يملي (Yamli)</a></h3><p class="t-desc">بحث عربي ذكي وكتابة بالحروف اللاتينية.</p><div class="t-foot"><span class="tag free">مجاني</span><span class="tag neutral">يدعم العربية</span></div></div></article></div></div><div class="note"><h4>إزاي نقرأ الوسوم</h4><ul><li><strong>مجاني</strong>: الاستخدام الأساسي بلا دفع. <strong>مجاني/مدفوع</strong>: خطة مجانية محدودة. <strong>مدفوع</strong>: بلا خطة مجانية عملية.</li><li><strong>يدعم العربية</strong>: بيشتغل بالعربية بشكل عملي مش ترجمة آلية فقط.</li><li><strong>API</strong>: تقدر توصله من كود أو أتمتة.</li></ul></div></section></div></main><footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="../assets/img/logo-et.png" alt="" width="44" height="44">
+        <div>
+          <strong>أدلة التكنولوجيون المصريون</strong>
+          <p>أدلة عملية بالعربي في الأمن السيبراني والمصادقة الثنائية والذكاء الاصطناعي وأدواته. مبنية على مصادر مفتوحة، وتتحدّث باستمرار.</p>
+        </div>
+      </div>
+      <div>
+        <h4>الأدلة</h4>
+        <ul>
+          <li><a href="../cyber/">دليل الأمن السيبراني</a></li>
+          <li><a href="../twofa/">دليل المصادقة الثنائية</a></li>
+          <li><a href="../ai/">دليل الذكاء الاصطناعي</a></li>
+          <li><a href="../tools/">جدول الأدوات الموحّد</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>الجهة</h4>
+        <ul>
+          <li><a href="https://egyptiantechnologists.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></li>
+          <li><a href="https://egyptiantechnologists.com/courses" target="_blank" rel="noopener noreferrer">الكورسات</a></li>
+          <li><a href="https://egyptiantechnologists.com/contact" target="_blank" rel="noopener noreferrer">تواصل معنا</a></li>
+          <li><a href="https://newtech202643562.github.io/dar3-osint/" target="_blank" rel="noopener noreferrer">درع — أدوات حماية رقمية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 أدلة التكنولوجيون المصريون — التكنولوجيون المصريون. المحتوى تعليمي ولا يُغني عن استشارة مختص.</span>
+      <span>آخر تحديث: ١٨ ديسمبر ٢٠٢٦</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

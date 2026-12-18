@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دليل الأمن السيبراني بالعربي — أدلة التكنولوجيون المصريون</title>
+<meta name="description" content="دليل أمن سيبراني عربي: المصطلحات، التهديدات الشائعة، حماية الحساب، كلمات المرور، النسخ الاحتياطي، الواي فاي، التصيّد، أمان الموبايل، وحماية الشركات الصغيرة.">
+<meta name="theme-color" content="#0d6e5a">
+<meta name="author" content="Egyptian Technologists | التكنولوجيون المصريون">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://newtech202643562.github.io/et-guides/cyber/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أدلة التكنولوجيون المصريون">
+<meta property="og:title" content="دليل الأمن السيبراني بالعربي — أدلة التكنولوجيون المصريون">
+<meta property="og:description" content="دليل أمن سيبراني عربي: المصطلحات، التهديدات الشائعة، حماية الحساب، كلمات المرور، النسخ الاحتياطي، الواي فاي، التصيّد، أمان الموبايل، وحماية الشركات الصغيرة.">
+<meta property="og:url" content="https://newtech202643562.github.io/et-guides/cyber/">
+<meta property="og:image" content="https://newtech202643562.github.io/et-guides/assets/img/logo-et.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/logo-et.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/logo-et.png">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html">
+      <img src="../assets/img/logo-et.png" alt="شعار التكنولوجيون المصريون" width="36" height="36">
+      <span class="brand-txt"><b>أدلة التكنولوجيون المصريون</b><i>Egyptian Technologists Guides</i></span>
+    </a>
+    <nav class="head-nav" aria-label="أدلة الموقع">
+      <a href="../index.html">الرئيسية</a><a href="../cyber/" aria-current="page">الأمن السيبراني</a><a href="../twofa/">المصادقة الثنائية</a><a href="../ai/">الذكاء الاصطناعي</a><a href="../tools/">كل الأدوات</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.4-6.4l-.7.7M7.3 18.7l-.7.7m12.8 0l-.7-.7M7.3 5.3l-.7-.7M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13.5A8.5 8.5 0 1110.5 3a7 7 0 0010.4 10.5z"/></svg>
+    </button>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <p class="eyebrow"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" />
+  <path d="M12 11m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  <path d="M12 12l0 2.5" />
+</svg>الدليل الأول</p>
+      <h1>دليل الأمن السيبراني</h1>
+      <p class="lede">من المصطلح للخطوة: تهديدات بتوصل فعلًا، وحماية عملية لحسابك وبيتك وشغلك، وقايمة أدوات درع للفحص السريع.</p>
+      <ul class="hero-meta"><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" />
+  <path d="M12 11m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  <path d="M12 12l0 2.5" />
+</svg>١٠ أقسام</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" />
+</svg>خطوات قابلة للتنفيذ</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M12 7v5l3 3" />
+</svg>قراءة ٣٥ دقيقة</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M17 17h2a2 2 0 0 0 2 -2v-4a2 2 0 0 0 -2 -2h-14a2 2 0 0 0 -2 2v4a2 2 0 0 0 2 2h2" />
+  <path d="M17 9v-4a2 2 0 0 0 -2 -2h-6a2 2 0 0 0 -2 2v4" />
+  <path d="M7 13m0 2a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-6a2 2 0 0 1 -2 -2z" />
+</svg>قابل للطباعة</li></ul>
+    </div>
+    <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs><linearGradient id="gc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--brand)" stop-opacity=".22"/><stop offset="1" stop-color="var(--brand)" stop-opacity=".04"/></linearGradient></defs>
+<path d="M130 18l76 30v56c0 44-32 76-76 92-44-16-76-48-76-92V48l76-30z" fill="url(#gc)" stroke="var(--brand)" stroke-width="2.5"/>
+<rect x="104" y="98" width="52" height="42" rx="8" stroke="var(--brand)" stroke-width="2.5"/>
+<path d="M114 98V88a16 16 0 0132 0v10" stroke="var(--brand)" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="130" cy="119" r="5" fill="var(--brand)"/><path d="M130 124v8" stroke="var(--brand)" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="46" cy="60" r="6" stroke="var(--brand)" stroke-width="2" opacity=".7"/>
+<circle cx="214" cy="72" r="6" stroke="var(--brand)" stroke-width="2" opacity=".7"/>
+<circle cx="52" cy="168" r="6" stroke="var(--brand)" stroke-width="2" opacity=".7"/>
+<circle cx="208" cy="160" r="6" stroke="var(--brand)" stroke-width="2" opacity=".7"/>
+<path d="M52 60l32 22M208 72l-30 20M58 164l30-22M202 156l-28-20" stroke="var(--brand)" stroke-width="1.6" stroke-dasharray="4 5" opacity=".55"/>
+</svg></div>
+  </div>
+</section>
+<main id="main" class="wrap layout"><aside class="toc" aria-label="فهرس الصفحة"><h2>في الصفحة</h2><nav><ol><li><a href="#terms">المصطلحات</a></li><li><a href="#threats">التهديدات الشائعة</a></li><li><a href="#accounts">حماية الحساب</a></li><li><a href="#passwords">كلمات المرور</a></li><li><a href="#backup">النسخ الاحتياطي</a></li><li><a href="#wifi">شبكة الواي فاي</a></li><li><a href="#phishing">التصيّد</a></li><li><a href="#mobile">أمان الموبايل</a></li><li><a href="#smb">حماية الشركات الصغيرة</a></li><li><a href="#tools">أدوات سيبرانية (من درع)</a></li></ol></nav></aside><div class="content"><section class="section" id="terms"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+  <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+  <path d="M3 6l0 13" />
+  <path d="M12 6l0 13" />
+  <path d="M21 6l0 13" />
+</svg></span>المصطلحات</h2><p class="lede">أهم ٣٢ مصطلح في الأمن السيبراني بشرح مصري في سطر، وليه كل واحد يهمك في حياتك اليومية.</p><p>قبل أي حاجة، اللغة. أغلب اللي بيخوّف الناس في الأمن السيبراني إن المصطلحات بتبان معقدة، وهي في الحقيقة ٣٠ كلمة بتتكرر في كل مقال وكل تقرير.</p><div class="table-wrap"><table class=""><thead><tr><th>المصطلح</th><th>يعني إيه</th><th>ليه يهمك</th></tr></thead><tbody><tr><td class="name-cell" data-label="المصطلح"><strong>الثغرة (Vulnerability)</strong></td><td data-label="يعني إيه">ضعف في برنامج أو إعداد أو سلوك بشري ممكن يُستغل للدخول أو التعطيل.</td><td data-label="ليه يهمك">أغلب الاختراقات بتبدأ من ثغرة معروفة وليها تحديث متاح وإنت ما نزّلتهوش.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>الاستغلال (Exploit)</strong></td><td data-label="يعني إيه">كود أو خطوات بتستغل الثغرة فعليًا.</td><td data-label="ليه يهمك">وجود ثغرة مش معناه إنك اتخترقت؛ الاستغلال هو اللي بيحوّلها لضرر.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>ثغرة يوم الصفر (0-day)</strong></td><td data-label="يعني إيه">ثغرة ما لسه الشركة المصنّعة ما صلّحتهاش ولا نزلت تحديث.</td><td data-label="ليه يهمك">مفيش تحديث يحمي منها، فالحماية بتكون بتقليل السطح والتشكيك في الغريب.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>CVE</strong></td><td data-label="يعني إيه">رقم مرجعي عالمي لكل ثغرة معروفة، زي CVE-2024-12345.</td><td data-label="ليه يهمك">لو حد قالك «فيه ثغرة»، رقم الـCVE بيخليك تتحقق بنفسك من التفاصيل.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>CVSS</strong></td><td data-label="يعني إيه">درجة من 0 إلى 10 بتقيس خطورة الثغرة.</td><td data-label="ليه يهمك">بترتب بيها إيه اللي تتصلح الأول لما التحديثات كتير.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>برمجيات خبيثة (Malware)</strong></td><td data-label="يعني إيه">أي برنامج هدفه الإضرار: فيروسات، ديدان، حصان طروادة، برامج تجسس.</td><td data-label="ليه يهمك">أشهر طريق ليها: كراك، تنزيل من موقع غريب، مرفق إيميل.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>فدية (Ransomware)</strong></td><td data-label="يعني إيه">برنامج بيشفّر ملفاتك أو يقفل جهازك ويطلب فلوس مقابل المفتاح.</td><td data-label="ليه يهمك">النسخة الاحتياطية غير المتصلة هي الحل الحقيقي، مش الدفع.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>مسجّل ضغطات (Keylogger)</strong></td><td data-label="يعني إيه">برنامج أو جهاز بيسجّل كل حرف بتكتبه.</td><td data-label="ليه يهمك">بيسرق كلمات المرور قبل ما 2FA ينفع.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>شبكة أجهزة مخترقة (Botnet)</strong></td><td data-label="يعني إيه">آلاف الأجهزة المخترقة بتتنفّذ أوامر مهاجم واحد.</td><td data-label="ليه يهمك">جهازك ممكن يبقى جزء منها وإنت مش حاسس، وبيبطّئ النت ويستهلك الكهربا.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>هندسة اجتماعية</strong></td><td data-label="يعني إيه">التلاعب بالإنسان نفسه بدل اختراق الجهاز: استعجال، خوف، سلطة، طمع.</td><td data-label="ليه يهمك">أقوى ثغرة في أي مؤسسة هي الموظف المستعجل.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>تصيّد (Phishing)</strong></td><td data-label="يعني إيه">رسالة أو صفحة مزيفة بتقلّد جهة موثوقة عشان تاخد بياناتك.</td><td data-label="ليه يهمك">أكتر طريقة اختراق شائعة، وبتوصل على الإيميل والواتساب والرسائل.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>تصيّد موجّه (Spear phishing)</strong></td><td data-label="يعني إيه">تصيّد مخصص لشخص بعينه بمعلومات حقيقية عنه.</td><td data-label="ليه يهمك">بيبان مقنع جدًا لأنه بيذكر اسمك وشغلك وزمايلك.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>تصيّد صوتي (Vishing)</strong></td><td data-label="يعني إيه">مكالمة من «الدعم» أو «البنك» بتطلب منك كود أو تحويل.</td><td data-label="ليه يهمك">البنك ما بيطلبش كود ولا كلمة مرور في مكالمة أبدًا.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>تصيّد رسائل (Smishing)</strong></td><td data-label="يعني إيه">نفس الفكرة على SMS أو واتساب بلينك قصير.</td><td data-label="ليه يهمك">اللينك المختصر بيخفي الدومين الحقيقي.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>رجل في المنتصف (MITM)</strong></td><td data-label="يعني إيه">طرف بيقعد بينك وبين الموقع ويقرأ أو يعدّل الترافيك.</td><td data-label="ليه يهمك">شبكات الواي فاي العامة بلا تشفير هي بيته المفضل.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>حجب خدمة (DDoS)</strong></td><td data-label="يعني إيه">إغراق موقع بترافيك وهمي لحد ما يقع.</td><td data-label="ليه يهمك">بيضرب التوفر مش البيانات، لكنه بيغطي على هجوم تاني أحيانًا.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>حقن SQL / XSS</strong></td><td data-label="يعني إيه">أشهر ثغرتين في تطبيقات الويب: حقن أوامر في قاعدة البيانات، أو سكربت في صفحة.</td><td data-label="ليه يهمك">لو بتشتغل مطوّر: المدخلات كلها لازم تتفلتر وتتعامل كبيانات مش كود.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>جدار ناري (Firewall)</strong></td><td data-label="يعني إيه">فلتر بيحدد الترافيك المسموح يدخل ويخرج.</td><td data-label="ليه يهمك">مفيد لكنه مش بديل عن التحديث ولا عن الوعي.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>VPN</strong></td><td data-label="يعني إيه">نفق مشفّر بين جهازك ومزوّد الخدمة.</td><td data-label="ليه يهمك">بيحمي الترافيك على شبكة عامة، لكنه مش بيخفيك ولا بيحميك من موقع مزيف.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>مصادقة متعددة (MFA / 2FA)</strong></td><td data-label="يعني إيه">طبقة تانية بعد كلمة المرور: كود، تطبيق، مفتاح، أو passkey.</td><td data-label="ليه يهمك">أكبر مكسب أمني بأقل مجهود: بيوقف أغلب سرقات الحساب.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>بصمة تشفير (Hash)</strong></td><td data-label="يعني إيه">بصمة ثابتة الطول لأي ملف أو نص؛ أي تغيير بيغيّر البصمة.</td><td data-label="ليه يهمك">بتثبت إن الملف ما اتغيّرش، زي SHA-256 في ملف القضية.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>تشفير (Encryption)</strong></td><td data-label="يعني إيه">تحويل البيانات لشكل ما يتقراش إلا بمفتاح.</td><td data-label="ليه يهمك">بيحميك لو الجهاز أو الفلاشة اتسرقت.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>نسخ احتياطي 3-2-1</strong></td><td data-label="يعني إيه">٣ نسخ، على وسيطين مختلفين، واحدة منهم بره المكان.</td><td data-label="ليه يهمك">القاعدة اللي بتنجّي الشركات من الفدية.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>استجابة للحوادث (IR)</strong></td><td data-label="يعني إيه">خطة مرتبة: تحتوي، تحقّق، تشيل، تستعيد، تتعلم.</td><td data-label="ليه يهمك">الفرق بين حادثة ساعتين وحادثة أسبوع هو الخطة المكتوبة.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>مركز عمليات أمنية (SOC)</strong></td><td data-label="يعني إيه">فريق ومراقبة على مدار الساعة للتنبيهات.</td><td data-label="ليه يهمك">بيقلل زمن الاكتشاف، وده أهم رقم في أي حادثة.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>اختبار اختراق (Pentest)</strong></td><td data-label="يعني إيه">محاولة اختراق متفق عليها وبموافقة مكتوبة عشان تلاقي الثغرات قبل غيرك.</td><td data-label="ليه يهمك">بلا تصريح مكتوب، الفحص بيبقى مخالفة قانونية مش خدمة.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>فريق أحمر / أزرق</strong></td><td data-label="يعني إيه">الأحمر بيهاجم، الأزرق بيدافع ويتحقق من الكشف والاستجابة.</td><td data-label="ليه يهمك">التمرين الحقيقي بيوريك هل أدواتك بتكشف فعلًا ولا على الورق بس.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>الثقة الصفرية (Zero Trust)</strong></td><td data-label="يعني إيه">مفيش ثقة تلقائية لمجرد إنك جوه الشبكة؛ كل طلب بيتحقق.</td><td data-label="ليه يهمك">بيحد من حركة المهاجم جوه الشبكة بعد أول اختراق.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>أقل صلاحية (Least Privilege)</strong></td><td data-label="يعني إيه">كل حساب بياخد أقل صلاحيات يحتاجها لشغله.</td><td data-label="ليه يهمك">لو الحساب اتسرق، الضرر يبقى محدود.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>هجوم سلسلة التوريد</strong></td><td data-label="يعني إيه">اختراق مورّد أو مكتبة أو تحديث برنامج بتستخدمه.</td><td data-label="ليه يهمك">إنك تثق في مورّد مش معناه إنك تسيبه بلا مراجعة.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>تبديل الشريحة (SIM swap)</strong></td><td data-label="يعني إيه">المحتال بينقل رقمك لشريحة عنده عند مشغّل الشبكة.</td><td data-label="ليه يهمك">بيوقّع كل حماية معتمدة على رسائل SMS.</td></tr><tr><td class="name-cell" data-label="المصطلح"><strong>مؤشر اختراق (IOC)</strong></td><td data-label="يعني إيه">أثر بيدل على نشاط ضار: IP، دومين، بصمة ملف.</td><td data-label="ليه يهمك">بيتحوّل لتحذير استباقي لو جمعته وراقبته.</td></tr></tbody></table></div><div class="note"><h4>اقرأها مرة واحدة وارجعلها وقت الحاجة</h4><p>مش مطلوب تحفظها. المهم إنك تعرف تفرّق بين «ثغرة» و«استغلال»، وبين «تصيّد» و«فدية»، عشان تقدر تقيّم أي تحذير بيوصلك.</p></div></section><section class="section" id="threats"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M15.04 19.745c-.942 .551 -1.964 .976 -3.04 1.255a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 .195 6.015" />
+  <path d="M19 16v3" />
+  <path d="M19 22v.01" />
+</svg></span>التهديدات الشائعة</h2><p class="lede">أحد عشر تهديدًا بتحصل كل يوم: من الفدية والتصيّد لحد تبديل الشريحة واحتيال الفواتير.</p><p>التهديدات اللي بتوصل فعلًا للناس والشركات الصغيرة في مصر، مش قائمة أكاديمية. لكل تهديد: إزاي بيحصل، العلامات، والوقاية بالترتيب.</p><details class="acc" open><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M4 7v-1a2 2 0 0 1 2 -2h2" />
+  <path d="M4 17v1a2 2 0 0 0 2 2h2" />
+  <path d="M16 4h2a2 2 0 0 1 2 2v1" />
+  <path d="M16 20h2a2 2 0 0 0 2 -2v-1" />
+  <path d="M5 12l14 0" />
+</svg><span>فدية بتقفل ملفاتك</span></summary><div class="acc-body"><p><strong>إزاي بيحصل:</strong> بتوصل غالبًا مع كراك أو مرفق أو RDP مفتوح للإنترنت. الملفات بتتشفر وبيظهر ملف تعليمات بطلب دفع بعملة رقمية.</p><h4>العلامات</h4><ul><li>ملفات بقت امتداد غريب أو مش بتفتح</li><li>ملف تعليمات README بطلب دفع</li><li>بطء مفاجئ وقرص شغال 100٪</li></ul><h4>الوقاية</h4><ul><li>نسخة احتياطية غير متصلة ومُختبرة</li><li>ما تفتحش مرفقات غريبة، والكراك ممنوع</li><li>أقفل RDP وافتحه على VPN بس</li><li>حدّث النظام والبرامج أول بأول</li></ul></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16 9v6a5 5 0 0 1 -10 0v-4l3 3" />
+  <path d="M16 7m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M16 5v-2" />
+</svg><span>تصيّد على الإيميل والواتساب</span></summary><div class="acc-body"><p><strong>إزاي بيحصل:</strong> رسالة بتقلّد بنك أو شركة شحن أو زميل، وفيها لينك لصفحة دخول مزيفة أو مرفق ضار.</p><h4>العلامات</h4><ul><li>مرسل قريب من الاسم بس مش هو</li><li>استعجال وتهديد بإغلاق الحساب</li><li>لينك مختلف عن الموقع الرسمي بحرف واحد</li></ul><h4>الوقاية</h4><ul><li>افتح الموقع بنفسك من المفضلة مش من اللينك</li><li>فعّل 2FA</li><li>علّم الموظفين إنهم يبلّغوا مش يخبّوا</li></ul></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16.555 3.843l3.602 3.602a2.877 2.877 0 0 1 0 4.069l-2.643 2.643a2.877 2.877 0 0 1 -4.069 0l-.301 -.301l-6.558 6.558a2 2 0 0 1 -1.239 .578l-.175 .008h-1.172a1 1 0 0 1 -.993 -.883l-.007 -.117v-1.172a2 2 0 0 1 .467 -1.284l.119 -.13l.414 -.414h2v-2h2v-2l2.144 -2.144l-.301 -.301a2.877 2.877 0 0 1 0 -4.069l2.643 -2.643a2.877 2.877 0 0 1 4.069 0z" />
+  <path d="M15 9h.01" />
+</svg><span>سرقة بيانات الدخول</span></summary><div class="acc-body"><p><strong>إزاي بيحصل:</strong> كلمة مرور متكررة في كذا موقع، أو مسربة في تسريب قديم، أو متخزنة في متصفح جهاز مشترك.</p><h4>العلامات</h4><ul><li>إشعار دخول من جهاز أو بلد مش بلدك</li><li>تغيير كلمة مرور من غيرك</li><li>إيميلات مش موجودة في المرسل</li></ul><h4>الوقاية</h4><ul><li>مدير كلمات مرور + كلمة مرور فريدة لكل موقع</li><li>2FA بمفتاح أو تطبيق</li><li>راجع الأجهزة النشطة كل شهر</li></ul></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" />
+  <path d="M3 7l9 6l9 -6" />
+</svg><span>احتيال الفواتير (BEC)</span></summary><div class="acc-body"><p><strong>إزاي بيحصل:</strong> إيميل من «المدير» أو «المورّد» بيطلب تحويل عاجل أو تغيير بيانات حساب بنكي.</p><h4>العلامات</h4><ul><li>طلب تحويل مستعجل وسري</li><li>ردّ على رسالة قديمة بنفس الموضوع</li><li>تغيير IBAN بمرفق PDF</li></ul><h4>الوقاية</h4><ul><li>اتصل بالرقم المعروف عندك مش اللي في الرسالة</li><li>أي تغيير بيانات بنكية يتأكد من شخصين</li><li>فعّل قواعد على الإيميل لمنع الانتحال</li></ul></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" />
+  <path d="M7 11l5 5l5 -5" />
+  <path d="M12 4l0 12" />
+</svg><span>برامج ضارة من تنزيلات وكراك</span></summary><div class="acc-body"><p><strong>إزاي بيحصل:</strong> ملف «مفعّل» أو برنامج من موقع تحميلات بيحط برامج إعلانية أو باب خلفي.</p><h4>العلامات</h4><ul><li>إعلانات وبوب أب كتير</li><li>متصفح بيتحكم في نفسه</li><li>برامج مش عارفها في قائمة التطبيقات</li></ul><h4>الوقاية</h4><ul><li>نزّل من الموقع الرسمي أو المتجر</li><li>شغّل فحص على أي ملف غريب</li><li>حساب مستخدم عادي بدل حساب مدير</li></ul></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M3.6 9h16.8" />
+  <path d="M3.6 15h16.8" />
+  <path d="M11.5 3a17 17 0 0 0 0 18" />
+  <path d="M12.5 3a17 17 0 0 1 0 18" />
+</svg><span>مواقع مزيفة وإعلانات مدفوعة</span></summary><div class="acc-body"><p><strong>إزاي بيحصل:</strong> إعلان ممول بيوديك لموقع شبيه بالأصلي، وبعد الدفع مفيش منتج.</p><h4>العلامات</h4><ul><li>دومين غريب في الشريط</li><li>الدفع بتحويل أو عملة رقمية بس</li><li>مفيش بيانات تواصل حقيقية</li></ul><h4>الوقاية</h4><ul><li>ادخل من الموقع الرسمي مباشرة</li><li>افحص عمر الدومين قبل الشراء</li><li>ادفع بوسيلة فيها حماية للمشتري</li></ul></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 18l.01 0" />
+  <path d="M9.172 15.172a4 4 0 0 1 5.656 0" />
+  <path d="M6.343 12.343a8 8 0 0 1 11.314 0" />
+  <path d="M3.515 9.515c4.686 -4.687 12.284 -4.687 17 0" />
+</svg><span>شبكات واي فاي عامة</span></summary><div class="acc-body"><p><strong>إزاي بيحصل:</strong> شبكة مفتوحة في كافيه أو مطار، وممكن حد يقرأ الترافيك أو يعمل صفحة دخول مزيفة.</p><h4>العلامات</h4><ul><li>شبكة بنفس اسم المكان وأقوى إشارة</li><li>طلب تسجيل دخول بحسابك</li><li>شهادة موقع غير صحيحة</li></ul><h4>الوقاية</h4><ul><li>استخدم بيانات الموبايل للحساس</li><li>لو مضطر: VPN وHTTPS بس</li><li>اقفل المشاركة والطابعة والشبكة الخاصة</li></ul></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14z" />
+  <path d="M11 4h2" />
+  <path d="M12 17v.01" />
+</svg><span>تبديل الشريحة (SIM swap)</span></summary><div class="acc-body"><p><strong>إزاي بيحصل:</strong> المحتال بمعلومات عنك بيقنع المشغّل ينقل رقمك لشريحة جديدة، فيستقبل أكوادك.</p><h4>العلامات</h4><ul><li>الشبكة قطعت من غير سبب</li><li>رسالة من المشغّل عن طلب نقل رقم</li><li>فقدان وصول لحساباتك فجأة</li></ul><h4>الوقاية</h4><ul><li>ما تعتمدش على SMS كطريقة وحيدة</li><li>فعّل PIN/قفل شريحة عند المشغّل</li><li>اتصل بالمشغّل فورًا لو الشبكة قطعت</li></ul></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 7m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2" />
+  <path d="M12 12l0 .01" />
+  <path d="M3 13a20 20 0 0 0 18 0" />
+</svg><span>احتيال وظائف واستثمار</span></summary><div class="acc-body"><p><strong>إزاي بيحصل:</strong> وظيفة بمقابل كبير بتطلب منك تدفع «رسوم تجهيز» أو تستقبل تحويلات وتعيد إرسالها (غسيل أموال).</p><h4>العلامات</h4><ul><li>دفع مقدم قبل أي شغل</li><li>تواصل على واتساب بس</li><li>طلب بيانات بنكية أو صور مستندات</li></ul><h4>الوقاية</h4><ul><li>مفيش وظيفة حقيقية بتطلب منك فلوس</li><li>اتأكد من الشركة من موقعها الرسمي</li><li>ما تبعتش صور بطاقة أو شهادات لجهة مش متأكد منها</li></ul></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" />
+</svg><span>تسريب بيانات طرف تالت</span></summary><div class="acc-body"><p><strong>إزاي بيحصل:</strong> خدمة بتستخدمها اتسربت بياناتها، فكلمة مرورك وبريدك بقوا في السوق السوداء.</p><h4>العلامات</h4><ul><li>إشعار تسريب من الخدمة</li><li>إيميلات تصيّد بتعرف تفاصيل عنك</li><li>محاولات دخول فاشلة كتير</li></ul><h4>الوقاية</h4><ul><li>غيّر كلمة المرور فورًا لو متكررة</li><li>فعّل 2FA</li><li>تابع بريدك على haveibeenpwned.com</li></ul></div></details><details class="acc"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M4 7h3a1 1 0 0 0 1 -1v-1a2 2 0 0 1 4 0v1a1 1 0 0 0 1 1h3a1 1 0 0 1 1 1v3a1 1 0 0 0 1 1h1a2 2 0 0 1 0 4h-1a1 1 0 0 0 -1 1v3a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-1a2 2 0 0 0 -4 0v1a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h1a2 2 0 0 0 0 -4h-1a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1" />
+</svg><span>هجوم سلسلة التوريد</span></summary><div class="acc-body"><p><strong>إزاي بيحصل:</strong> مكتبة برمجية أو تحديث مورّد بيتخترق وينزل كود ضار لكل عملائه.</p><h4>العلامات</h4><ul><li>تحديث بيطلب صلاحيات زيادة</li><li>حزمة جديدة باسم قريب من حزمة مشهورة</li><li>نشاط شبكي غريب بعد تحديث</li></ul><h4>الوقاية</h4><ul><li>اقفل إصدارات المكتبات (lockfile)</li><li>راجع أي حزمة جديدة قبل الاعتماد عليها</li><li>راقب نشاط الخروج من الشبكة</li></ul></div></details><div class="warn"><h4>القاعدة اللي بتنجّي</h4><p>أي رسالة بتستعجلك، أو بتطلب سر، أو بتخوّفك من خسارة حساب: اعتبرها مشبوهة لحد ما تتحقق من قناة تانية بنفسك. الاستعجال هو السلاح الأول.</p></div></section><section class="section" id="accounts"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h2" />
+  <path d="M22 16c0 4 -2.5 6 -3.5 6s-3.5 -2 -3.5 -6c1 0 2.5 -.5 3.5 -1.5c1 1 2.5 1.5 3.5 1.5z" />
+  <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+</svg></span>حماية الحساب</h2><p class="lede">من كلمة المرور لخطة الاسترداد: ترتيب عملي يحمي حساباتك من أول خطوة لآخر خطوة.</p><p>حسابك هو الباب. لو الإيميل الأساسي اتسرق، أي حماية تانية بتبقى شكلية، لأن المحتال بيقدر يعمل «نسيت كلمة المرور» على كل حاجة.</p><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" />
+</svg>٨ خطوات بالترتيب</h3><ol><li>ابدأ بالإيميل الأساسي: هو مفتاح استرداد كل حاجة تانية، فلو اتسرق يبقى كل حساباتك في الخطر.</li><li>كلمة مرور فريدة وطويلة (16 حرف أو أكتر) لكل حساب مهم، ومحفوظة في مدير كلمات مرور.</li><li>فعّل المصادقة الثنائية على الإيميل والبنك والسوشيال وGitHub، والأفضل تطبيق رموز أو مفتاح أمان مش رسائل SMS.</li><li>احفظ رموز الاحتياط في مكان بره التليفون (مطبوع أو في مدير الكلمات).</li><li>حدّث إيميل الاسترداد ورقم الاسترداد، وتأكد إنك تقدر تدخل عليهم من جهاز تاني.</li><li>راجع «الأجهزة النشطة» و«الجلسات» في كل حساب مهم، واطلع أي جهاز مش عارفه.</li><li>شغّل إشعارات تسجيل الدخول على الإيميل وحساباتك المهمة، عشان تعرف أول ما يحصل دخول غريب.</li><li>افصل الحساب الشخصي عن حساب الشغل: إيميل مختلف، ومتصفح أو بروفايل مختلف.</li></ol><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" />
+  <path d="M12 11m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  <path d="M12 12l0 2.5" />
+</svg>طبقات الحماية</h3><div class="table-wrap"><table class=""><thead><tr><th>الطبقة</th><th>بتعمل إيه</th><th>قيمتها</th></tr></thead><tbody><tr><td class="name-cell" data-label="الطبقة">كلمة مرور قوية</td><td data-label="بتعمل إيه">أول طبقة، ولوحدها مش كفاية</td><td data-label="قيمتها">ضرورية بس مش كافية</td></tr><tr><td class="name-cell" data-label="الطبقة">مدير كلمات مرور</td><td data-label="بتعمل إيه">بيولّد ويحفظ كلمات مرور فريدة</td><td data-label="قيمتها">أعلى مكسب بأقل مجهود</td></tr><tr><td class="name-cell" data-label="الطبقة">2FA بتطبيق رموز</td><td data-label="بتعمل إيه">كود متغير كل 30 ثانية</td><td data-label="قيمتها">بيوقف أغلب سرقات الحساب</td></tr><tr><td class="name-cell" data-label="الطبقة">مفتاح أمان أو passkey</td><td data-label="بتعمل إيه">مقاوم للتصيّد بالتصميم</td><td data-label="قيمتها">الأقوى للحسابات المهمة</td></tr><tr><td class="name-cell" data-label="الطبقة">إشعارات الدخول</td><td data-label="بتعمل إيه">تنبيه فوري بأي دخول جديد</td><td data-label="قيمتها">أسرع طريقة للاكتشاف</td></tr><tr><td class="name-cell" data-label="الطبقة">مراجعة الأجهزة</td><td data-label="بتعمل إيه">تشيل الجلسات القديمة</td><td data-label="قيمتها">بتقفل الباب اللي المحتال دخل منه</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16.555 3.843l3.602 3.602a2.877 2.877 0 0 1 0 4.069l-2.643 2.643a2.877 2.877 0 0 1 -4.069 0l-.301 -.301l-6.558 6.558a2 2 0 0 1 -1.239 .578l-.175 .008h-1.172a1 1 0 0 1 -.993 -.883l-.007 -.117v-1.172a2 2 0 0 1 .467 -1.284l.119 -.13l.414 -.414h2v-2h2v-2l2.144 -2.144l-.301 -.301a2.877 2.877 0 0 1 0 -4.069l2.643 -2.643a2.877 2.877 0 0 1 4.069 0z" />
+  <path d="M15 9h.01" />
+</svg>خطة الاسترداد قبل ما تحتاجها</h3><ul><li>احفظ رموز الاحتياط في مكانين: واحد رقمي في مدير الكلمات، وواحد ورقي في مكان آمن.</li><li>سجّل نفس مفتاح الـ2FA على تطبيق تاني (تابلت أو جهاز قديم) لو الخدمة بتسمح.</li><li>مفتاح أمان احتياطي تاني محفوظ بعيد عن الجهاز الأساسي.</li><li>إيميل استرداد تقدر تدخله من غير تليفونك.</li><li>صفحة الاسترداد الرسمية للخدمة قبل ما تحتاجها: اقرأ خطواتها مرة وإنت مرتاح.</li></ul><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 9v4" />
+  <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z" />
+  <path d="M12 16h.01" />
+</svg>علامات إن حسابك اتخترق</h3><ul><li>رسائل اتبعتت من حسابك وإنت ما بعتتهاش.</li><li>كلمة المرور اتغيرت أو «تم تسجيل الخروج من كل الأجهزة» من غيرك.</li><li>إيميلات بتختفي أو بتتحوّل تلقائيًا لمجلد أو عنوان تاني (قاعدة تصفية خبيثة).</li><li>إشعارات دخول من بلد أو جهاز غريب.</li><li>طلبات صديق مكررة أو رسائل غريبة لأصحابك من حسابك.</li></ul><div class="note"><h4>لو شاك إن حسابك اتخترق</h4><p>غيّر كلمة المرور من جهاز تاني، اطلع كل الجلسات، راجع قواعد التصفية والتحويل في البريد، وفعّل 2FA بطريقة جديدة. ولو الحساب بنكي، اتصل بالبنك فورًا.</p></div></section><section class="section" id="passwords"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16.555 3.843l3.602 3.602a2.877 2.877 0 0 1 0 4.069l-2.643 2.643a2.877 2.877 0 0 1 -4.069 0l-.301 -.301l-6.558 6.558a2 2 0 0 1 -1.239 .578l-.175 .008h-1.172a1 1 0 0 1 -.993 -.883l-.007 -.117v-1.172a2 2 0 0 1 .467 -1.284l.119 -.13l.414 -.414h2v-2h2v-2l2.144 -2.144l-.301 -.301a2.877 2.877 0 0 1 0 -4.069l2.643 -2.643a2.877 2.877 0 0 1 4.069 0z" />
+  <path d="M15 9h.01" />
+</svg></span>كلمات المرور</h2><p class="lede">القواعد الحديثة، وعبارات المرور، ومديري الكلمات، والـpasskeys: إزاي تعمل كلمة مرور عمرها ما تتسرق.</p><p>معظم اللي اتعلمناه عن كلمات المرور قديم. التوجيهات الحديثة بتقول حاجة تانية خالص: الطول، والتفرد، ومدير كلمات — مش التعقيد ولا التغيير كل ٣ شهور.</p><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16.555 3.843l3.602 3.602a2.877 2.877 0 0 1 0 4.069l-2.643 2.643a2.877 2.877 0 0 1 -4.069 0l-.301 -.301l-6.558 6.558a2 2 0 0 1 -1.239 .578l-.175 .008h-1.172a1 1 0 0 1 -.993 -.883l-.007 -.117v-1.172a2 2 0 0 1 .467 -1.284l.119 -.13l.414 -.414h2v-2h2v-2l2.144 -2.144l-.301 -.301a2.877 2.877 0 0 1 0 -4.069l2.643 -2.643a2.877 2.877 0 0 1 4.069 0z" />
+  <path d="M15 9h.01" />
+</svg>القواعد الحديثة</h3><ul><li>الطول أهم من التعقيد: عبارة مرور من ٤ كلمات عشوائية أقوى وأسهل في التذكر من ٨ حروف معقدة.</li><li>كلمة مرور واحدة لكل حساب، من غير استثناء. إعادة الاستخدام هي اللي بتحوّل تسريب واحد لكارثة.</li><li>مفيش تغيير دوري إجباري كل ٣ شهور: التوجيهات الحديثة (NIST SP 800-63B) بتقول غيّرها لو حصل تسريب أو شك، مش على التقويم.</li><li>مفيش تعقيد إجباري (حرف كبير ورمز وأرقام) كشرط: بيخلق أنماط سهلة التخمين زي Ahmed@2026.</li><li>الحفظ في مدير كلمات مرور، مش في ملف Excel ولا في نوتة المتصفح على جهاز مشترك.</li><li>التحقق من التسريب: افحص بريدك على haveibeenpwned.com، وافحص كلمة المرور نفسها قبل ما تستخدمها في مكان جديد.</li><li>مشاركة كلمة المرور = فقدان السيطرة. لو لازم تشارك، شارك من مدير كلمات فيه صلاحية مؤقتة أو رابط ينتهي.</li><li>كل حساب مهم ليه كلمة مرور مستقلة، وأهم حساب (الإيميل) ليه أقوى واحدة.</li></ul><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6z" />
+  <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" />
+  <path d="M8 11v-4a4 4 0 1 1 8 0v4" />
+</svg>عبارة المرور: أقوى وأسهل</h3><p>عبارة مرور = ٤ كلمات عشوائية أو أكتر. مثال: <code>قهوة-نافذة-صاروخ-بحر-77</code>. سهلة إنك تفتكرها، وصعبة جدًا على التخمين لأن عدد الاحتمالات بيتضاعف مع كل كلمة.</p><div class="table-wrap"><table class=""><thead><tr><th>نوع المعرفة</th><th>مثال</th></tr></thead><tbody><tr><td class="name-cell" data-label="نوع المعرفة">حاجة بتعرفها</td><td data-label="مثال">كلمة مرور طويلة أو عبارة مرور</td></tr><tr><td class="name-cell" data-label="نوع المعرفة">حاجة معاك</td><td data-label="مثال">تطبيق رموز على تليفونك، أو مفتاح أمان USB</td></tr><tr><td class="name-cell" data-label="نوع المعرفة">حاجة إنت هي</td><td data-label="مثال">بصمة أو وش، للفتح السريع على جهازك بس</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" />
+</svg>مديري كلمات المرور</h3><div class="table-wrap"><table class=""><thead><tr><th>الأداة</th><th>الميزة</th><th>مناسب لمين</th></tr></thead><tbody><tr><td class="name-cell" data-label="الأداة"><a href="https://bitwarden.com" target="_blank" rel="noopener noreferrer">Bitwarden</a></td><td data-label="الميزة">مفتوح المصدر، مجاني بكل الأساسيات، سحابي أو مستضاف عندك.</td><td data-label="مناسب لمين">الأفضل كبداية</td></tr><tr><td class="name-cell" data-label="الأداة"><a href="https://1password.com" target="_blank" rel="noopener noreferrer">1Password</a></td><td data-label="الميزة">تجربة أنضف، مشاركة عائلية وفرق، ومفتاح سري إضافي.</td><td data-label="مناسب لمين">للفرق والعائلة</td></tr><tr><td class="name-cell" data-label="الأداة"><a href="https://keepassxc.org" target="_blank" rel="noopener noreferrer">KeePassXC</a></td><td data-label="الميزة">محلي بالكامل بلا سحابة، الملف بتاعك إنت.</td><td data-label="مناسب لمين">لمين عايز تحكم كامل</td></tr><tr><td class="name-cell" data-label="الأداة"><a href="https://support.apple.com/en-us/102651" target="_blank" rel="noopener noreferrer">iCloud Keychain / Google Password Manager</a></td><td data-label="الميزة">مدمج في النظام ومزامن تلقائيًا.</td><td data-label="مناسب لمين">أسهل حل لو مش عايز تطبيق زيادة</td></tr><tr><td class="name-cell" data-label="الأداة"><a href="https://proton.me/pass" target="_blank" rel="noopener noreferrer">Proton Pass</a></td><td data-label="الميزة">مدمج مع بريد Proton، فيه أسماء بريد مستعارة.</td><td data-label="مناسب لمين">لمستخدمي Proton</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M18.9 7a8 8 0 0 1 1.1 5v1a6 6 0 0 0 .8 3" />
+  <path d="M8 11a4 4 0 0 1 8 0v1a10 10 0 0 0 2 6" />
+  <path d="M12 11v2a14 14 0 0 0 2.5 8" />
+  <path d="M8 15a18 18 0 0 0 1.8 6" />
+  <path d="M4.9 19a22 22 0 0 1 -.9 -7v-1a8 8 0 0 1 12 -6.95" />
+</svg>Passkeys: الخطوة اللي بعد كلمات المرور</h3><p>الـpasskey مفتاح تشفير على جهازك بدل كلمة المرور، بيتحقق بالبصمة أو الوش. مقاوم للتصيّد بالتصميم لأنه مربوط بالدومين الأصلي، ومفيش كلمة مرور تتسرق. Google وMicrosoft وApple وWhatsApp وGitHub بيدعموه دلوقتي.</p><div class="warn"><h4>حاجتين ما تعملهمش</h4><ul><li>ما تحفظش كلمات المرور في ملف Excel أو نوتة على جهاز مشترك.</li><li>ما تبعتش كلمة مرور على واتساب أو إيميل، ولا حتى لنفسك. لو محتاج تنقلها، استخدم مدير كلمات أو رابط مشاركة مؤقت.</li></ul></div></section><section class="section" id="backup"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M7 18a4.6 4.4 0 0 1 0 -9a5 4.5 0 0 1 11 2h1a3.5 3.5 0 0 1 0 7h-1" />
+  <path d="M9 15l3 -3l3 3" />
+  <path d="M12 12l0 9" />
+</svg></span>النسخ الاحتياطي</h2><p class="lede">قاعدة 3-2-1-1-0، وخطة نسخ لكل نوع ملف، واختبار الاستعادة اللي بيفرق وقت الحادثة.</p><p>النسخة الاحتياطية هي التأمين الحقيقي. الفدية بتوقف شغل شركة أسبوعين مش لأن الملفات اتشفرت، لكن لأن مفيش نسخة سليمة ترجع لها.</p><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M7 18a4.6 4.4 0 0 1 0 -9a5 4.5 0 0 1 11 2h1a3.5 3.5 0 0 1 0 7h-1" />
+  <path d="M9 15l3 -3l3 3" />
+  <path d="M12 12l0 9" />
+</svg>قاعدة 3-2-1-1-0</h3><div class="table-wrap"><table class=""><thead><tr><th>الجزء</th><th>معناه</th></tr></thead><tbody><tr><td class="name-cell" data-label="الجزء">٣ نسخ</td><td data-label="معناه">الأصل + نسختين، عشان نسخة واحدة تبوظ مش تبقى كارثة.</td></tr><tr><td class="name-cell" data-label="الجزء">وسيطين مختلفين</td><td data-label="معناه">قرص خارجي + سحابة، أو قرص + NAS. مش نفس القرص ونفس المكان.</td></tr><tr><td class="name-cell" data-label="الجزء">نسخة بره المكان</td><td data-label="معناه">سحابة أو قرص في مكان تاني، عشان حريق أو سرقة ما ياخدوش كل حاجة.</td></tr><tr><td class="name-cell" data-label="الجزء">نسخة غير متصلة أو غير قابلة للتعديل</td><td data-label="معناه">النسخة اللي الفدية تقدر تشفّرها مش نسخة. افصل القرص بعد النسخ.</td></tr><tr><td class="name-cell" data-label="الجزء">صفر أخطاء</td><td data-label="معناه">اختبر الاستعادة فعليًا كل فترة، مش بس تتأكد إن الملفات موجودة.</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" />
+</svg>خطة نسخ عملية</h3><div class="table-wrap"><table class=""><thead><tr><th>إيه تنسخه</th><th>كل قد إيه</th><th>فين</th><th>اختبار الاستعادة</th></tr></thead><tbody><tr><td class="name-cell" data-label="إيه تنسخه">مستندات العمل</td><td data-label="كل قد إيه">كل يوم</td><td data-label="فين">نسخة سحابية + قرص خارجي أسبوعي</td><td data-label="اختبار الاستعادة">سجل إصدارات 30 يوم</td></tr><tr><td class="name-cell" data-label="إيه تنسخه">صور وذكريات</td><td data-label="كل قد إيه">أسبوعي</td><td data-label="فين">سحابة + قرص خارجي</td><td data-label="اختبار الاستعادة">مرة كل 6 شهور استعادة تجريبية</td></tr><tr><td class="name-cell" data-label="إيه تنسخه">كلمات المرور</td><td data-label="كل قد إيه">عند أي تغيير</td><td data-label="فين">مدير كلمات + نسخة مشفّرة مطبوعة في مكان آمن</td><td data-label="اختبار الاستعادة">مراجعة سنوية</td></tr><tr><td class="name-cell" data-label="إيه تنسخه">إعدادات الأجهزة</td><td data-label="كل قد إيه">بعد أي تغيير كبير</td><td data-label="فين">نسخة نظام كاملة (System Image)</td><td data-label="اختبار الاستعادة">قبل أي تحديث كبير</td></tr><tr><td class="name-cell" data-label="إيه تنسخه">بيانات العملاء (شركة)</td><td data-label="كل قد إيه">كل ساعة أو يوميًا</td><td data-label="فين">نسخة محلية + نسخة سحابية + نسخة غير قابلة للتعديل</td><td data-label="اختبار الاستعادة">اختبار استعادة شهري</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+  <path d="M9 12l2 2l4 -4" />
+</svg>اختبار الاستعادة: الخطوة اللي الناس بتنسى</h3><ol><li>اختار ملف عشوائي من النسخة (مش أحدث ملف، اختار واحد من نص الشهر).</li><li>استعيده في مجلد مؤقت وافتحه فعليًا.</li><li>لو الملف مشفّر، اتأكد إن مفتاح التشفير محفوظ في مكان تاني.</li><li>سجّل التاريخ في مفكرة أو تقويم، وكرر كل ٣ شهور.</li></ol><div class="note"><h4>نسخة واحدة مشفّرة تكفي</h4><p>لو بتنسخ على قرص خارجي، فعّل تشفير القرص (BitLocker أو FileVault أو VeraCrypt). القرص المسروق غير المشفّر = بيانات مسروقة.</p></div></section><section class="section" id="wifi"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 18l.01 0" />
+  <path d="M9.172 15.172a4 4 0 0 1 5.656 0" />
+  <path d="M6.343 12.343a8 8 0 0 1 11.314 0" />
+  <path d="M3.515 9.515c4.686 -4.687 12.284 -4.687 17 0" />
+</svg></span>شبكة الواي فاي</h2><p class="lede">من لوحة الراوتر لشبكة الضيوف: إزاي تقفل أضعف باب في البيت أو المكتب.</p><p>الراوتر هو أكتر جهاز في البيت أو المكتب بيتظبط مرة وبيتنسى ٥ سنين. وده بالظبط اللي بيستغله المهاجم.</p><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" />
+</svg>١٠ خطوات لتأمين الشبكة</h3><ol><li>غيّر كلمة مرور لوحة الراوتر (admin) — أغلب الأجهزة بتيجي بكلمة مرور موحدة معروفة.</li><li>حدّث فيرموير الراوتر من صفحة الشركة المصنّعة، وشوف التحديثات كل فترة.</li><li>استخدم WPA2-AES أو WPA3، واقفل WEP وWPS.</li><li>كلمة مرور شبكة طويلة (16+ حرف) ومش اسم المكان ولا رقم تليفون.</li><li>اقفل إدارة الراوتر من الإنترنت (Remote Management) وUPnP لو مش محتاجه.</li><li>شبكة ضيوف منفصلة للأجهزة الذكية والزوار، من غير وصول لشبكة العمل.</li><li>غيّر اسم الشبكة (SSID) لأي اسم محايد: الاسم مش بيعمل أمان، بس بيقلل الانتباه.</li><li>اقفل المشاركة في الشبكة، والطابعات والكاميرات ما تكونش مكشوفة للإنترنت.</li><li>استخدم DNS موثوق (زي 1.1.1.1 أو 9.9.9.9) لو الراوتر بيسمح، وده بيمنع بعض صفحات الاحتيال.</li><li>راجع قائمة الأجهزة المتصلة كل شهر، وأي جهاز مش عارفه اطرده وغيّر كلمة المرور.</li></ol><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+  <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+</svg>شبكة الضيوف: أهم خطوة للشركات الصغيرة</h3><p>شبكة تانية باسم مختلف وكلمة مرور مختلفة، من غير وصول لشبكة العمل أو الطابعات أو الكاميرات. أي زائر أو جهاز ذكي (تلفزيون، لمبة، كاميرا) يتحط عليها.</p><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 18l.01 0" />
+  <path d="M9.172 15.172a4 4 0 0 1 5.656 0" />
+  <path d="M6.343 12.343a8 8 0 0 1 11.314 0" />
+  <path d="M3.515 9.515c4.686 -4.687 12.284 -4.687 17 0" />
+</svg>لو مضطر تستخدم واي فاي عام</h3><ul><li>متفتحش البنك ولا الإيميل على شبكة مفتوحة بلا VPN، وخصوصًا لو الصفحة مش HTTPS.</li><li>اقفل «المشاركة التلقائية» و«الطابعة» و«AirDrop للكل» على جهازك.</li><li>لو ظهرت صفحة تسجيل دخول للشبكة بتطلب حساب Google أو Apple، اقفل الصفحة: دي صفحة مزيفة.</li><li>بعد ما تخلص، اختار «نسيان الشبكة» عشان الجهاز ما يتصلش تلقائيًا في مرة جاية.</li><li>استخدم بيانات الموبايل كـ hotspot لو الشغل حساس، ده أأمن من شبكة عامة.</li></ul><div class="warn"><h4>الكاميرات وأجهزة إنترنت الأشياء</h4><p>أجهزة الكاميرا والراوترات الرخيصة بتيجي بكلمات مرور افتراضية وبتفتح منافذ للإنترنت. غيّر الكلمة، وحدّث الفيرموير، وما تعرضهاش على الإنترنت مباشرة.</p></div></section><section class="section" id="phishing"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16 9v6a5 5 0 0 1 -10 0v-4l3 3" />
+  <path d="M16 7m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M16 5v-2" />
+</svg></span>التصيّد</h2><p class="lede">الأنواع الثمانية، التسع علامات، وخطوات التحقق اللي بتوقف أغلب محاولات التصيّد.</p><p>التصيّد هو الطريقة رقم واحد في العالم لبداية الاختراق، وبيستغل حاجة واحدة: إنك مستعجل أو خايف. الحل مش إنك تبقى خبير، الحل إنك تعمل خطوة تحقق واحدة قبل أي ضغطة.</p><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M16 9v6a5 5 0 0 1 -10 0v-4l3 3" />
+  <path d="M16 7m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M16 5v-2" />
+</svg>الأنواع</h3><div class="table-wrap"><table class=""><thead><tr><th>النوع</th><th>إيه هو</th><th>ليه خطير</th></tr></thead><tbody><tr><td class="name-cell" data-label="النوع">تصيّد بالإيميل</td><td data-label="إيه هو">رسالة بتقلّد جهة موثوقة فيها لينك أو مرفق.</td><td data-label="ليه خطير">الأكثر شيوعًا</td></tr><tr><td class="name-cell" data-label="النوع">تصيّد موجّه</td><td data-label="إيه هو">مخصص ليك بمعلومات حقيقية عنك.</td><td data-label="ليه خطير">الأخطر</td></tr><tr><td class="name-cell" data-label="النوع">Smishing</td><td data-label="إيه هو">رسالة SMS أو واتساب بلينك قصير.</td><td data-label="ليه خطير">بيصعب فحص الدومين</td></tr><tr><td class="name-cell" data-label="النوع">Vishing</td><td data-label="إيه هو">مكالمة من «الدعم» أو «البنك».</td><td data-label="ليه خطير">بيستغل الصوت والاستعجال</td></tr><tr><td class="name-cell" data-label="النوع">تصيّد على السوشيال</td><td data-label="إيه هو">حساب صاحبك مخترق بيبعتلك لينك.</td><td data-label="ليه خطير">الثقة هي السلاح</td></tr><tr><td class="name-cell" data-label="النوع">صفحة دخول مزيفة</td><td data-label="إيه هو">نسخة طبق الأصل من صفحة تسجيل الدخول.</td><td data-label="ليه خطير">بتسرق الكود كمان لو مش مفتاح أمان</td></tr><tr><td class="name-cell" data-label="النوع">احتيال QR</td><td data-label="إيه هو">رمز QR في مطعم أو إعلان بيوديك لموقع دفع مزيف.</td><td data-label="ليه خطير">الرمز بيخفي اللينك</td></tr><tr><td class="name-cell" data-label="النوع">تصيّد بالذكاء الاصطناعي</td><td data-label="إيه هو">رسائل بلا أخطاء لغوية وبلغة طبيعية جدًا.</td><td data-label="ليه خطير">الأخطاء الإملائية مابقتش علامة موثوقة</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 9v4" />
+  <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z" />
+  <path d="M12 16h.01" />
+</svg>٩ علامات</h3><ul><li>استعجال وتهديد: «حسابك هيتقفل في 24 ساعة».</li><li>لينك مش مطابق: دومين غريب أو حروف مبدلة أو شرطة زيادة.</li><li>طلب بيانات حساسة: كلمة مرور، كود، رقم بطاقة، صورة هوية.</li><li>مرفق غريب: فاتورة أو سيرة ذاتية بصيغة مضغوطة أو تنفيذية.</li><li>مرسل قريب بس مش هو: مثلاً support@bank-secure-login.com.</li><li>ترحيب عام: «عميلنا العزيز» بدل اسمك.</li><li>ردّ على رسالة قديمة بموضوع مختلف تمامًا.</li><li>أخطاء في التنسيق أو شعار بجودة منخفضة (مش دليل قاطع، بس إشارة).</li><li>طلب سرية: «ما تقولش لحد عن الرسالة دي».</li></ul><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" />
+</svg>خطوات التحقق الثلاث</h3><ol><li><strong>اقفل الرسالة:</strong> متضغطش على أي لينك ولا تفتح المرفق، وخصوصًا على الموبايل.</li><li><strong>افتح الموقع بنفسك:</strong> من المفضلة أو بكتابة العنوان يدويًا، وادخل على الحساب من هناك.</li><li><strong>اسأل من قناة تانية:</strong> اتصل بالرقم اللي عندك أصلاً، مش اللي في الرسالة.</li></ol><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M12 8v4" />
+  <path d="M12 16h.01" />
+</svg>لو ضغطت على اللينك أو بعت بيانات</h3><ol><li>غيّر كلمة المرور فورًا من جهاز تاني، واطلع كل الجلسات النشطة.</li><li>لو دخلت كود 2FA، افترض إنه اتسرق: غيّر الطريقة أو أعد تسجيل المفتاح.</li><li>لو دخلت بيانات بطاقة، اتصل بالبنك وأوقف البطاقة.</li><li>افحص قواعد التصفية والتحويل التلقائي في بريدك.</li><li>بلّغ فريق الأمن في شغلك أو مزوّد الخدمة، وبعت الرسالة كمرفق للتحليل.</li><li>راقب حساباتك أسبوع: إشعارات دخول، عمليات، رسائل غريبة للأصحاب.</li></ol><div class="note"><h4>جرّب فاحص التصيّد</h4><p>عندك رسالة مشبوهة؟ الصق نصها في <a href="https://newtech202643562.github.io/dar3-osint/#phish" target="_blank" rel="noopener noreferrer">فاحص التصيّد</a> وشوف القواعد بتقول إيه، بلا ما تبعتها لأي جهة.</p></div></section><section class="section" id="mobile"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14z" />
+  <path d="M11 4h2" />
+  <path d="M12 17v.01" />
+</svg></span>أمان الموبايل</h2><p class="lede">قفل، تحديث، صلاحيات، وحماية من تبديل الشريحة: عشر خطوات وترتيب واضح لو الجهاز ضاع.</p><p>الموبايل بقى فيه كل حياتك: البريد، البنك، صور، وحتى مفاتيح الـ2FA. تأمينه مش رفاهية.</p><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14z" />
+  <path d="M11 4h2" />
+  <path d="M12 17v.01" />
+</svg>١٠ خطوات</h3><ol><li>قفل شاشة قوي: 6 أرقام على الأقل أو كلمة مرور، مع قفل تلقائي بعد دقيقة.</li><li>فعّل التشفير (iOS بيعمله تلقائيًا، وأندرويد كذلك في الأجهزة الحديثة).</li><li>حدّث النظام والتطبيقات، وفعّل التحديث التلقائي.</li><li>نزّل التطبيقات من App Store أو Play Store بس، وقلّل الـsideloading.</li><li>راجع صلاحيات التطبيقات: ميكروفون، كاميرا، موقع، جهات اتصال، رسائل. أي تطبيق مش محتاج صلاحية، اقفلها.</li><li>فعّل «ابحث عن جهازي» و«قفل/مسح عن بعد».</li><li>اقفل الشريحة بـ PIN عند المشغّل، وفعّل 2FA على حساب Apple/Google نفسه.</li><li>خلي Bluetooth وAirDrop مقفولين في الأماكن العامة.</li><li>ما توصلش الموبايل بكابل أو كمبيوتر مش بتاعك، وما تعملش jailbreak/root.</li><li>اعمل نسخة احتياطية مشفّرة (iCloud أو Google) وراجعها.</li></ol><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+  <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" />
+</svg>لو ضاع التليفون</h3><ol><li>من جهاز تاني: افتح Find My (Apple) أو Find My Device (Google) وقفل الجهاز.</li><li>بلّغ المشغّل يوقف الشريحة عشان ما تستقبلش أكواد SMS.</li><li>غيّر كلمة مرور حساب Apple/Google والإيميل المرتبط.</li><li>اطلع الجلسات النشطة من كل الخدمات المهمة.</li><li>لو الجهاز رجع، امسحه بالكامل قبل الاستخدام.</li></ol><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h2" />
+  <path d="M22 16c0 4 -2.5 6 -3.5 6s-3.5 -2 -3.5 -6c1 0 2.5 -.5 3.5 -1.5c1 1 2.5 1.5 3.5 1.5z" />
+  <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+</svg>تبديل الشريحة (SIM swap)</h3><p>أخطر تهديد على الموبايل، لأنه بياخد منك أكواد SMS كلها. المحتال بيجمع معلومات عنك ويقنع المشغّل إنه إنت، وينقل الرقم لشريحة عنده.</p><ul><li>اطلب من المشغّل قفل الشريحة بـ PIN (SIM PIN) — ده بيمنع استخدامها في جهاز تاني.</li><li>ما تعتمدش على SMS كطريقة 2FA وحيدة، استخدم تطبيق رموز أو مفتاح أمان.</li><li>لو الشبكة قطعت من غير سبب، اتصل بالمشغّل فورًا واسأل عن أي طلب نقل رقم.</li><li>شيل بيانات شخصية زيادة من حسابات السوشيال (تاريخ ميلاد كامل، رقم تليفون عام).</li></ul></section><section class="section" id="smb"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 21l18 0" />
+  <path d="M3 7v1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1h-18l2 -4h14l2 4" />
+  <path d="M5 21l0 -10.15" />
+  <path d="M19 21l0 -10.15" />
+  <path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" />
+</svg></span>حماية الشركات الصغيرة</h2><p class="lede">برنامج ١٢ نقطة، أولويات البداية، وخطة استجابة للحادث مكتوبة في صفحة.</p><p>الشركات الصغيرة هي الهدف المفضل: بيانات عملاء تسوى فلوس، وحماية أقل من الشركات الكبيرة. الخبر الحلو إن ١٢ خطوة بسيطة بتغطي أغلب المخاطر الحقيقية.</p><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 21l18 0" />
+  <path d="M3 7v1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1h-18l2 -4h14l2 4" />
+  <path d="M5 21l0 -10.15" />
+  <path d="M19 21l0 -10.15" />
+  <path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" />
+</svg>برنامج ١٢ نقطة</h3><div class="table-wrap"><table class=""><thead><tr><th>#</th><th>الخطوة</th><th>معناها العملي</th></tr></thead><tbody><tr><td data-label="#"><strong>1</strong></td><td data-label="الخطوة">جرد الأصول</td><td data-label="معناها العملي">اعرف عندك إيه: أجهزة، حسابات، اشتراكات، بيانات عملاء.</td></tr><tr><td data-label="#"><strong>2</strong></td><td data-label="الخطوة">حسابات منفصلة</td><td data-label="معناها العملي">حساب لكل موظف، وحساب مدير للأعمال الإدارية بس، ومفيش حساب مشترك.</td></tr><tr><td data-label="#"><strong>3</strong></td><td data-label="الخطوة">2FA إجباري</td><td data-label="معناها العملي">على الإيميل والبنك وأي لوحة تحكم فيها بيانات عملاء.</td></tr><tr><td data-label="#"><strong>4</strong></td><td data-label="الخطوة">مدير كلمات للفريق</td><td data-label="معناها العملي">مشاركة آمنة بدل واتساب، وكل سر في مكانه.</td></tr><tr><td data-label="#"><strong>5</strong></td><td data-label="الخطوة">تحديثات مجدولة</td><td data-label="معناها العملي">نظام وبرامج ومتصفح، بجدول شهري مكتوب ومسؤول واضح.</td></tr><tr><td data-label="#"><strong>6</strong></td><td data-label="الخطوة">نسخ احتياطي 3-2-1</td><td data-label="معناها العملي">نسخة غير متصلة، واختبار استعادة كل شهر.</td></tr><tr><td data-label="#"><strong>7</strong></td><td data-label="الخطوة">شبكة مقسّمة</td><td data-label="معناها العملي">شبكة ضيوف منفصلة، والكاميرات والأجهزة الذكية بره شبكة البيانات.</td></tr><tr><td data-label="#"><strong>8</strong></td><td data-label="الخطوة">أقل صلاحية</td><td data-label="معناها العملي">الموظف بياخد اللي يحتاجه بس، ومراجعة صلاحيات كل 3 شهور.</td></tr><tr><td data-label="#"><strong>9</strong></td><td data-label="الخطوة">بريد محمي</td><td data-label="معناها العملي">SPF وDKIM وDMARC مفعّلين، وقواعد ضد الانتحال.</td></tr><tr><td data-label="#"><strong>10</strong></td><td data-label="الخطوة">تدريب دوري</td><td data-label="معناها العملي">20 دقيقة كل شهر: تصيّد، كلمات مرور، الإبلاغ. مع تمرين تصيّد وهمي.</td></tr><tr><td data-label="#"><strong>11</strong></td><td data-label="الخطوة">خطة استجابة</td><td data-label="معناها العملي">مين بيتصل بمين، مين بيفصل الشبكة، مين بيكلم العميل، ومين بيكلم المحامي.</td></tr><tr><td data-label="#"><strong>12</strong></td><td data-label="الخطوة">مراجعة خارجية</td><td data-label="معناها العملي">فحص دوري متفق عليه ومكتوب، وتقرير بترتيب الإصلاحات.</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" />
+  <path d="M4 20h14" />
+</svg>ابدأ بإيه لو ميزانيتك محدودة</h3><div class="table-wrap"><table class=""><thead><tr><th>الخطوة</th><th>الوقت</th><th>الأثر</th></tr></thead><tbody><tr><td class="name-cell" data-label="الخطوة">2FA على الإيميل والبنك</td><td data-label="الوقت">ساعة لكل حساب</td><td data-label="الأثر">بيوقف أغلب محاولات الدخول</td></tr><tr><td class="name-cell" data-label="الخطوة">نسخة احتياطية غير متصلة</td><td data-label="الوقت">يوم واحد</td><td data-label="الأثر">بينجّي من الفدية</td></tr><tr><td class="name-cell" data-label="الخطوة">تحديثات النظام</td><td data-label="الوقت">ساعتين</td><td data-label="الأثر">بيقلل الثغرات المعروفة</td></tr><tr><td class="name-cell" data-label="الخطوة">تدريب الموظفين</td><td data-label="الوقت">ساعتين شهريًا</td><td data-label="الأثر">بيقلل نسبة الوقوع في التصيّد</td></tr><tr><td class="name-cell" data-label="الخطوة">فصل صلاحيات المدير</td><td data-label="الوقت">ساعتين</td><td data-label="الأثر">بيحد من أثر أي اختراق</td></tr><tr><td class="name-cell" data-label="الخطوة">SPF/DKIM/DMARC</td><td data-label="الوقت">ساعتين</td><td data-label="الأثر">بيمنع انتحال اسم شركتك</td></tr></tbody></table></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M15.04 19.745c-.942 .551 -1.964 .976 -3.04 1.255a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 .195 6.015" />
+  <path d="M19 16v3" />
+  <path d="M19 22v.01" />
+</svg>لو حصل اختراق: ٦ خطوات</h3><ol><li>اعزل: افصل الجهاز المصاب من الشبكة بالكابل/الواي فاي، ومتطفيش الجهاز لو مش متأكد (ممكن تفقد أدلة).</li><li>أمّن الحساب: غيّر كلمات المرور من جهاز تاني نظيف، واطلع كل الجلسات.</li><li>وثّق: صوّر الشاشات، احفظ الرسائل والملفات، سجّل الوقت وكل خطوة.</li><li>احتوي: أوقف الخدمات المصابة، وتأكد إن النسخ الاحتياطية سليمة قبل أي استعادة.</li><li>استعيد: من نسخة نظيفة ومُختبرة، وبعدين راقب أسبوع.</li><li>تعلّم: اكتب سبب الحادثة والإجراء اللي منعها، وحدّث الخطة والتدريب.</li></ol><div class="note"><h4>قدّر التكلفة قبل ما تقرر</h4><p>حاسبة <a href="https://newtech202643562.github.io/dar3-osint/#task" target="_blank" rel="noopener noreferrer">تكلفة الأمان الناقص</a> بتدي ترتيب حجم الخسارة في سنة لو وقع حادث: ساعات تعطل، إنتاجية، استشارات. الأرقام قابلة للتعديل وتقديرية.</p></div><h3><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+  <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+</svg>سياسة قصيرة للموظفين</h3><ul><li>كلمة مرور فريدة لكل نظام، ومحفوظة في مدير كلمات الشركة.</li><li>2FA إجباري على البريد ولوحات التحكم.</li><li>أي طلب تحويل أو تغيير بيانات بنكية يتأكد بمكالمة على رقم معروف.</li><li>أي رسالة مشبوهة تتبلّغ لفريق الأمن، والإبلاغ مش عقاب.</li><li>الأجهزة الشخصية ممنوعة على شبكة العمل بلا موافقة، والـUSB المجهول ممنوع.</li></ul></section><section class="section" id="tools"><h2><span class="ico"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" />
+  <path d="M12 11m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  <path d="M12 12l0 2.5" />
+</svg></span>أدوات سيبرانية (من درع)</h2><p class="lede">٢١ أداة دفاعية من درع، لكل واحدة: وظيفتها، وحدودها، ولينك مباشر.</p><p>كل الأدوات دي شغالة في المتصفح بلا حساب وبلا سيرفر: الفحص والتحليل بيجري على جهازك، واللي بيخرج للإنترنت هو الاستعلامات العامة بس. وكل أداة بتقول بصراحة إيه اللي بيخرج منها.</p><div class="tool" style="margin-bottom:1rem"><span class="logo"><img src="../assets/img/logo-dar3.svg" alt="" width="26" height="26"></span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/" target="_blank" rel="noopener noreferrer">درع (DAR3)</a></h3><p class="t-desc">منصة فحص وتوعية أمنية في صفحة واحدة: ٢١ أداة دفاعية تعمل محليًا في المتصفح.</p><div class="t-foot"><span class="tag free">مجاني</span><span class="tag neutral">بلا حساب</span><span class="tag neutral">بلا سيرفر</span></div></div></div><div class="grid auto"><article class="tool"><span class="logo fallback" aria-hidden="true">ف</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#scan" target="_blank" rel="noopener noreferrer">فحص شامل</a></h3><p class="t-desc">خانة واحدة: دومين، بريد، IP، لينك، ترويسات إيميل أو صورة. الأداة تتعرف على النوع وتشغّل الوحدات المناسبة وتجمع النتيجة في تقرير واحد.</p><div class="t-foot"><span class="tag neutral">تشخيص · بلا حساب</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ف</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#bulk" target="_blank" rel="noopener noreferrer">فحص بالجملة</a></h3><p class="t-desc">قائمة دومينات أو IPs أو روابط، سطر لكل عنصر، وتقرير جدولي واحد مع تصدير CSV أو JSON (حتى 25 عنصر في المرة).</p><div class="t-foot"><span class="tag neutral">تشخيص · CSV</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ف</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#site" target="_blank" rel="noopener noreferrer">فحص المواقع المبنية بالذكاء الاصطناعي</a></h3><p class="t-desc">قراءة عامة للموقع: مفاتيح مكشوفة في الواجهة، مسارات حساسة متروكة، خرائط مصدر، إعداد Firebase وSupabase، وتعليقات بتكشف معلومات.</p><div class="t-foot"><span class="tag neutral">فحص · إصلاح</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ف</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#spoof" target="_blank" rel="noopener noreferrer">فحص قابلية الانتحال</a></h3><p class="t-desc">تقرأ سياسات DNS العامة (SPF وDKIM وDMARC) وتقول إيه اللي هيحصل عمليًا للرسالة المنتحلة، والخطوة التالية بالترتيب.</p><div class="t-foot"><span class="tag neutral">بريد · DNS</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">م</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#url" target="_blank" rel="noopener noreferrer">محلل الروابط</a></h3><p class="t-desc">يفصل النطاق عن المسار، يحاول فك الاختصار، ويقيس التشابه مع نطاقات مشهورة، والشرطات والأرقام والنطاقات الفرعية وHTTPS.</p><div class="t-foot"><span class="tag neutral">تصيّد · تحليل</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ف</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#phish" target="_blank" rel="noopener noreferrer">فاحص التصيّد</a></h3><p class="t-desc">الصق نص رسالة أو لينك، والتحليل فوري بقواعد مكتوبة ومعلنة أسفل النتيجة، بلا إرسال أي شيء لأي جهة.</p><div class="t-foot"><span class="tag neutral">تصيّد · قواعد</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ر</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#qr" target="_blank" rel="noopener noreferrer">رمز QR</a></h3><p class="t-desc">تفك رمز QR من صورة أو لقطة شاشة، وتحلّل اللينك اللي جواه تلقائيًا. كل شيء محلي بمكتبة jsQR مفتوحة المصدر.</p><div class="t-foot"><span class="tag neutral">QR · محلي</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ك</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#media" target="_blank" rel="noopener noreferrer">كشف التزييف العميق</a></h3><p class="t-desc">فحص تقريبي داخل المتصفح: البيانات الوصفية (EXIF)، علامات إعادة الضغط، اتساق الإضاءة والحواف والضجيج.</p><div class="t-foot"><span class="tag neutral">وسائط · تحليل</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ت</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#files" target="_blank" rel="noopener noreferrer">تحليل الملفات</a></h3><p class="t-desc">PDF وOffice: هل فيه JavaScript أو ماكرو، روابط داخلية، توقيع رقمي، حجم، تاريخ الإنشاء. الملف يُقرأ داخل متصفحك.</p><div class="t-foot"><span class="tag neutral">ملفات · محلي</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ك</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#pass" target="_blank" rel="noopener noreferrer">كلمات المرور</a></h3><p class="t-desc">توليد عشوائي حقيقي (crypto.getRandomValues)، فحص قوة محلي، وفحص تسريب بخصوصية كاملة عبر أول 5 حروف من بصمة SHA-1.</p><div class="t-foot"><span class="tag neutral">كلمات مرور · خصوصية</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">م</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#hygiene" target="_blank" rel="noopener noreferrer">مؤشر النظافة الرقمية</a></h3><p class="t-desc">عشرة أسئلة، كل إجابة لها وزن. النتيجة من 100، وأول ثلاث أولويات إصلاح مرتبة بالتأثير على درجتك.</p><div class="t-foot"><span class="tag neutral">تقييم · توعية</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ت</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#report" target="_blank" rel="noopener noreferrer">تقرير المتدرب</a></h3><p class="t-desc">ملخص الدرجات مع التاريخ، ورقة نتائج قابلة للطباعة، ورمز نتيجة يتبعت للمدرب. آخر عشر نتائج محفوظة في المتصفح.</p><div class="t-foot"><span class="tag neutral">تدريب · PDF</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ل</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#coach" target="_blank" rel="noopener noreferrer">لوحة المدرب</a></h3><p class="t-desc">الصق رموز نتائج المتدربين أو ملف CSV، وكل الحساب في متصفحك. فيه «وضع الورشة» بكود جلسة واحد للفريق.</p><div class="t-foot"><span class="tag neutral">تدريب · ورشة</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ا</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#watch" target="_blank" rel="noopener noreferrer">المراقبة</a></h3><p class="t-desc">أضف نطاقًا فتُخزَّن بصمته محليًا (A، MX، NS، شهادة، robots)، وفي كل فتح تُقارن البصمة ويُعرض اللي اتغير.</p><div class="t-foot"><span class="tag neutral">مراقبة · تغييرات</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">أ</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#osint" target="_blank" rel="noopener noreferrer">أدوات التحقق</a></h3><p class="t-desc">تحليل ترويسات الإيميل، البصمة الرقمية الذاتية، فحص التسريب، ومكتبة استعلامات جاهزة. كل شيء دفاعي: تتحقق من أصولك إنت.</p><div class="t-foot"><span class="tag neutral">تحقق · OSINT</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">م</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#iocs" target="_blank" rel="noopener noreferrer">مؤشرات الاختراق</a></h3><p class="t-desc">الصق قائمة مؤشرات (IPs، دومينات، روابط، بصمات hash)، تُصنَّف خطير أو مشبوه أو نظيف، وتُصدَّر بصيغة JSON قريبة من STIX.</p><div class="t-foot"><span class="tag neutral">تهديدات · JSON</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ر</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#aware" target="_blank" rel="noopener noreferrer">رسائل التوعية</a></h3><p class="t-desc">اختر الجمهور (أطفال، شباب، موظفين، كبار سن) ونوع التهديد، واحصل على رسالة قصيرة جاهزة للنشر بالعربية ونسخة إنجليزية.</p><div class="t-foot"><span class="tag neutral">توعية · محتوى</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">م</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#case" target="_blank" rel="noopener noreferrer">ملف القضية</a></h3><p class="t-desc">سجل محلي لكل فحص: الهدف، النوع، الوقت، درجة الخطورة، وبصمة SHA-256 لمحتوى النتيجة. قابل للطباعة والتصدير.</p><div class="t-foot"><span class="tag neutral">توثيق · SHA-256</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ح</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#task" target="_blank" rel="noopener noreferrer">حاسبة تكلفة الأمان الناقص</a></h3><p class="t-desc">تقدير تقريبي لخسارة سنة لو وقع حادث أمني، بأرقام قابلة للتعديل، عشان تعرف ترتيب الحجم قبل ما تقرر الميزانية.</p><div class="t-foot"><span class="tag neutral">ميزانية · تقدير</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">م</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#about" target="_blank" rel="noopener noreferrer">مقارنة نطاقين</a></h3><p class="t-desc">جدول فروق جنب بعض: التسجيل، السجلات، البريد، الشهادات، الأرشيف.</p><div class="t-foot"><span class="tag neutral">مقارنة · DNS</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article><article class="tool"><span class="logo fallback" aria-hidden="true">ك</span><div class="t-body"><h3 class="t-name"><a href="https://newtech202643562.github.io/dar3-osint/#about" target="_blank" rel="noopener noreferrer">كيف تعمل الأداة</a></h3><p class="t-desc">بصراحة كاملة: ما يحدث، وأين تذهب البيانات، وما لا تستطيع الأداة فعله. كل التحليل في متصفحك بلا سيرفر.</p><div class="t-foot"><span class="tag neutral">شفافية · خصوصية</span></div><div class="t-foot"><span class="tag neutral">مجاني · بلا حساب</span></div></div></article></div><div class="warn"><h4>حدود الاستخدام</h4><ul><li>الفحص دفاعي: تتحقق من أصولك وبياناتك إنت، ومش أداة لتتبع أشخاص.</li><li>ما تفحصش موقع أو بريد حد تاني بدون تصريح مكتوب.</li><li>النتائج احتمالية ومبنية على مصادر عامة قد تتأخر أو تخطئ.</li><li>المواقع اللي بتمنع القراءة من المتصفح (CORS) بتظهر «غير متاح من المتصفح» مع لينك بديل.</li></ul></div></section><p class="muted" style="margin-top:2rem;font-size:.86rem">تنبيه: المحتوى تعليمي عام. أي إجراء على أنظمة أو بيانات غيرك يحتاج تصريحًا مكتوبًا.</p></div></main><footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="../assets/img/logo-et.png" alt="" width="44" height="44">
+        <div>
+          <strong>أدلة التكنولوجيون المصريون</strong>
+          <p>أدلة عملية بالعربي في الأمن السيبراني والمصادقة الثنائية والذكاء الاصطناعي وأدواته. مبنية على مصادر مفتوحة، وتتحدّث باستمرار.</p>
+        </div>
+      </div>
+      <div>
+        <h4>الأدلة</h4>
+        <ul>
+          <li><a href="../cyber/">دليل الأمن السيبراني</a></li>
+          <li><a href="../twofa/">دليل المصادقة الثنائية</a></li>
+          <li><a href="../ai/">دليل الذكاء الاصطناعي</a></li>
+          <li><a href="../tools/">جدول الأدوات الموحّد</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>الجهة</h4>
+        <ul>
+          <li><a href="https://egyptiantechnologists.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></li>
+          <li><a href="https://egyptiantechnologists.com/courses" target="_blank" rel="noopener noreferrer">الكورسات</a></li>
+          <li><a href="https://egyptiantechnologists.com/contact" target="_blank" rel="noopener noreferrer">تواصل معنا</a></li>
+          <li><a href="https://newtech202643562.github.io/dar3-osint/" target="_blank" rel="noopener noreferrer">درع — أدوات حماية رقمية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 أدلة التكنولوجيون المصريون — التكنولوجيون المصريون. المحتوى تعليمي ولا يُغني عن استشارة مختص.</span>
+      <span>آخر تحديث: ١٨ ديسمبر ٢٠٢٦</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
