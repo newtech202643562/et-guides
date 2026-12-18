@@ -413,7 +413,8 @@ t.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.tab);
 var h=location.hash.replace('#','');
  if(h==='table'||h==='guide')show(h);
  else if(h.indexOf('sec-')===0){var k=h.slice(4);var b=document.querySelector('#dsec button[data-value="'+k+'"]');if(b){b.click();var blk=document.getElementById('sec-'+k);
-   if(blk){[120,400,900].forEach(function(ms){setTimeout(function(){var y=blk.getBoundingClientRect().top+window.pageYOffset-70;window.scrollTo({top:y,behavior:'auto'})},ms)})}}}
+   if(blk){document.documentElement.style.scrollBehavior='auto';
+     [150,450,900].forEach(function(ms){setTimeout(function(){blk.scrollIntoView({block:'start',behavior:'auto'});window.scrollBy(0,-70)},ms)})}}}
  else if(h.indexOf('aud-')===0){var a=document.querySelector('#daud button[data-value="'+decodeURIComponent(h.slice(4))+'"]');if(a)a.click();}
  else if(h.indexOf('q=')===0){var q=document.getElementById('dq');if(q){q.value=decodeURIComponent(h.slice(2));q.dispatchEvent(new Event('input'))}}
 })();
