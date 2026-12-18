@@ -67,5 +67,9 @@
   .stat{padding:4pt!important;border:.5pt solid #ccc!important}
   .stat b{font-size:12pt!important;color:#0d6e5a!important}
   .stat span{font-size:7.5pt!important}
+  /* لا أيقونة تتضخم: سقف لكل SVG + مقاس ثابت لأيقونات الأكورديون */
+  svg{max-width:20pt!important;max-height:20pt!important}
+  details.acc>summary svg,.acc-body svg,.card svg,.gc-ico svg{width:11pt!important;height:11pt!important;max-width:11pt!important;max-height:11pt!important}
+  .hero-art,.deco{display:none!important}
   .print-only{display:block!important}
 }
