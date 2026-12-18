@@ -376,3 +376,12 @@ html{overflow-x:hidden}
 
 /* fix: icon inside any card badge must be a fixed size */
 .gc-ico svg,.card .gc-ico svg{width:24px;height:24px}
+
+/* print: show every accordion body so nothing is lost on paper */
+@media print{
+  details.acc .acc-body{display:block !important}
+  details.acc > summary::after{content:none !important}
+  details.acc{break-inside:avoid}
+  .hero-art svg{max-width:110pt}
+  .tool,.cat-row{break-inside:avoid}
+}

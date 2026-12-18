@@ -80,7 +80,7 @@ def head(title, desc, depth, canonical, extra_css=""):
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="{up}assets/img/logo-et.png" type="image/png">
 <link rel="apple-touch-icon" href="{up}assets/img/logo-et.png">
-<link rel="stylesheet" href="{up}assets/css/site.css?v=20261218d">
+<link rel="stylesheet" href="{up}assets/css/site.css?v=20261218e">
 {extra_css}</head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
@@ -148,7 +148,7 @@ def footer(depth):
     </div>
   </div>
 </footer>
-<script src="{up}assets/js/site.js?v=20261218d" defer></script>
+<script src="{up}assets/js/site.js?v=20261218e" defer></script>
 </body>
 </html>
 """
