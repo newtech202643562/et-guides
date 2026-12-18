@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مراجعة موقع مبني بالـAI — أدلة التكنولوجيون المصريون</title>
+<meta name="description" content="قائمة مراجعة تفاعلية لموقع مبني بالذكاء الاصطناعي: أمان، أداء، SEO، إمكانية وصول، وامتثال قانوني — مع رابط الأداة المناسبة لكل بند.">
+<meta name="theme-color" content="#0d6e5a">
+<meta name="author" content="Egyptian Technologists | التكنولوجيون المصريون">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://newtech202643562.github.io/et-guides/ai-site-checklist/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أدلة التكنولوجيون المصريون">
+<meta property="og:title" content="مراجعة موقع مبني بالـAI — أدلة التكنولوجيون المصريون">
+<meta property="og:description" content="قائمة مراجعة تفاعلية لموقع مبني بالذكاء الاصطناعي: أمان، أداء، SEO، إمكانية وصول، وامتثال قانوني — مع رابط الأداة المناسبة لكل بند.">
+<meta property="og:url" content="https://newtech202643562.github.io/et-guides/ai-site-checklist/">
+<meta property="og:image" content="https://newtech202643562.github.io/et-guides/assets/img/logo-et.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/logo-et.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/logo-et.png">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261218f">
+<link rel="stylesheet" href="../assets/css/print.css?v=20261218f" media="print">
+<style>
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1.2rem}
+.tabs button{font-family:inherit;font-size:.95rem;font-weight:700;padding:.55rem 1rem;border-radius:12px;border:1px solid var(--line-2);background:var(--card);color:var(--ink-2);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;box-shadow:var(--shadow-sm);min-width:0}
+.tcard .tc-h{display:flex;gap:.6rem;align-items:center;margin-bottom:.5rem}
+.tcard .logo{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-ink);font-weight:800;flex:0 0 auto}
+.tcard h3{margin:0;font-size:1.02rem;line-height:1.3}
+.tcard .sub{font-size:.78rem;color:var(--muted)}
+.tcard .desc{margin:.4rem 0 .6rem;font-size:.9rem;color:var(--ink-2);line-height:1.7}
+.tcard .tags{display:flex;flex-wrap:wrap;gap:.3rem;margin-bottom:.35rem}
+.tcard .meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.78rem;color:var(--muted);margin:.2rem 0 .4rem}
+.tcard .meta b{color:var(--ink-2)}
+.tcard details.tc-d{margin-top:.5rem;border-top:1px dashed var(--line-2);padding-top:.5rem}
+.tcard summary{cursor:pointer;font-weight:700;font-size:.86rem;color:var(--brand)}
+.tcard .det h4{margin:.8rem 0 .3rem;font-size:.86rem;color:var(--brand-ink)}
+.tcard .det p,.tcard .det li{font-size:.86rem;line-height:1.75;color:var(--ink-2)}
+.tcard .det ol,.tcard .det ul{margin:.2rem 0 .2rem 1rem;padding:0}
+.tcard .two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+@media(max-width:560px){.tcard .two{grid-template-columns:1fr}}
+.tcard ul.sec{list-style:none;margin:0;padding:0}
+.tcard ul.sec li{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:.4rem .55rem;margin-bottom:.3rem;font-size:.8rem}
+.tcard .links{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.7rem}
+.tcard .warn{background:var(--rose-soft);border:1px solid #f3c7c3;border-radius:10px;padding:.5rem .7rem;margin:.4rem 0}
+.tcard .warn h4{margin:0 0 .2rem;color:var(--rose);font-size:.85rem}
+.btn{display:inline-block;font-size:.82rem;font-weight:700;padding:.45rem .8rem;border-radius:9px;background:var(--brand);color:#fff;text-decoration:none;border:1px solid var(--brand)}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--line-2)}
+.tsec-block{margin:1.6rem 0}
+.tsec-block>h2{font-size:1.2rem;margin:0 0 .3rem;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.tsec-block>h2 .cnt{font-size:.8rem;font-weight:600;color:var(--muted);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.1rem .55rem}
+.tsec-block>p.lede{margin:0 0 .9rem;font-size:.9rem;color:var(--muted)}
+.more-btn{margin:.8rem 0 0}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem}
+.skill h3{margin:.1rem 0 .3rem;font-size:1rem}
+.skill p{font-size:.88rem;color:var(--ink-2);line-height:1.75}
+.skill ul{margin:.3rem 0 .5rem 1rem;font-size:.85rem;color:var(--ink-2)}
+.chk{display:flex;gap:.6rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:.6rem .7rem;margin-bottom:.45rem}
+.chk input{margin-top:.25rem;width:18px;height:18px;accent-color:var(--brand)}
+.chk label{font-size:.9rem;line-height:1.7;cursor:pointer}
+.chk a{color:var(--brand);font-weight:700;text-decoration:none}
+.chk.done{background:var(--green-soft);border-color:#bfe3cd}
+.progress{position:sticky;top:0;z-index:5;background:var(--bg);padding:.6rem 0;border-bottom:1px solid var(--line);margin-bottom:1rem}
+.bar{height:10px;background:var(--line);border-radius:999px;overflow:hidden;margin-top:.35rem}
+.bar i{display:block;height:100%;background:var(--brand);width:0}
+pre.code{background:#0b1220;color:#e6edf3;border-radius:11px;padding:.85rem 1rem;overflow:auto;direction:ltr;text-align:left;font-size:.82rem;line-height:1.6;position:relative}
+pre.code code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.copy-btn{position:absolute;top:.4rem;right:.4rem;font-family:inherit;font-size:.72rem;padding:.2rem .5rem;border-radius:7px;border:1px solid #30405a;background:#16202f;color:#cbd5e1;cursor:pointer}
+@media print{.tabs,.controls,.more-btn,.copy-btn{display:none!important}.progress{position:static}}
+</style></head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html">
+      <img src="../assets/img/logo-et.png" alt="شعار التكنولوجيون المصريون" width="36" height="36">
+      <span class="brand-txt"><b>أدلة التكنولوجيون المصريون</b><i>Egyptian Technologists Guides</i></span>
+    </a>
+    <nav class="head-nav" aria-label="أدلة الموقع">
+      <a href="../index.html">الرئيسية</a><a href="../cyber/">الأمن السيبراني</a><a href="../twofa/">المصادقة الثنائية</a><a href="../ai/">الذكاء الاصطناعي</a><a href="../tools/" aria-current="page">كل الأدوات</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.4-6.4l-.7.7M7.3 18.7l-.7.7m12.8 0l-.7-.7M7.3 5.3l-.7-.7M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13.5A8.5 8.5 0 1110.5 3a7 7 0 0010.4 10.5z"/></svg>
+    </button>
+  </div>
+</header>
+<div class="print-head"><img src="../assets/img/logo-et.png" alt="" width="14" height="14"><b>أدلة التكنولوجيون المصريون</b><span class="ph-title">مراجعة موقع مبني بالـAI</span></div><div class="print-foot"><span>egyptiantechnologists.com</span><span>مراجعة موقع مبني بالـAI · Egyptian Technologists Guides</span></div><section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <p class="eyebrow"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" />
+</svg>مراجعة موقع مبني بالذكاء الاصطناعي</p>
+      <h1>لو انت عامل موقعك بالـAI، يبقى انت محتاج تراجع على إيه</h1>
+      <p class="lede">كود الـAI بيطلع سريع، بس غالبًا فيه ثغرات منطقية واعتماديات قديمة وضعف أمام Prompt Injection. دي قائمة مراجعة عملية في ٥ محاور، وكل بند جنبه الأداة اللي تفحصه.</p>
+      <ul class="hero-meta"><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" />
+</svg>27 بند</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" />
+</svg>أمان أولًا</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M17 17h2a2 2 0 0 0 2 -2v-4a2 2 0 0 0 -2 -2h-14a2 2 0 0 0 -2 2v4a2 2 0 0 0 2 2h2" />
+  <path d="M17 9v-4a2 2 0 0 0 -2 -2h-6a2 2 0 0 0 -2 2v4" />
+  <path d="M7 13m0 2a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-6a2 2 0 0 1 -2 -2z" />
+</svg>قابلة للطباعة</li><li><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M15 15m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M18.5 18.5l2.5 2.5" />
+  <path d="M4 6h16" />
+  <path d="M4 12h4" />
+  <path d="M4 18h4" />
+</svg>مرتبطة بالأدوات</li></ul>
+    </div>
+    <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+<g stroke="var(--brand)" stroke-width="2.5">
+<rect x="26" y="30" width="52" height="52" rx="12" fill="var(--brand)" fill-opacity=".06"/>
+<rect x="92" y="30" width="52" height="52" rx="12" fill="var(--brand)" fill-opacity=".06"/>
+<rect x="158" y="30" width="52" height="52" rx="12" fill="var(--brand)" fill-opacity=".06"/>
+<rect x="26" y="96" width="52" height="52" rx="12" fill="var(--brand)" fill-opacity=".06"/>
+<rect x="92" y="96" width="52" height="52" rx="12" fill="var(--brand)" fill-opacity=".06"/>
+<rect x="158" y="96" width="52" height="52" rx="12" fill="var(--brand)" fill-opacity=".06"/>
+<rect x="26" y="162" width="52" height="40" rx="12" fill="var(--brand)" fill-opacity=".06"/>
+<rect x="92" y="162" width="52" height="40" rx="12" fill="var(--brand)" fill-opacity=".06"/>
+<rect x="158" y="162" width="52" height="40" rx="12" fill="var(--brand)" fill-opacity=".06"/>
+</g>
+<circle cx="118" cy="122" r="46" stroke="var(--brand)" stroke-width="3" fill="var(--bg)" fill-opacity=".85"/>
+<path d="M150 156l26 26" stroke="var(--brand)" stroke-width="4" stroke-linecap="round"/>
+<path d="M104 122h28M118 108v28" stroke="var(--brand)" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+</svg></div>
+  </div>
+</section>
+<main id="main" class="wrap layout no-toc"><div class="content"><section class="section"><h2><svg
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" />
+</svg>إزاي تستخدم الصفحة</h2><p class="lede">27 بند في ٥ مجموعات. علّم على اللي خلصته — الحالة بتتحفظ في متصفحك على الجهاز ده فقط، ومفيش أي حاجة بتتبعت لسيرفر. زرار الطباعة بيطلع نسخة PDF نضيفة من غير الأزرار.</p></section><div class="progress"><b id="chkCount">0 من 27</b> بند مكتمل<div class="bar"><i id="chkBar"></i></div><div style="margin-top:.5rem;display:flex;gap:.5rem;flex-wrap:wrap"><button class="chip" type="button" onclick="window.print()">اطبع أو احفظ PDF</button><button class="chip" type="button" id="chkReset">ابدأ من جديد</button></div></div><section class="section" id="g1"><h2>1. أمان سيبراني — الأولوية القصوى</h2><div class="chk" data-key="chk-1-1"><input type="checkbox" id="chk-1-1"><label for="chk-1-1">مفيش مفاتيح أو كلمات مرور مكتوبة في الكود (Hardcoded). شغّل فحص أسرار على المستودع كله، مش على آخر كوميت بس. <a href="../tools/#trufflehog">trufflehog</a></label></div><div class="chk" data-key="chk-1-2"><input type="checkbox" id="chk-1-2"><label for="chk-1-2">أي مدخل من المستخدم في ووردبريس بيمر على تنقية: sanitize_text_field() للنص، wp_kses() للـHTML المسموح، وesc_html/esc_attr عند العرض.</label></div><div class="chk" data-key="chk-1-3"><input type="checkbox" id="chk-1-3"><label for="chk-1-3">كل استعلام قاعدة بيانات بيمر على $wpdb-&gt;prepare() أو WP_Query — مفيش متغيّر متلزق في نص الاستعلام.</label></div><div class="chk" data-key="chk-1-4"><input type="checkbox" id="chk-1-4"><label for="chk-1-4">الاعتماديات محدّثة ومفيش ثغرات معروفة: npm audit أو composer audit أو Snyk، ونتيجة نظيفة قبل النشر. <a href="../tools/#snyk">Snyk</a></label></div><div class="chk" data-key="chk-1-5"><input type="checkbox" id="chk-1-5"><label for="chk-1-5">الشاتبوت محمي من Prompt Injection: مدخلات المستخدم مفصولة عن تعليمات النظام، وتعليمات النظام مش ظاهرة في الردود ولا في الأخطاء. <a href="../tools/#lakera">Lakera / Protect AI</a></label></div><div class="chk" data-key="chk-1-6"><input type="checkbox" id="chk-1-6"><label for="chk-1-6">مفاتيح الـAPI محدودة الصلاحيات ومخصّصة لكل خدمة، ومفيش مفتاح واحد بصلاحية كاملة.</label></div></section><section class="section" id="g2"><h2>2. جودة الكود والأداء</h2><div class="chk" data-key="chk-2-1"><input type="checkbox" id="chk-2-1"><label for="chk-2-1">مفيش مكتبة كاملة متحمّلة عشان دالة واحدة: قِس حجم الحزمة بـWebpack Bundle Analyzer أو Lighthouse، وشيل غير المستخدم. <a href="../tools/#lighthouse">Lighthouse</a></label></div><div class="chk" data-key="chk-2-2"><input type="checkbox" id="chk-2-2"><label for="chk-2-2">مفيش استعلامات N+1 جوه اللوبس: جلب البيانات دفعة واحدة (eager loading) بدل استعلام لكل عنصر.</label></div><div class="chk" data-key="chk-2-3"><input type="checkbox" id="chk-2-3"><label for="chk-2-3">الصور بصيغة WebP أو AVIF بمقاسات مناسبة، والفيديو مضغوط ومحمّل عند الحاجة (lazy loading) مش كله من أول الصفحة. <a href="../tools/#imagemagick">ImageMagick</a></label></div><div class="chk" data-key="chk-2-4"><input type="checkbox" id="chk-2-4"><label for="chk-2-4">الصفحة الرئيسية أقل من ٣ ثواني على شبكة متوسطة، وCore Web Vitals في الأخضر. <a href="../tools/#lighthouse">Lighthouse</a></label></div><div class="chk" data-key="chk-2-5"><input type="checkbox" id="chk-2-5"><label for="chk-2-5">مفيش كود ميت ولا مكوّنات مولّدة بالـAI اتنست ومش مستخدمة.</label></div></section><section class="section" id="g3"><h2>3. السيو التقني والمحتوى</h2><div class="chk" data-key="chk-3-1"><input type="checkbox" id="chk-3-1"><label for="chk-3-1">المحتوى فيه لمسة بشرية حقيقية: تجربة ومعلومة مش موجودة في أي صفحة تانية، ومراجعة بشرية قبل النشر.</label></div><div class="chk" data-key="chk-3-2"><input type="checkbox" id="chk-3-2"><label for="chk-3-2">بيانات مؤلف حقيقي ظاهرة (اسم وخبرة) ومرتبطة بصفحة كاتب — أساس E-E-A-T.</label></div><div class="chk" data-key="chk-3-3"><input type="checkbox" id="chk-3-3"><label for="chk-3-3">Schema Markup صحيح ومختبر (Article، FAQ، Product حسب نوع الصفحة) عبر Google Rich Results Test.</label></div><div class="chk" data-key="chk-3-4"><input type="checkbox" id="chk-3-4"><label for="chk-3-4">هيكل العناوين سليم: H1 واحد للصفحة، وH2/H3 بترتيب منطقي، بلا حشو كلمات مفتاحية.</label></div><div class="chk" data-key="chk-3-5"><input type="checkbox" id="chk-3-5"><label for="chk-3-5">مفيش محتوى مكرر داخلي أو خارجي: افحص بـScreaming Frog، وتأكد إن الصفحات المولّدة مش نسخ من بعضها. <a href="../tools/#developer-roadmap">مراجع SEO</a></label></div><div class="chk" data-key="chk-3-6"><input type="checkbox" id="chk-3-6"><label for="chk-3-6">خريطة الموقع (sitemap.xml) محدّثة ومقدّمة في Search Console، ومفيش صفحات 404 أو redirects متسلسلة.</label></div></section><section class="section" id="g4"><h2>4. تجربة المستخدم وإمكانية الوصول</h2><div class="chk" data-key="chk-4-1"><input type="checkbox" id="chk-4-1"><label for="chk-4-1">دعم RTL سليم: الاتجاه، والمحاذاة، والأيقونات، والأرقام — على الموبايل قبل الديسكتوب.</label></div><div class="chk" data-key="chk-4-2"><input type="checkbox" id="chk-4-2"><label for="chk-4-2">كل صورة لها alt مفيد، وكل حقل نموذج له label مرتبط، والتباين اللوني يعدّي 4.5:1.</label></div><div class="chk" data-key="chk-4-3"><input type="checkbox" id="chk-4-3"><label for="chk-4-3">افحص بـaxe DevTools أو Lighthouse a11y: مفيش أخطاء حرجة، والتنقل بالكيبورد شغال. <a href="../tools/#lighthouse">Lighthouse</a></label></div><div class="chk" data-key="chk-4-4"><input type="checkbox" id="chk-4-4"><label for="chk-4-4">التحقق من المدخلات على السيرفر مش على الكلاينت بس — تحقق الكلاينت راحة للمستخدم، والسيرفر هو الحماية.</label></div><div class="chk" data-key="chk-4-5"><input type="checkbox" id="chk-4-5"><label for="chk-4-5">رسائل الخطأ واضحة ومابتكشفش تفاصيل تقنية (stack trace أو مسار ملفات).</label></div></section><section class="section" id="g5"><h2>5. الامتثال القانوني وحقوق الملكية</h2><div class="chk" data-key="chk-5-1"><input type="checkbox" id="chk-5-1"><label for="chk-5-1">حقوق الصور والأكواد المولّدة واضحة: مصدر الصور مرخّص، وكود الـAI اتراجع ومش منسوخ من مشروع برخصة متعارضة.</label></div><div class="chk" data-key="chk-5-2"><input type="checkbox" id="chk-5-2"><label for="chk-5-2">سياسة خصوصية منشورة تشرح إيه اللي بتجمعه وأين يروح ومدة الاحتفاظ.</label></div><div class="chk" data-key="chk-5-3"><input type="checkbox" id="chk-5-3"><label for="chk-5-3">Cookie Consent شغال فعليًا: مفيش كوكيز تحليل أو إعلانات قبل الموافقة.</label></div><div class="chk" data-key="chk-5-4"><input type="checkbox" id="chk-5-4"><label for="chk-5-4">الامتثال للأنظمة المحلية: نظام حماية البيانات الشخصية (PDPL) في السعودية، وGDPR لو فيك مستخدمين في أوروبا.</label></div><div class="chk" data-key="chk-5-5"><input type="checkbox" id="chk-5-5"><label for="chk-5-5">نموذج تواصل/حذف بيانات متاح لمن يطلب حذف بياناته.</label></div></section><section class="section" id="pipeline"><h2>خط أنابيب جودة يشتغل تلقائي</h2>
+<p class="lede">المراجعة اليدوية مرة واحدة مش كفاية. دي أربع طبقات تخلي الفحص يشتغل مع كل تغيير بدل ما تفتكره.</p>
+<ol>
+<li><b>Pre-commit hook</b> على جهاز المطوّر: Semgrep للأنماط الخطرة وgitleaks للأسرار قبل ما الكوميت يتعمل أصلًا.</li>
+<li><b>CI على كل Pull Request</b>: npm audit / composer audit + Semgrep + فحص الاعتماديات.</li>
+<li><b>Lighthouse CI</b> بحد أدنى ٩٠ للأداء والسيو وإمكانية الوصول، والبناء يفشل لو النتيجة نزلت.</li>
+<li><b>WPScan على نسخة Staging</b> قبل كل نشر لو الموقع ووردبريس، ومراجعة بشرية لمنطق العمل والمحتوى والـUX.</li>
+</ol>
+<pre class="code"><code># .git/hooks/pre-commit
+#!/bin/sh
+gitleaks protect --staged --redact || exit 1
+semgrep --config=auto --error --quiet || exit 1
+
+# .github/workflows/quality.yml
+name: quality
+on: [pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm ci &amp;&amp; npm audit --audit-level=high
+      - run: pip install semgrep &amp;&amp; semgrep --config=auto --error
+      - run: npx @lhci/cli autorun --collect.url=https://staging.example.com</code></pre>
+<div class="warn"><h4>تنبيه</h4><p>أوامر الفحص دي تُشغَّل على نطاقاتك أو على بيئة اختبار تملكها أو بترخيص كتابي فقط. فحص موقع غيرك بلا تصريح مخالف للقانون.</p></div>
+</section><script>
+(function(){
+ var boxes=[].slice.call(document.querySelectorAll('.chk input'));
+ var KEY='et-aicheck-v1';
+ function save(){var o={};boxes.forEach(function(b){if(b.checked)o[b.id]=1});try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}}
+ function paint(){var n=boxes.filter(function(b){return b.checked}).length;
+  document.getElementById('chkCount').textContent=n+' من '+boxes.length;
+  document.getElementById('chkBar').style.width=(n*100/boxes.length)+'%';
+  boxes.forEach(function(b){b.closest('.chk').classList.toggle('done',b.checked)});}
+ try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');boxes.forEach(function(b){b.checked=!!o[b.id]})}catch(e){}
+ boxes.forEach(function(b){b.addEventListener('change',function(){save();paint()})});
+ document.getElementById('chkReset').addEventListener('click',function(){boxes.forEach(function(b){b.checked=false});save();paint()});
+ paint();})();
+</script></div></main><footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="../assets/img/logo-et.png" alt="" width="44" height="44">
+        <div>
+          <strong>أدلة التكنولوجيون المصريون</strong>
+          <p>أدلة عملية بالعربي في الأمن السيبراني والمصادقة الثنائية والذكاء الاصطناعي وأدواته. مبنية على مصادر مفتوحة، وتتحدّث باستمرار.</p>
+        </div>
+      </div>
+      <div>
+        <h4>الأدلة</h4>
+        <ul>
+          <li><a href="../cyber/">دليل الأمن السيبراني</a></li>
+          <li><a href="../twofa/">دليل المصادقة الثنائية</a></li>
+          <li><a href="../ai/">دليل الذكاء الاصطناعي</a></li>
+          <li><a href="../tools/">جدول الأدوات الموحّد</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>الجهة</h4>
+        <ul>
+          <li><a href="https://egyptiantechnologists.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></li>
+          <li><a href="https://egyptiantechnologists.com/courses" target="_blank" rel="noopener noreferrer">الكورسات</a></li>
+          <li><a href="https://egyptiantechnologists.com/contact" target="_blank" rel="noopener noreferrer">تواصل معنا</a></li>
+          <li><a href="https://newtech202643562.github.io/dar3-osint/" target="_blank" rel="noopener noreferrer">درع — أدوات حماية رقمية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 أدلة التكنولوجيون المصريون — التكنولوجيون المصريون. المحتوى تعليمي ولا يُغني عن استشارة مختص.</span>
+      <span>آخر تحديث: ١٨ ديسمبر ٢٠٢٦</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js?v=20261218e" defer></script>
+</body>
+</html>
