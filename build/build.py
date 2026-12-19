@@ -19,6 +19,7 @@ SITE = "https://newtech202643562.github.io/et-guides"
 BRAND_AR = "أدلة التكنولوجيون المصريون"
 BRAND_EN = "Egyptian Technologists Guides"
 TODAY = "2026-12-18"
+LAST_UPDATE_AR = "١٩ ديسمبر ٢٠٢٦"
 
 NAV = [
     ("", "الرئيسية", "home"),
@@ -26,6 +27,7 @@ NAV = [
     ("twofa/", "المصادقة الثنائية", "key"),
     ("ai/", "الذكاء الاصطناعي", "brain"),
     ("tools/", "كل الأدوات", "list-search"),
+    ("osint/", "OSINT", "eye"),
 ]
 
 
@@ -145,7 +147,7 @@ def footer(depth):
     </div>
     <div class="copy">
       <span>© 2026 {esc(BRAND_AR)} — التكنولوجيون المصريون. المحتوى تعليمي ولا يُغني عن استشارة مختص.</span>
-      <span>آخر تحديث: ١٨ ديسمبر ٢٠٢٦</span>
+      <span>آخر تحديث: {LAST_UPDATE_AR}</span>
     </div>
   </div>
 </footer>
@@ -635,6 +637,9 @@ python3 build/fetch_logos.py  # (اختياري) يعيد تنزيل لوجوه�
 
 
 def main():
+    # تنبيه: صفحة tools/ المنشورة أُنتجت بمولّد أحدث (235 أداة + تبويبات + جماهير) وليست من build_tools هنا.
+    # تشغيل هذا الملف يستبدل tools/index.html بنسخة الجدول القديمة. لا تشغّله قبل مزامنة مولّد الأدوات.
+    # صفحة osint/ تُبنى منفصلة: python3 build/osint_page.py
     tools, twofa, cat = load()
     pages = {
         "index.html": build_home(tools, twofa, cat),
