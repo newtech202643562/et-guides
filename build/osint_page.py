@@ -234,12 +234,11 @@ TRAINING = (
 
 # ------------------------------------------------------------------ 7. روابط
 LINKS = (
-    '<p>ابدأ من الموقع الرسمي، أو من دليل الأدوات وقائمة المراجعة داخل نفس الموقع.</p>'
+    '<p>ابدأ من دليل الأدوات أو من قائمة المراجعة داخل نفس الموقع.</p>'
     '<ul class="cta">'
-    '<li><a class="primary" href="https://horus360i.com/" target="_blank" rel="noopener noreferrer">%sموقع الشركة — horus360i.com</a></li>'
-    '<li><a href="../tools/">%sدليل الأدوات</a></li>'
+    '<li><a class="primary" href="../tools/">%sدليل الأدوات</a></li>'
     '<li><a href="../ai-site-checklist/">%sقائمة المراجعة (Checklist)</a></li>'
-    '</ul>' % (icon("external-link"), icon("list-search"), icon("checklist"))
+    '</ul>' % (icon("list-search"), icon("checklist"))
     + '<p class="small muted">دليل الأدوات يجمع الأدوات في ١١ قسمًا مع تفاصيل التسطيب والرخصة والبدائل. وقائمة المراجعة تفاعلية لموقع مبني بالذكاء الاصطناعي: أمان، أداء، SEO، إمكانية وصول، وامتثال.</p>'
 )
 
